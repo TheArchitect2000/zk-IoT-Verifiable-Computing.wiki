@@ -1,0 +1,2 @@
+Setup Phase
+Commitment Phase
