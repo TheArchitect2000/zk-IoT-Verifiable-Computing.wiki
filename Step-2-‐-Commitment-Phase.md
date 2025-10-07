@@ -1,1 +1,10 @@
-Step 2 - Commitment Phase
+# Algorithm
+
+
+
+# Example 1
+
+
+# Example 2
+
+
