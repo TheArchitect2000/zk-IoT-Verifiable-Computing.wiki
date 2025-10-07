@@ -2,7 +2,7 @@ description: >-
   The first phase in our system is the setup phase. This phase should be run by
   a trusted party.
 
-# 1- Setup Phase ( for math opcode)
+# 1- For math opcode
 
 The setup phase is crucial for generating the necessary cryptographic parameters. During this phase, a trusted party generates public parameters, $$pp$$. We have defined 18 setting classes for our proving system.
 
@@ -89,7 +89,7 @@ The output of this code are $$ck$$ and $$vk$$ keys stored in a json file and for
 * **`vk`(Verification Key)**: Used by the verifier to validate the proof against the public inputs and commitments. It allows the verifier to efficiently check the proof without accessing the underlying secret data.
 
 
-# 1- Setup Phase (for logical opcode "and")
+# 2- For logical opcode "and"
 ##  functional commitment Scheme
  Suppose that the verifier has a commitment to a Look up table $`T\in \mathbb{F}^n`$ corresponding to an operation for example "and". Also, Suppose vector $`V\in \mathbb{F}^s`$ includes the outputs of $`s`$ program lines. In this scheme, the Prover wishes to prove that all entries in vector $`V`$ are in the Look up table $`T`$. There is a simple, commonly known way to prove this statement:
  prove the existence of a matrix $`M\in\mathbb{F}^{s\times n}`$ where each row has only one non-zero element (namely the 1) such that the following statement works:\
@@ -100,8 +100,7 @@ The setup phase is crucial for generating the necessary cryptographic parameters
 
 
 
-
-## References
+# References
 
 \[1] **Function-hiding Paper:** Boneh, Dan, Wilson Nguyen, and Alex Ozdemir. "Efficient functional commitments: How to commit to a private function." _Cryptology ePrint Archive_ (2021).
 
