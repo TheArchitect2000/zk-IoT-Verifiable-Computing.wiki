@@ -1,9 +1,6 @@
-### [Algorithm - Math opcodes](https://github.com/TheArchitect2000/Fides-Innova-WiKi/blob/main/fides-zero-knowledge-proof-zkp-algorithm/1-setup-phase/1-1-setup-math-opcodes.md)
----
 description: >-
   The first phase in our system is the setup phase. This phase should be run by
   a trusted party.
----
 
 # 1- Setup Phase ( for math opcode)
 
