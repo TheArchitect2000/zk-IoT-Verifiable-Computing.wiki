@@ -139,8 +139,46 @@ $$KZG.Setup(1^{\lambda},11)=(ck,vk)=$$ (&lcub; $$g\tau^i$$ &rcub; $_{i=0}^{10}$,
 $$KZG.Setup(1^{\lambda},6)=(ck,vk)=$$ (&lcub; $$g\tau^i$$ &rcub; $_{i=0}^5$, $$g \tau$$)
  
  that for secret element $$\tau=119$$ and generator  $$g=2$$  outputs $$ck=$$ &lcub; $$g\tau^i$$ &rcub; $_{i=0}^5$ $$=(2,57,86,98,78,51)$$ and $$vk=57$$.&#x20;
+# 4- Example 1 (for logical opcode "and")
+$$Setup(1^{\lambda},s)$$:  This function outputs $$pp=PC.Setup(1^{\lambda},s)$$.&#x20;
+
+If the computation is done in $`\mathbb{F}`$ of order $`p=11`$ and program has $`s=4`$ gate "and", then 
+
+$$KZG.Setup(1^{\lambda},4)=(ck,vk)=$$ (&lcub; $$g\tau^i$$ &rcub; $_{i=0}^{3}$, $$g \tau$$)
+ 
+that for secret element $$\tau=3$$ and generator  $$g=2$$  outputs $$ck=$$ &lcub; $$g\tau^i$$ &rcub; $_{i=0}^{3}$ $$=(2, 6,7,10 )$$ and $$vk=6$$.
+# 5- Example 2 (for math opcode)
+$$Setup(1^{\lambda},N)$$:  This function outputs $$pp=PC.Setup(1^{\lambda},d)$$.&#x20;
+
+We consider an input $$x$$ with size of 32. Hence,  $$n_i=32$$. Considering a program which requires 4  gates for its arithmatization, we have $$n_g=4$$.  In this example, the maximum number of registers which are changed during the execution is $$n_r=2$$ (Please see Example 2 in the Commitment phase). If the computation is done in $$\mathbb{F}$$ of order $$p=1,678,321$$, $$|\mathbb{F}|=1678321$$.  Also, $$|\mathbb{H}|=n=n_g+n_i+1=37$$. Also, $$b$$ is a random number in &lcub; $$1,...,|\mathbb{F}|-|\mathbb{H}|$$&rcub; = &lcub; $$1,...,1678321-37=1678284$$ &rcub; such as $$b=2$$. Also, $$m=2n_g=8$$, $$|w|=n_g-n_r=2$$, $$|\mathbb{K}|=m=8$$. Hence:&#x20;
+
+$`d=\{d_{AHP}(N,i,j)\}_{i=0,1,...,k_{AHP}, j=1,2,..,s_{AHP}(i)}=\{ 8,8,8,8,8,8,8,8,8,4,39,39,39,40,75,36,38,36,36,7,42\}`$
+
+Now, we run $$KZG.\hspace{1mm}Setup(1^{\lambda},d)$$, considering a generator of $$\mathbb{F}$$, $$g=11$$, for each element in $$d$$:
+
+&#x20;
+
+$$KZG.Setup(1^{\lambda},138)=(ck,vk)=$$ (&lcub; $$g\tau^i$$ &rcub; $_{i=0}^{137}$, $$g \tau$$) 
+
+that for secret element $$\tau=119$$ and generator  $$g=11$$  outputs $$ck=$$ &lcub; $$g\tau^i$$ &rcub; $_{i=0}^{137}$ $$=(11,1309,...)$$ and $$vk=1309$$.
+
+$$KZG.Setup(1^{\lambda},4)=(ck,vk)=$$ (&lcub; $$g\tau^i$$ &rcub; $_{i=0}^{3}$, $$g \tau$$) 
+
+that for secret element $$\tau=119$$ and generator  $$g=11$$  outputs $$ck=$$ &lcub; $$g\tau^i$$ &rcub; $_{i=0}^{3}$ $$=(11,1309,...)$$ and $$vk=1309$$.
+$$KZG.Setup(1^{\lambda},39)=(ck,vk)=$$ (&lcub; $$g\tau^i$$ &rcub; $_{i=0}^{38}$, $$g \tau$$) 
+
+that for secret element $$\tau=119$$ and generator  $$g=11$$  outputs $$ck=$$ &lcub; $$g\tau^i$$ &rcub; $_{i=0}^{38}$ $$=(11,1309,...)$$ and $$vk=1309$$.
+
+$$KZG.Setup(1^{\lambda},40)=(ck,vk)=$$ (&lcub; $$g\tau^i$$ &rcub; $_{i=0}^{39}$, $$g \tau$$) 
+
+that for secret element $$\tau=119$$ and generator  $$g=11$$  outputs $$ck=$$ &lcub; $$g\tau^i$$ &rcub; $_{i=0}^{39}$ $$=(11,1309,...)$$ and $$vk=1309$$.
+
+$$KZG.Setup(1^{\lambda},75)=(ck,vk)=$$ (&lcub; $$g\tau^i$$ &rcub; $_{i=0}^{74}$, $$g \tau$$) 
+
+that for secret element $$\tau=119$$ and generator  $$g=11$$  outputs $$ck=$$ &lcub; $$g\tau^i$$ &rcub; $_{i=0}^{74}$ $$=(11,1309,...)$$ and $$vk=1309$$.
 
 
+# 6- Example 2 (for logical opcode "and")
 
 
 
@@ -159,6 +197,7 @@ $$KZG.Setup(1^{\lambda},6)=(ck,vk)=$$ (&lcub; $$g\tau^i$$ &rcub; $_{i=0}^5$, $$g
 
 \[6] **KZG Polynomial Commitment:** A. Kate, G. M. Zaverucha, and I. Goldberg. Constant-size commitments to polynomials and their applications. In International conference on the theory and application of cryptology and information security, pages 177–194. Springer, 2010.
 
+### [Algorithm - Math opcodes](https://github.com/TheArchitect2000/Fides-Innova-WiKi/blob/main/fides-zero-knowledge-proof-zkp-algorithm/1-setup-phase/1-1-setup-math-opcodes.md)
 ### [Algorithm - Logical opcodes](https://github.com/TheArchitect2000/Fides-Innova-WiKi/blob/main/fides-zero-knowledge-proof-zkp-algorithm/1-setup-phase/1-1-setup-logical-opcodes.md)
 ### [Example 1 - Math opcodes](https://github.com/TheArchitect2000/Fides-Innova-WiKi/blob/main/fides-zero-knowledge-proof-zkp-algorithm/1-setup-phase/1-2-example-1-math-opcodes.md)
 ### [Example 1 - Logical opcodes](https://github.com/TheArchitect2000/Fides-Innova-WiKi/blob/main/fides-zero-knowledge-proof-zkp-algorithm/1-setup-phase/1-2-example-1-logical-opcodes.md)
