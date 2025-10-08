@@ -1,9 +1,7 @@
----
 description: >-
   The commitment phase contains two parts; AHP commitment and PFR commitment.
   After reviewing the algorithm, we will provide an example to clarify each
   parts.
----
 
 # 1- For math opcode
 
