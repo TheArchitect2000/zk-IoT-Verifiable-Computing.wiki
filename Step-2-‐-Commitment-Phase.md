@@ -1,4 +1,3 @@
-
 ---
 description: >-
   The commitment phase contains two parts; AHP commitment and PFR commitment.
