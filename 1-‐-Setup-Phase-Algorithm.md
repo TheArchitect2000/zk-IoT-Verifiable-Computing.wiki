@@ -1,8 +1,8 @@
----
+
 description: >-
   The first phase in our system is the setup phase. This phase should be run by
   a trusted party.
----
+
 
 
 The setup phase is crucial for generating the necessary cryptographic parameters. During this phase, a trusted party generates public parameters, $$pp$$. We have defined 18 setting classes for our proving system.
