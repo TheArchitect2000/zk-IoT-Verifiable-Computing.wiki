@@ -1,6 +1,7 @@
-#  [Step 1 - Setup Phase - Arithmetic instruction - Algorithm](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Setup Phase)
-##  [Step 1 - Setup Phase - Arithmetic instruction - Example 1](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Setup Phase-Arithmetic instruction - Example 1)
-##  [Step 1 - Setup Phase - Arithmetic instruction - Example 2](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Setup Phase-Arithmetic instruction - Example 2)
+#  [Step 1 - Setup Phase ](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Setup Phase)
+##  [Step 1 - Algorithm](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Algorithm)
+##  [Step 1 -  Example 1](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Example 1)
+
 # [Step 2 - Commitment Phase](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-2-%E2%80%90-Commitment-Phase)
 # [Step 2 - Commitment Phase](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-2-%E2%80%90-Commitment-Phase)
 # [Step 2 - Commitment Phase](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-2-%E2%80%90-Commitment-Phase)
