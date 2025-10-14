@@ -17,7 +17,7 @@ The Zero-Knowledge Proof–based Verifiable Computing Algorithm: A Foundational 
 ##  [Example 1](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Example-1)
 ##  [Example 2](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Example-2)
 
-# [1-Logical instruction](https://github.com/TheArchitect2000/zk-IoT/wiki/1-%E2%80%90-Logical-instruction)
+# [2-Logical instruction](https://github.com/TheArchitect2000/zk-IoT/wiki/1-%E2%80%90-Logical-instruction)
 # [Step 1 - Setup Phase ](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Setup-Phase)
 ## [Algorithm](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Algorithm)
 ##  [Example 1](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Example-1)
