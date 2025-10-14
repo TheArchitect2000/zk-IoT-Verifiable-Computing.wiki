@@ -1,6 +1,7 @@
 The Zero-Knowledge Proof–based Verifiable Computing Algorithm: A Foundational Framework for zk-IoT, zk-Cloud, and zk-ML
 
-# [Step 1 - Setup Phase - Algorithm](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Setup-Phase-Algorithm)
+# [Step 1 - Setup Phase - Arithmetic instruction](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Setup-Phase-Arithmetic-instruction)
+## [Step 1 - Algorithm](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Algorithm)
 ##  [Step 1 - Example 1](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Example-1)
 ##  [Step 1 - Example 2](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-1-%E2%80%90-Example-2)
 ### [Step 2 - Commitment Phase](https://github.com/TheArchitect2000/zk-IoT/wiki/Step-2-%E2%80%90-Commitment-Phase)
