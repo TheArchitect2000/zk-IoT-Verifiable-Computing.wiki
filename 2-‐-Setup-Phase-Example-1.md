@@ -3,7 +3,7 @@ description: In this section, we provide an example for the Setup phase settings
 
 
 
- # Example 1 ( for logical instruction "and")
+ # For logical instruction "and"
 
 $$Setup(1^{\lambda},s)$$:  This function outputs $$pp=PC.Setup(1^{\lambda},s)$$.&#x20;
 
