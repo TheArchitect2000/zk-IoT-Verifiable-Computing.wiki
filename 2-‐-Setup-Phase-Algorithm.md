@@ -1,4 +1,4 @@
-# 1- Setup Phase (for logical opcode "and")
+#for logical instruction "and"
 ##  functional commitment Scheme
  Suppose that the verifier has a commitment to a Look up table $`T\in \mathbb{F}^n`$ corresponding to an operation for example "and". Also, Suppose vector $`V\in \mathbb{F}^s`$ includes the outputs of $`s`$ program lines. In this scheme, the Prover wishes to prove that all entries in vector $`V`$ are in the Look up table $`T`$. There is a simple, commonly known way to prove this statement:
  prove the existence of a matrix $`M\in\mathbb{F}^{s\times n}`$ where each row has only one non-zero element (namely the 1) such that the following statement works:\
