@@ -1,4 +1,4 @@
-For operation "and"
+# For logical instruction "and"
 $$Verify(vk, \mathbb{F}, \Pi_{Look\hspace{1mm}up})$$: This function outputs 1 if\
 &#x20;    \
 1- The Verifier checks $`c`$ values sent $`\pi_{Look\hspace{1mm}up}^{i+1}=y_i=E_i(r)`$ by KZG polynomial commitment scheme as following:\
