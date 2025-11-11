@@ -10,7 +10,7 @@
  
   The polynomial $$poly_{R_{o_j}}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{o_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{o_{ij}}}$$ is value of $$j^{th}$$ chunk of the output in line $$i$$. 
 
-1-2 The Prover commits to $$3c$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{R_{l_1}}}^{kzg}$$,..., $$Com^{kzg}_{poly_{R_{l_c}}}$$, $$Com^{kzg}_{poly_{R_{r_1}}}$$,..., $$Com^{kzg}_{poly_{R_{r_c}}}$$, $$Com^{kzg}_{poly_{R_{o_1}}}$$,..., $$Com^{kzg}_{poly_{R_{o_c}}}$$.
+1-2 The Prover commits to $$3c$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{R_{l_1}}}^{kzg}$$,..., $$Com_{poly_{R_{l_c}}}^{kzg}$$, $$Com_{poly_{R_{r_1}}}^{kzg}$$,..., $$Com_{poly_{R_{r_c}}}^{kzg}$$, $$Com_{poly_{R_{o_1}}}^{kzg}$$,..., $$Com_{poly_{R_{o_c}}}^{kzg}$$.
 
    
 2- The Verifier selects a random number $$r\in\{1,2,...,s\}$$ and sends it to the Prover.
