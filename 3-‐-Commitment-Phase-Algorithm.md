@@ -1,4 +1,5 @@
-Each line $$i$$ of program is as\\
+Each line $$i$$ of program is as
+
 $$opcode_i$$  $$R_{l_i}, \hspace{2mm}R_{r_i},\hspace{2mm}R_{o_i}$$\\
 where $$i=1,2,..,s$$.\\
 Corresponding to program, four polynomials $$poly_{op}(x)$$, $$poly_{R_l}(x)$$, $$poly_{R_r}(x)$$ and $$poly_{R_o}(x)$$ are constructed using Lagrange interpolation.\\
