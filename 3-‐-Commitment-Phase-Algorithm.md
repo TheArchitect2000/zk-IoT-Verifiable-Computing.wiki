@@ -1,6 +1,6 @@
 Each line $$i$$ of program is as
 
-$$opcode_i$$  $$R_{l_i}, \hspace{2mm}R_{r_i},\hspace{2mm}R_{o_i}$$
+$$opcode_i\hspace{3mm}R_{l_i}, \hspace{2mm}R_{r_i},\hspace{2mm}R_{o_i}$$
 
 where $$i=1,2,..,s$$.
 
