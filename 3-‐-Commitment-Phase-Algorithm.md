@@ -1,7 +1,8 @@
- A merkle tree $$Tree_{prog}$$ using program is constructed as following:
-
-
-1- Corresponding with each line $$j$$ of program, a leaf $$l_{prog_{j}}=hash(instruction\hspace{1mm}id_j||rs1_j||rs2_j||rd_j)$$, where  $$instruction\hspace{1mm}id_j$$ is $$id$$ of instruction, $$rs1_j$$, $$rs2_j$$ and $$rd_j$$ are register number of left input, right input and output in $$j^{th}$$ line, for $$j=1,2..,s$$. Then, the rest nodes are labled with hash of the lables of two its  child nodes.
-
-
-2- The root of constructed merkle tree is as commitment to program. We show it with $$C_{prog}$$.
+Each line $$i$$ of program is as\\
+$$opcode_i$$  $$R_{l_i}, \hspace{2mm}R_{r_i},\hspace{2mm}R_{o_i}$$\\
+where $$i=1,2,..,s$$.\\
+Corresponding to program, four polynomials $$poly_{op}(x)$$, $$poly_{R_l}(x)$$, $$poly_{R_r}(x)$$ and $$poly_{R_o}(x)$$ are constructed using Lagrange interpolation.\\
+polynomial $$poly_{op}(x)$$ is constructed such that passes through points $$(g^i,id_{opcode_i})$$, $$i=1,2,...,s$$.\\
+polynomial $$poly_{R_l}(x)$$ is constructed such that passes through points $$(g^i,num_{R_{l_i}})$$, $$i=1,2,...,s$$ where $$num_{R_{l_i}} is the number of register in left input.\\ 
+polynomial $$poly_{R_r}(x)$$ is constructed such that passes through points $$(g^i,num_{R_{r_i}})$$, $$i=1,2,...,s$$ where $$num_{R_{r_i}} is the number of register in right input.\\ 
+polynomial $$poly_{R_o}(x)$$ is constructed such that passes through points $$(g^i,num_{R_{o_i}})$$, $$i=1,2,...,s$$ where $$num_{R_{o_i}} is the number of register in output.\\ 
