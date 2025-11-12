@@ -4,7 +4,7 @@ $$opcode_i\hspace{3mm}R_{l_i}, \hspace{2mm}R_{r_i},\hspace{2mm}R_{o_i}$$
 
 where $$i=1,2,..,s$$.
 
-Corresponding to program, four polynomials $$poly^{Com_{prog}}_{op}(x)$$, $$poly_{R_l}(x)$$, $$poly_{R_r}(x)$$ and $$poly_{R_o}(x)$$ are constructed using Lagrange interpolation.
+Corresponding to program, four polynomials $$poly_{op}^{Com_{prog}}(x)$$, $$poly_{R_l}(x)$$, $$poly_{R_r}(x)$$ and $$poly_{R_o}(x)$$ are constructed using Lagrange interpolation.
 
 polynomial $$poly_{op}(x)$$ is constructed such that passes through points $$(g^i,id_{opcode_i})$$, $$i=1,2,...,s$$.
 
