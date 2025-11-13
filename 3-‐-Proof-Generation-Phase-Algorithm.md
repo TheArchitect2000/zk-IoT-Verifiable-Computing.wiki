@@ -1,3 +1,5 @@
+Proof($$\mathbb{F}$$, program, $$X$$)
+
 1- The Prover executes program and commits to execution as following:
 
 1-1 The Prover constructs $$3c$$ polynomials $$poly_{R_{l_1}}^{prover}(x)$$,..., $$poly_{R_{l_c}}^{prover}(x)$$, $$poly_{R_{r_1}}^{prover}(x)$$,..., $$poly_{R_{r_c}}^{prover}$$, $$poly_{R_{o_1}}^{prover}(x)$$,..., $$poly_{R_{o_c}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$w$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2,...,c$$) are $$\frac{w}{c}$$-bits. These polynomials are constructed on chunks.   
