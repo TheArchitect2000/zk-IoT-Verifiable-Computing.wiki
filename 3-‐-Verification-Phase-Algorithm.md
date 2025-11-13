@@ -3,3 +3,5 @@ Verify($$\mathbb{F}$$, $$Com=(Com_0^{kzg},Com_1^{kzg})$$, $$\pi$$): This functio
 1. $$e(Com_0^{kzg}-[num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}]_1,[1]_1)==e(\pi_0^{kzg},[x-g^r]_1)$$. This equality is check by using commitment in blockchain.
 
 2. $$e(Com_1^{kzg}-[id_{opcode_r}]_1,[1]_1)==e(\pi_1^{kzg},[x-g^r]_1)$$. This equality is check by using commitment in blockchain.
+
+3. $$e(Com_2^{kzg}-[v_{R_{l_{r_1}}}+v_{R_{l_{r_2}}}+...+v_{R_{o_{r_c}}}]_1,[1]_1)==e(\pi_2^{kzg},[x-g^r]_1)$$. This equality is check by using commitment to execution sent by the Prover.
