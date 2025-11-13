@@ -32,4 +32,12 @@ $$\pi_2^{kzg}=Com_{q_2}^{kzg}$$ where
 
 $$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}})}{x-g^r}$$,
 $$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)$$
+
+
+The outputs of this phase are:
+- $$num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_0^{kzg}$$
+
+- $$id_{opcode_r}$$, $$\pi_1^{kzg}$$
+ 
+- $$v_{R_{l_{r1}}}$$,..., $$v_{R_{l_{rc}}}$$, $$v_{R_{r_{r1}}}$$,..., $$v_{R_{r_{rc}}}$$, $$v_{R_{o_{r1}}}$$,..., $$v_{R_{o_{rc}}}$$  and $$\pi_2^{kzg}$$ 
  
