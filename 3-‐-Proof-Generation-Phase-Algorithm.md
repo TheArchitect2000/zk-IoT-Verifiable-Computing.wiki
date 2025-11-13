@@ -40,7 +40,7 @@ $$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)$$
 
 The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{3c+7})$$ where
 
-$$\pi_1=Com_2^{kzg}$$, $$\pi_2=v$$, $$\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=\pi_0^{kzg}$$, $$\pi_5=id_{opcode_r}$$, $$\pi_6=\pi_1^{kzg}$$, $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{r_c}}}$$, $$\pi_{c+7}=v_{R_{r_{r1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{r_c}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{r_c}}}$$  and $$\pi_{3c+7}=\pi_2^{kzg}$$ 
+$$\pi_1=Com_2^{kzg},\hspace{2mm}\pi_2=v,\hspace{2mm}\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}},\hspace{2mm}\pi_4=\pi_0^{kzg},\hspace{2mm}\pi_5=id_{opcode_r},\hspace{2mm}\pi_6=\pi_1^{kzg},\hspace{2mm}\pi_7=v_{R_{l_{r1}}},...,\hspace{2mm}\pi_{c+6}=v_{R_{l_{r_c}}},\hspace{2mm}\pi_{c+7}=v_{R_{r_{r1}}},...,\hspace{2mm}\pi_{2c+6}=v_{R_{r_{r_c}}},\hspace{2mm}\pi_{2c+7}=v_{R_{o_{r1}}},...,\hspace{2mm}\pi_{3c+6}=v_{R_{o_{r_c}}}$$  and $$\pi_{3c+7}=\pi_2^{kzg}$$ 
 
 
  
