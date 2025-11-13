@@ -40,4 +40,6 @@ The outputs of this phase are:
 - $$\pi_3=id_{opcode_r}$$ and $$\pi_4=\pi_1^{kzg}$$
  
 - $$\pi_5=v_{R_{l_{r1}}}$$,..., $$\pi_{c+4}=v_{R_{l_{r_c}}}$$, $$\pi_{c+5}=v_{R_{r_{r1}}}$$,..., $$\pi_{2c+4}=v_{R_{r_{r_c}}}$$, $$\pi_{2c+5}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+4}=v_{R_{o_{r_c}}}$$  and $$\pi_{3c+5}=\pi_2^{kzg}$$ 
+
+$$\pi=(\pi_1,\pi_2,...,\pi_{3c+5})$$
  
