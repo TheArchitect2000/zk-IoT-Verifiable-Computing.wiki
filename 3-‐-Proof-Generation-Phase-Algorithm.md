@@ -16,7 +16,7 @@
    
 2- The Verifier selects a random number $$r\in\{1,2,...,s\}$$ and sends it to the Prover.
 
-3- The Prover wants to prove that line $$r$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^r}=num_{R_{l_r}}$$, $$poly_{R_r}^{prover}(g^r}=num_{R_{r_r}}$$, $$poly_{R_o}^{prover}(g^r}=num_{R_{o_r}}$$ and $$poly_{op}^{prover}(g^r}=id_{opcode_r}$$. To do that, the Prover do the following stages:
+3- The Prover wants to prove that line $$r$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^r)=num_{R_{l_r}}$$, $$poly_{R_r}^{prover}(g^r)=num_{R_{r_r}}$$, $$poly_{R_o}^{prover}(g^r)=num_{R_{o_r}}$$ and $$poly_{op}^{prover}(g^r)=id_{opcode_r}$$. To do that, the Prover do the following stages:
 
 3-1 The Prover constructs polynomials  $$poly_{R_l}^{prover}(x)$$, $$poly_{R_r}^{prover}(x)$$, $$poly_{R_o}^{prover}(x)$$, $$poly_{op}^{prover}(x)$$.
 
