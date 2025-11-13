@@ -38,12 +38,9 @@ $$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}})}{x-g^r}$$,
 $$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)$$
 
 
-The outputs of this phase are:
-- $$\pi_1=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$ and $$\pi_2=\pi_0^{kzg}$$
+The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{3c+7})$$ where
 
-- $$\pi_3=id_{opcode_r}$$ and $$\pi_4=\pi_1^{kzg}$$
- 
-- $$\pi_5=v_{R_{l_{r1}}}$$,..., $$\pi_{c+4}=v_{R_{l_{r_c}}}$$, $$\pi_{c+5}=v_{R_{r_{r1}}}$$,..., $$\pi_{2c+4}=v_{R_{r_{r_c}}}$$, $$\pi_{2c+5}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+4}=v_{R_{o_{r_c}}}$$  and $$\pi_{3c+5}=\pi_2^{kzg}$$ 
+$$\pi_1=Com_2^{kzg}$$, $$\pi_2=v$$, $$\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=\pi_0^{kzg}$$, $$\pi_5=id_{opcode_r}$$, $$\pi_6=\pi_1^{kzg}$$, $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{r_c}}}$$, $$\pi_{c+7}=v_{R_{r_{r1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{r_c}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{r_c}}}$$  and $$\pi_{3c+7}=\pi_2^{kzg}$$ 
 
-$$\pi=(\pi_1,\pi_2,...,\pi_{3c+5})$$
+
  
