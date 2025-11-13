@@ -1,0 +1,1 @@
+Verify($$\mathbb{F}$$, $$Com=(Com_0^{kzg},Com_1^{kzg})$$, $$\pi$$): This function outputs $$1$$ if
