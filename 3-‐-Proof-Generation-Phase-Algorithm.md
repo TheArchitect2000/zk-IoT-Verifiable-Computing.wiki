@@ -20,15 +20,15 @@ Proof($$\mathbb{F}$$, program, $$X$$)
 
 3- The Prover sends value $$\pi_2=v$$ of output register of line $$r$$.
 
-4- The Prover wants to prove that line $$r$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^r)=num_{R_{l_r}}$$, $$poly_{R_r}^{prover}(g^r)=num_{R_{r_r}}$$, $$poly_{R_o}^{prover}(g^r)=num_{R_{o_r}}$$ and $$poly_{op}^{prover}(g^r)=id_{opcode_r}$$. To do that, the Prover do the following stages:
+4- The Prover wants to prove that line $$r$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^r)=num_{R_{l_r}}$$, $$poly_{R_r}^{prover}(g^r)=num_{R_{r_r}}$$, $$poly_{R_o}^{prover}(g^r)=num_{R_{o_r}}$$ and $$poly_{instruction}^{prover}(g^r)=id_{instruction_r}$$. To do that, the Prover do the following stages:
 
-4-1 The Prover constructs polynomials  $$poly_{R_l}^{prover}(x)$$, $$poly_{R_r}^{prover}(x)$$, $$poly_{R_o}^{prover}(x)$$, $$poly_{op}^{prover}(x)$$.
+4-1 The Prover constructs polynomials  $$poly_{R_l}^{prover}(x)$$, $$poly_{R_r}^{prover}(x)$$, $$poly_{R_o}^{prover}(x)$$, $$poly_{instruction}^{prover}(x)$$.
 
-4-2 The Prover constructs two polynomials $$p_0(x)=poly_{R_l}^{prover}(x)+poly_{R_r}^{prover}(x)+poly_{R_o}^{prover}(x)$$ and $$p_1(x)=poly_{op}^{prover}(x)$$.
+4-2 The Prover constructs two polynomials $$p_0(x)=poly_{R_l}^{prover}(x)+poly_{R_r}^{prover}(x)+poly_{R_o}^{prover}(x)$$ and $$p_1(x)=poly_{instruction}^{prover}(x)$$.
 
-4-3 The Prover constructs $$q_0(x)=\frac{p_0(x)-(num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}})}{x-g^r} $$ and $$q_1(x)=\frac{p_1(x)-id_{opcode_r}}{x-g^r}$$.
+4-3 The Prover constructs $$q_0(x)=\frac{p_0(x)-(num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}})}{x-g^r} $$ and $$q_1(x)=\frac{p_1(x)-id_{instruction_r}}{x-g^r}$$.
 
-4-4 The Prover sends proofs $$pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=\pi_0^{kzg}=Com_{q_0}^{kzg}$$, $$\pi_5=id_{opcode_r}$$ and $$\pi_6=\pi_1^{kzg}=Com_{q_1}^{kzg}$$ to the Verifier.
+4-4 The Prover sends proofs $$pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=\pi_0^{kzg}=Com_{q_0}^{kzg}$$, $$\pi_5=id_{instruction_r}$$ and $$\pi_6=\pi_1^{kzg}=Com_{q_1}^{kzg}$$ to the Verifier.
 
 5- Also, the Prover should send values of the registers in line $$r$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{rc}}}$$, $$\pi_{c+7}=v_{R_{r_{r1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{rc}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{rc}}}$$ along with the following proof:
 
