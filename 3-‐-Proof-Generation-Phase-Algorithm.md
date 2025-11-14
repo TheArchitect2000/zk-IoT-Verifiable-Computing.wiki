@@ -7,10 +7,10 @@ Proof($$\mathbb{F}$$, program, $$X$$)
 
  The polynomial $$poly_{R_{l_j}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{l_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{l_{ij}}}$$ is value of $$j^{th}$$ chunk of the left input in line $$i$$. 
 
- The polynomial $$poly_{R_{r_j}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{r_{i_j}}})$$, $$i=1,2,...,s$$, where $$v_{R_{r_{ij}}}$$ is value of $$j^{th}$$ chunk of the right input in line $$i$$.  
+ The polynomial $$poly_{R_{r_j}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{r_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{r_{ij}}}$$ is value of $$j^{th}$$ chunk of the right input in line $$i$$.  
 
  
-  The polynomial $$poly_{R_{o_j}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{o_{i_j}}})$$, $$i=1,2,...,s$$, where $$v_{R_{o_{i_j}}}$$ is value of $$j^{th}$$ chunk of the output in line $$i$$. 
+  The polynomial $$poly_{R_{o_j}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{o_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{o_{ij}}}$$ is value of $$j^{th}$$ chunk of the output in line $$i$$. 
 
 1-2 The Prover commits to $$3c$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{R_{l_1}}^{prover}}^{kzg}$$,..., $$Com_{poly_{R_{l_c}}^{prover}}^{kzg}$$, $$Com_{poly_{R_{r_1}}^{prover}}^{kzg}$$,..., $$Com_{poly_{R_{r_c}}^{prover}}^{kzg}$$, $$Com_{poly_{R_{o_1}}^{prover}}^{kzg}$$,..., $$Com_{poly_{R_{o_c}}^{prover}}^{kzg}$$.
 
@@ -30,17 +30,17 @@ Proof($$\mathbb{F}$$, program, $$X$$)
 
 4-4 The Prover sends proofs $$\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=\pi_0^{kzg}=Com_{q_0}^{kzg}$$, $$\pi_5=id_{instruction_r}$$ and $$\pi_6=\pi_1^{kzg}=Com_{q_1}^{kzg}$$ to the Verifier.
 
-5- Also, the Prover should send values of the registers in line $$r$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{r_1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{r_c}}}$$, $$\pi_{c+7}=v_{R_{r_{r_1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{r_c}}}$$, $$\pi_{2c+7}=v_{R_{o_{r_1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{r_c}}}$$ along with the following proof:
+5- Also, the Prover should send values of the registers in line $$r$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{rc}}}$$, $$\pi_{c+7}=v_{R_{r_{r_1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{rc}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{rc}}}$$ along with the following proof:
 
 $$\pi_{3c+7}=\pi_2^{kzg}=Com_{q_2}^{kzg}$$ where
 
-$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r_1}}}+...+v_{R_{o_{r_c}}})}{x-g^r}$$,
+$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}})}{x-g^r}$$,
 $$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)$$
 
 
 The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{3c+7})$$ where
 
-$$\pi_1=Com_2^{kzg},\hspace{2mm}\pi_2=v,\hspace{2mm}\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}},\hspace{2mm}\pi_4=\pi_0^{kzg},\hspace{2mm}\pi_5=id_{instruction_r},\hspace{2mm}\pi_6=\pi_1^{kzg},\hspace{2mm}\pi_7=v_{R_{l_{r_1}}},...,\hspace{2mm}\pi_{c+6}=v_{R_{l_{r_c}}},$$ $$\pi_{c+7}=v_{R_{r_{r_1}}},...,\hspace{2mm}\pi_{2c+6}=v_{R_{r_{r_c}}},\hspace{2mm}\pi_{2c+7}=v_{R_{o_{r_1}}},...,\hspace{2mm}\pi_{3c+6}=v_{R_{o_{r_c}}},\hspace{2mm}\pi_{3c+7}=\pi_2^{kzg}$$ 
+$$\pi_1=Com_2^{kzg},\hspace{2mm}\pi_2=v,\hspace{2mm}\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}},\hspace{2mm}\pi_4=\pi_0^{kzg},\hspace{2mm}\pi_5=id_{instruction_r},\hspace{2mm}\pi_6=\pi_1^{kzg},\hspace{2mm}\pi_7=v_{R_{l_{r1}}},...,\hspace{2mm}\pi_{c+6}=v_{R_{l_{rc}}},$$ $$\pi_{c+7}=v_{R_{r_{r1}}},...,\hspace{2mm}\pi_{2c+6}=v_{R_{r_{rc}}},\hspace{2mm}\pi_{2c+7}=v_{R_{o_{r1}}},...,\hspace{2mm}\pi_{3c+6}=v_{R_{o_{rc}}},\hspace{2mm}\pi_{3c+7}=\pi_2^{kzg}$$ 
 
 
  
