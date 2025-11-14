@@ -1,5 +1,5 @@
 
-Since decomposability is satisfied by all instructions in the RISC-V instruction set. Therefore, for each instruction with $$id=i$$ ($$i=1,2,..,n$$) and $$w-$$bits inputs, $$c$$ equal sub-lookup tables $$T_{i1}$$,..., $$T_{ic}$$ with $$2^{2\frac{w}{c}}$$ rows, for $$\frac{w}{c}$$-bits inputs can be constructed, where $$n$$ is the number of instructions. $$T_{i1}$$,..., $$T_{ic}$$ are decomposition of lookup table $$T_i$$ for instruction with $$id=i$$ that has $$2^{2w}$$ rows for $$w-$$bits inputs.
+Since decomposability is satisfied by all instructions in the RISC-V instruction set. Therefore, for each instruction with $$id=i$$ ($$i=1,2,..,n$$) and $$w$$-bits inputs, $$c$$ equal sub-lookup tables $$T_{i1}$$,..., $$T_{ic}$$ with $$2^{2\frac{w}{c}}$$ rows, for $$\frac{w}{c}$$-bits inputs can be constructed, where $$n$$ is the number of instructions. $$T_{i1}$$,..., $$T_{ic}$$ are decomposition of lookup table $$T_i$$ for instruction with $$id=i$$ that has $$2^{2w}$$ rows for $$w$$-bits inputs.
 
 Also, in this schema, need to a polynomial commitment schema. If use KZG polynomial commitment schema, then need to  proving key $$pk$$ and verifying key $$vk$$ as following:
 
