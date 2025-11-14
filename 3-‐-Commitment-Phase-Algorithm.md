@@ -4,9 +4,9 @@ $$instruction_i\hspace{3mm}R_{l_i}, \hspace{2mm}R_{r_i},\hspace{2mm}R_{o_i}$$
 
 where $$i=1,2,..,s$$.
 
-Corresponding to program, four polynomials $$poly_{op}^{Com_{prog}}(x)$$, $$poly_{R_l}^{Com_{prog}}(x)$$, $$poly_{R_r}^{Com_{prog}}(x)$$ and $$poly_{R_o}^{Com_{prog}}(x)$$ are constructed using Lagrange interpolation.
+Corresponding to program, four polynomials $$poly_{instruction}^{Com_{prog}}(x)$$, $$poly_{R_l}^{Com_{prog}}(x)$$, $$poly_{R_r}^{Com_{prog}}(x)$$ and $$poly_{R_o}^{Com_{prog}}(x)$$ are constructed using Lagrange interpolation.
 
-polynomial $$poly_{op}^{Com_{prog}}(x)$$ is constructed such that passes through points $$(g^i,id_{instruction_i})$$, $$i=1,2,...,s$$.
+polynomial $$poly_{instruction}^{Com_{prog}}(x)$$ is constructed such that passes through points $$(g^i,id_{instruction_i})$$, $$i=1,2,...,s$$.
 
 polynomial $$poly_{R_l}^{Com_{prog}}(x)$$ is constructed such that passes through points $$(g^i,num_{R_{l_i}})$$, $$i=1,2,...,s$$ where $$num_{R_{l_i}}$$ is the number of register in left input.
 
