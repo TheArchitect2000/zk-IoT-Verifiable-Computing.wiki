@@ -70,4 +70,4 @@ $$T_{31}=T_{32}=\begin{pmatrix}
 1&1&1&1&0&0
 \end{pmatrix}$$
 
-Here, $$s=4$$. Assume, $$p=7$$ and $$g=2$$ is a generator of $$\mathbb{F}_p=\mathbb{F}_7$$. Also, assume $$\tau=3$$ a random number of $$\mathbb{F}_7$$. Therefore, $$pk=(g,g\tau,g\tau^2,g\tau^3,g\tau^4)=(2,6,4,5,1)$$ and $$vk=(g,g\tau)=(2,6)$$ are proving key and verifying key for KZG polynomial commitment schema.
+Here, $$s=4$$. Assume, $$p=7$$ and $$g=3$$ is a generator of $$\mathbb{F}_p=\mathbb{F}_7$$. Also, assume $$\tau=2$$ a random number of $$\mathbb{F}_7$$. Therefore, $$pk=(g,g\tau,g\tau^2,g\tau^3,g\tau^4)=(3,6,5,3,6)$$ and $$vk=(g,g\tau)=(3,6)$$ are proving key and verifying key for KZG polynomial commitment schema.
