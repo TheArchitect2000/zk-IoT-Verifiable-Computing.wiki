@@ -10,8 +10,7 @@ Assume, $$w=4$$ and $$c=2$$. Therefore, have $$2$$ equal sub-lookup tables $$T_{
 
 Assume, $$id_{and}=1$$, $$id_{or}=2$$ and $$id_{xor}=3$$. Therefore, have
 
-$$T_{11}=T_{12}=$$
-$\begin{pmatrix} 0 & 0 & 0 & 0 & 0 & 0\\ 
+$$T_{11}=T_{12}=\begin{pmatrix} 0 & 0 & 0 & 0 & 0 & 0\\ 
 0 & 0 & 0 & 1 & 0 & 0\\
  0&0&1&0&0&0\\
  0&0&1&1&0&0\\
@@ -19,4 +18,4 @@ $\begin{pmatrix} 0 & 0 & 0 & 0 & 0 & 0\\
  0&1&0&1&0&1\\ 
 0&1&1&0&0&0\\
  0&1&1&1&0&1 
-\end{pmatrix}$
+\end{pmatrix}$$
