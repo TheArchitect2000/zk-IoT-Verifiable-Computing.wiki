@@ -6,6 +6,6 @@ polynomial $$poly_{instruction}^{Com_{prog}}(x)$$ is constructed such that passe
 polynomial $$poly_{R_l}^{Com_{prog}}(x)$$ is constructed such that passes through points $$(g,num_{R_{l_1}})=(3,2)$$, $$(g^2,num_{R_{l_2}})=(2,3)$$, $$(g^3,num_{R_{l_3}})=(6,1)$$ and $$(g^4,num_{R_{l_4}})=(4,2)$$. Therefore, $$poly_{R_l}^{Com_{prog}}(x)=2L_1(x)+3L_2(x)+L_3(x)+2L_4(x)=x^3+2x^2+5x+5$$ 
 
 
-polynomial $$poly_{R_r}^{Com_{prog}}(x)$$ is constructed such that passes through points $$(g,num_{R_{r_1}})=(3,3)$$, $$(g^2,num_{R_{r_2}})=(2,4)$$, $$(g^3,num_{R_{r_3}})=(6,5)$$ and $$(g^4,num_{R_{r_4}})=(4,5)$$.
+polynomial $$poly_{R_r}^{Com_{prog}}(x)$$ is constructed such that passes through points $$(g,num_{R_{r_1}})=(3,3)$$, $$(g^2,num_{R_{r_2}})=(2,4)$$, $$(g^3,num_{R_{r_3}})=(6,5)$$ and $$(g^4,num_{R_{r_4}})=(4,5)$$. Therefore, $$poly_{R_r}^{Com_{prog}}(x)=3L_1(x)+4L_2(x)+5L_3(x)+5L_4(x)=5x^3+2x^2+6x$$ 
 
 polynomial $$poly_{R_o}^{Com_{prog}}(x)$$ is constructed such that passes through points $$(g,num_{R_{o_1}})=(3,1)$$, $$(g^2,num_{R_{o_2}})=(2,2)$$, $$(g^3,num_{R_{o_3}})=(6,3)$$ and $$(g^4,num_{R_{o_4}})=(4,4)$$.
