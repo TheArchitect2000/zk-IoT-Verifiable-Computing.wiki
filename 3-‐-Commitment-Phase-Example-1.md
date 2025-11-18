@@ -13,4 +13,4 @@ polynomial $$poly_{R_o}^{Com_{prog}}(x)$$ is constructed such that passes throug
 
 Using a polynomial commitment schema  commit to these four polynomial. Here, use KZG commitment schema. Therefore, $$Com_{poly_{instruction}^{Com_{prog}}}^{kzg}=2pk(3)+pk(2)+5pk(1)=2(3)+5+5(6)=41\equiv 6(\textrm{mod}7)$$, $$Com_{poly_{R_l}^{Com_{prog}}}^{kzg}=pk(3)+2pk(2)+5pk(1)+5pk(0)=3+2(5)+5(6)+5(3)=58\equiv 2(\textrm{mod}7)$$,  $$Com_{poly_{R_r}^{Com_{prog}}}^{kzg}=5pk(3)+2pk(2)+6pk(1)=5(3)+2(5)+6(6)=61\equiv 5(\textrm{mod}7)$$ and  $$Com_{poly_{R_o}^{Com_{prog}}}^{kzg}=3pk(3)+3pk(2)+4pk(1)=48\equiv 6(\textrm{mod}7)$$.
 
-outputs of this phase are two commitments $$Com_0=Com_{poly_{R_l}^{Com_{prog}}}^{kzg}+Com_{poly_{R_r}^{Com_{prog}}}^{kzg}+Com_{poly_{R_o}^{Com_{prog}}}^{kzg}$$ and $$Com_1=Com_{poly_{instruction}}^{kzg}$$.
+outputs of this phase are two commitments $$Com_0=Com_{poly_{R_l}^{Com_{prog}}}^{kzg}+Com_{poly_{R_r}^{Com_{prog}}}^{kzg}+Com_{poly_{R_o}^{Com_{prog}}}^{kzg}=13\equiv 6(\textrm{mod}7)$$ and $$Com_1=Com_{poly_{instruction}}^{kzg}=6$$.
