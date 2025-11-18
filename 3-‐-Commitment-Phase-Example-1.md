@@ -10,3 +10,6 @@ polynomial $$poly_{R_r}^{Com_{prog}}(x)$$ is constructed such that passes throug
 
 polynomial $$poly_{R_o}^{Com_{prog}}(x)$$ is constructed such that passes through points $$(g,num_{R_{o_1}})=(3,1)$$, $$(g^2,num_{R_{o_2}})=(2,2)$$, $$(g^3,num_{R_{o_3}})=(6,3)$$ and $$(g^4,num_{R_{o_4}})=(4,4)$$.
 
+Using a polynomial commitment schema  commit to these four polynomial. Here, use KZG commitment schema. Theses commitments are shown by $$Com_{poly_{instruction}^{Com_{prog}}}^{kzg}$$, $$Com_{poly_{R_l}^{Com_{prog}}}^{kzg}$$,  $$Com_{poly_{R_r}^{Com_{prog}}}^{kzg}$$ and  $$Com_{poly_{R_o}^{Com_{prog}}}^{kzg}$$, where $$Com_{poly}^{kzg}=\sum_{i=0}^{deg_{poly}}poly_i\hspace{1mm}pk(i)$$ and $$poly_i$$ is coefficient of $$x^i$$ in polynomial $$poly(x)$$.
+
+outputs of this phase are two commitments $$Com_0=Com_{poly_{R_l}^{Com_{prog}}}^{kzg}+Com_{poly_{R_r}^{Com_{prog}}}^{kzg}+Com_{poly_{R_o}^{Com_{prog}}}^{kzg}$$ and $$Com_1=Com_{poly_{instruction}}^{kzg}$$.
