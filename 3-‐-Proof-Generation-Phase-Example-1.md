@@ -4,7 +4,7 @@ Assume, initial values of registers are $$R_1^{(1)}=3$$, $$R_2^{(1)}=2$$, $$R_3^
 
 1- The Prover executes program and commits to execution as following:
 
-1-1 The Prover constructs $$6$$ polynomials $$poly_{R_{l_1}}^{prover}(x)$$, $$poly_{R_{l_2}}^{prover}(x)$$, $$poly_{R_{r_1}}^{prover}(x)$$, $$poly_{R_{r_2}}^{prover}(x)$$, $$poly_{R_{o_1}}^{prover}(x)$$, $$poly_{R_{o_2}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$w$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2,...,c$$) are $$\frac{w}{c}$$-bits. These polynomials are constructed on chunks.   
+1-1 The Prover constructs $$6$$ polynomials $$poly_{R_{l_1}}^{prover}(x)$$, $$poly_{R_{l_2}}^{prover}(x)$$, $$poly_{R_{r_1}}^{prover}(x)$$, $$poly_{R_{r_2}}^{prover}(x)$$, $$poly_{R_{o_1}}^{prover}(x)$$, $$poly_{R_{o_2}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$4$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2$$) are $$2$$-bits. These polynomials are constructed on chunks.   
 
 
 The polynomial $$poly_{R_{l_1}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{l_{11}}})=(3,2)$$, $$(g^2, v_{R_{l_{21}}})=(2,2)$$, $$(g^3, v_{R_{l_{31}}})=(6,2)$$, $$(g^4, v_{R_{l_{41}}})=(4,2)$$, where $$v_{R_{l_{i1}}}$$ is value of the first chunk of the left input in line $$i$$. Therefore, $$poly_{R_{l_1}}^{prover}(x)=2L_1(x)+2L_2(x)+2L_3(x)+2L_4(x)=2$$.
