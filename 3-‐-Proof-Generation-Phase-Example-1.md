@@ -1,6 +1,6 @@
 Proof($$\mathbb{F}$$, program, $$X$$)
 
-Assume, initial values of registers are $$R_1^{(1)}=3$$, $$R_2^{(1)}=2$$, $$R_3^{(1)}=2$$, $$R_4^{(1)}=3$$ and $$R_5^{(1)}=4$$. Therefore, $$X=(3,2,2,3,5)$$.
+Assume, initial values of registers are $$R_1^{(1)}=3$$, $$R_2^{(1)}=2$$, $$R_3^{(1)}=2$$, $$R_4^{(1)}=3$$ and $$R_5^{(1)}=5$$. Therefore, $$X=(3,2,2,3,5)$$.
 
 1- The Prover executes program and commits to execution as following:
 
