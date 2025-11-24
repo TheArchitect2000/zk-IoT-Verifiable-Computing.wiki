@@ -48,7 +48,7 @@ $$Com_{poly_{R_{o_1}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\
 
 4-3 The Prover constructs $$q_0(x)=\frac{p_0(x)-(num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}})}{x-g^2}=\frac{2x^3+x+5-(3+4+2)}{x-2}=2x^2+4x+2 $$ and $$q_1(x)=\frac{p_1(x)-id_{instruction_2}}{x-g^2}=\frac{2x^3+x^2+5x-2}{x-2}=2x^2+5x+1$$.
 
-4-4 The Prover sends proofs $$\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=\pi_0^{kzg}=Com_{q_0}^{kzg}$$, $$\pi_5=id_{instruction_r}$$ and $$\pi_6=\pi_1^{kzg}=Com_{q_1}^{kzg}$$ to the Verifier.
+4-4 The Prover sends proofs $$\pi_3=num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}}=3+4+2=9\equiv 2(mod\hspace{2mm}7)$$, $$\pi_4=\pi_0^{kzg}=Com_{q_0}^{kzg}=2pk(2)+4pk(1)+2pk(0)=40\equiv 5(mod\hspace{2mm}7)$$, $$\pi_5=id_{instruction_2}=id_{or}=2$$ and $$\pi_6=\pi_1^{kzg}=Com_{q_1}^{kzg}=2pk(2)+5pk(1)+pk(0)=37\equiv 2(mod\hspace{2mm}7)$$ to the Verifier.
 
 5- Also, the Prover should send values of the registers in line $$r$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{rc}}}$$, $$\pi_{c+7}=v_{R_{r_{r_1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{rc}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{rc}}}$$ along with the following proof:
 
