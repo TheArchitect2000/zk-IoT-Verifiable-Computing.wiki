@@ -44,9 +44,9 @@ $$Com_{poly_{R_{o_1}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\
 
 4-1 The Prover constructs polynomials  $$poly_{R_l}^{prover}(x)=x^3+2x^2+5x+5$$, $$poly_{R_r}^{prover}(x)=5x^3+2x^2+6x$$, $$poly_{R_o}^{prover}(x)=3x^3+3x^2+4x$$, $$poly_{instruction}^{prover}(x)=2x^3+x^2+5x$$.
 
-4-2 The Prover constructs two polynomials $$p_0(x)=poly_{R_l}^{prover}(x)+poly_{R_r}^{prover}(x)+poly_{R_o}^{prover}(x)$$ and $$p_1(x)=poly_{instruction}^{prover}(x)$$.
+4-2 The Prover constructs two polynomials $$p_0(x)=poly_{R_l}^{prover}(x)+poly_{R_r}^{prover}(x)+poly_{R_o}^{prover}(x)=2x^3+x+5$$ and $$p_1(x)=poly_{instruction}^{prover}(x)=2x^3+x^2+5x$$.
 
-4-3 The Prover constructs $$q_0(x)=\frac{p_0(x)-(num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}})}{x-g^r} $$ and $$q_1(x)=\frac{p_1(x)-id_{instruction_r}}{x-g^r}$$.
+4-3 The Prover constructs $$q_0(x)=\frac{p_0(x)-(num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}})}{x-g^2}=\frac{2x^3+x+5-(3+4+2)}{x-2}=2x^2+4x+2 $$ and $$q_1(x)=\frac{p_1(x)-id_{instruction_2}}{x-g^2}=\frac{2x^3+x^2+5x-2}{x-2}=2x^2+5x+1$$.
 
 4-4 The Prover sends proofs $$\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=\pi_0^{kzg}=Com_{q_0}^{kzg}$$, $$\pi_5=id_{instruction_r}$$ and $$\pi_6=\pi_1^{kzg}=Com_{q_1}^{kzg}$$ to the Verifier.
 
