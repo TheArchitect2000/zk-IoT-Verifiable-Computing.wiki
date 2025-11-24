@@ -19,3 +19,36 @@ The polynomial $$poly_{R_{l_2}}^{prover}(x)$$ is constructed such that passes th
   The polynomial $$poly_{R_{o_1}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{11}}})=(3,2)$$, $$(g^2, v_{R_{r_{21}}})=(2,3)$$, $$(g^3, v_{R_{r_{31}}})=(6,0)$$, $$(g^4, v_{R_{r_{41}}})=(4,2)$$,  where $$v_{R_{o_{i1}}}$$ is value of the first chunk of the output in line $$i$$. Therefore, $$poly_{R_{o_1}}^{prover}(x)=2L_1(x)+3L_2(x)+2L_4(x)=3x^3+5x^2+x+6$$. 
 
 The polynomial $$poly_{R_{o_2}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(2,0)$$, $$(g^3, v_{R_{r_{32}}})=(6,0)$$, $$(g^4, v_{R_{r_{42}}})=(4,1)$$,  where $$v_{R_{o_{i2}}}$$ is value of the second chunk of the output in line $$i$$. Therefore, $$poly_{R_{o_2}}^{prover}(x)=L_4(x)=5x^3+x^2+5x+2$$. 
+
+1-2 The Prover commits to $$6$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{R_{l_1}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+4pk(0)=62\equiv 6 (mod\hspace{2mm}7)$$, $$Com_{poly_{R_{l_2}}^{prover}}^{kzg}=0$$, $$Com_{poly_{R_{r_1}}^{prover}}^{kzg}=3pk(3)+pk(2)+3pk(0)=23\equiv 2 (mod\hspace{2mm}7)$$, $$Com_{poly_{R_{r_2}}^{prover}}^{kzg}=3pk(3)+5pk(2)+2pk(1)+pk(0)=49\equiv 0(mod\hspace{2mm}7)$$, $$Com_{poly_{R_{o_1}}^{prover}}^{kzg}$$,..., $$Com_{poly_{R_{o_c}}^{prover}}^{kzg}$$.
+
+1-3 The Prover sends $$\pi_1=Com_2^{kzg}=Com_{poly_{R_{l_1}}^{prover}}^{kzg}+....+Com_{poly_{R_{o_c}}^{prover}}^{kzg}$$ to the Verifier.
+   
+2- The Verifier selects a random number $$r\in\{1,2,...,s\}$$ and sends it to the Prover.
+
+3- The Prover sends value $$\pi_2=v$$ of output register of line $$r$$.
+
+4- The Prover wants to prove that line $$r$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^r)=num_{R_{l_r}}$$, $$poly_{R_r}^{prover}(g^r)=num_{R_{r_r}}$$, $$poly_{R_o}^{prover}(g^r)=num_{R_{o_r}}$$ and $$poly_{instruction}^{prover}(g^r)=id_{instruction_r}$$. To do that, the Prover do the following stages:
+
+4-1 The Prover constructs polynomials  $$poly_{R_l}^{prover}(x)$$, $$poly_{R_r}^{prover}(x)$$, $$poly_{R_o}^{prover}(x)$$, $$poly_{instruction}^{prover}(x)$$.
+
+4-2 The Prover constructs two polynomials $$p_0(x)=poly_{R_l}^{prover}(x)+poly_{R_r}^{prover}(x)+poly_{R_o}^{prover}(x)$$ and $$p_1(x)=poly_{instruction}^{prover}(x)$$.
+
+4-3 The Prover constructs $$q_0(x)=\frac{p_0(x)-(num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}})}{x-g^r} $$ and $$q_1(x)=\frac{p_1(x)-id_{instruction_r}}{x-g^r}$$.
+
+4-4 The Prover sends proofs $$\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=\pi_0^{kzg}=Com_{q_0}^{kzg}$$, $$\pi_5=id_{instruction_r}$$ and $$\pi_6=\pi_1^{kzg}=Com_{q_1}^{kzg}$$ to the Verifier.
+
+5- Also, the Prover should send values of the registers in line $$r$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{rc}}}$$, $$\pi_{c+7}=v_{R_{r_{r_1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{rc}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{rc}}}$$ along with the following proof:
+
+$$\pi_{3c+7}=\pi_2^{kzg}=Com_{q_2}^{kzg}$$ where
+
+$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}})}{x-g^r}$$,
+$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)$$
+
+
+The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{3c+7})$$ where
+
+$$\pi_1=Com_2^{kzg},\hspace{2mm}\pi_2=v,\hspace{2mm}\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}},\hspace{2mm}\pi_4=\pi_0^{kzg},\hspace{2mm}\pi_5=id_{instruction_r},\hspace{2mm}\pi_6=\pi_1^{kzg},\hspace{2mm}\pi_7=v_{R_{l_{r1}}},...,\hspace{2mm}\pi_{c+6}=v_{R_{l_{rc}}},$$ $$\pi_{c+7}=v_{R_{r_{r1}}},...,\hspace{2mm}\pi_{2c+6}=v_{R_{r_{rc}}},\hspace{2mm}\pi_{2c+7}=v_{R_{o_{r1}}},...,\hspace{2mm}\pi_{3c+6}=v_{R_{o_{rc}}},\hspace{2mm}\pi_{3c+7}=\pi_2^{kzg}$$ 
+
+
+ 
