@@ -40,9 +40,9 @@ $$Com_{poly_{R_{o_1}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\
 
 3- The Prover sends value $$\pi_2=v=2$$ of output register of line $$2$$.
 
-4- The Prover wants to prove that line $$r$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^r)=num_{R_{l_r}}$$, $$poly_{R_r}^{prover}(g^r)=num_{R_{r_r}}$$, $$poly_{R_o}^{prover}(g^r)=num_{R_{o_r}}$$ and $$poly_{instruction}^{prover}(g^r)=id_{instruction_r}$$. To do that, the Prover do the following stages:
+4- The Prover wants to prove that line $$2$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^2=2)=num_{R_{l_2}}=3$$, $$poly_{R_r}^{prover}(g^2=2)=num_{R_{r_2}}=4$$, $$poly_{R_o}^{prover}(g^2=2)=num_{R_{o_2}}=2$$ and $$poly_{instruction}^{prover}(g^2=2)=id_{instruction_2}=id_{or}=2$$. To do that, the Prover do the following stages:
 
-4-1 The Prover constructs polynomials  $$poly_{R_l}^{prover}(x)$$, $$poly_{R_r}^{prover}(x)$$, $$poly_{R_o}^{prover}(x)$$, $$poly_{instruction}^{prover}(x)$$.
+4-1 The Prover constructs polynomials  $$poly_{R_l}^{prover}(x)=x^3+2x^2+5x+5$$, $$poly_{R_r}^{prover}(x)=5x^3+2x^2+6x$$, $$poly_{R_o}^{prover}(x)=3x^3+3x^2+4x$$, $$poly_{instruction}^{prover}(x)=2x^3+x^2+5x$$.
 
 4-2 The Prover constructs two polynomials $$p_0(x)=poly_{R_l}^{prover}(x)+poly_{R_r}^{prover}(x)+poly_{R_o}^{prover}(x)$$ and $$p_1(x)=poly_{instruction}^{prover}(x)$$.
 
