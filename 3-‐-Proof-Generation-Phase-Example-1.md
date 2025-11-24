@@ -34,11 +34,11 @@ $$Com_{poly_{R_{o_1}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\
 
  $$Com_{poly_{R_{o_2}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+2pk(0)=56\equiv 0 (mod\hspace{2mm}7)$$.
 
-1-3 The Prover sends $$\pi_1=Com_2^{kzg}=Com_{poly_{R_{l_1}}^{prover}}^{kzg}+....+Com_{poly_{R_{o_c}}^{prover}}^{kzg}$$ to the Verifier.
+1-3 The Prover sends $$\pi_1=Com_2^{kzg}=Com_{poly_{R_{l_1}}^{prover}}^{kzg}+....+Com_{poly_{R_{o_2}}^{prover}}^{kzg}=10\equiv 3(mod\hspace{2mm}7)$$ to the Verifier.
    
-2- The Verifier selects a random number $$r\in\{1,2,...,s\}$$ and sends it to the Prover.
+2- The Verifier selects a random number $$r\in\{1,2,3,4\}$$, for example $$r=2$$ and sends it to the Prover.
 
-3- The Prover sends value $$\pi_2=v$$ of output register of line $$r$$.
+3- The Prover sends value $$\pi_2=v=2$$ of output register of line $$2$$.
 
 4- The Prover wants to prove that line $$r$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^r)=num_{R_{l_r}}$$, $$poly_{R_r}^{prover}(g^r)=num_{R_{r_r}}$$, $$poly_{R_o}^{prover}(g^r)=num_{R_{o_r}}$$ and $$poly_{instruction}^{prover}(g^r)=id_{instruction_r}$$. To do that, the Prover do the following stages:
 
