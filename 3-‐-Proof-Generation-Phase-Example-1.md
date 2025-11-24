@@ -20,7 +20,19 @@ The polynomial $$poly_{R_{l_2}}^{prover}(x)$$ is constructed such that passes th
 
 The polynomial $$poly_{R_{o_2}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(2,0)$$, $$(g^3, v_{R_{r_{32}}})=(6,0)$$, $$(g^4, v_{R_{r_{42}}})=(4,1)$$,  where $$v_{R_{o_{i2}}}$$ is value of the second chunk of the output in line $$i$$. Therefore, $$poly_{R_{o_2}}^{prover}(x)=L_4(x)=5x^3+x^2+5x+2$$. 
 
-1-2 The Prover commits to $$6$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{R_{l_1}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+4pk(0)=62\equiv 6 (mod\hspace{2mm}7)$$, $$Com_{poly_{R_{l_2}}^{prover}}^{kzg}=0$$, $$Com_{poly_{R_{r_1}}^{prover}}^{kzg}=3pk(3)+pk(2)+3pk(0)=23\equiv 2 (mod\hspace{2mm}7)$$, $$Com_{poly_{R_{r_2}}^{prover}}^{kzg}=3pk(3)+5pk(2)+2pk(1)+pk(0)=49\equiv 0(mod\hspace{2mm}7)$$, $$Com_{poly_{R_{o_1}}^{prover}}^{kzg}$$,..., $$Com_{poly_{R_{o_c}}^{prover}}^{kzg}$$.
+1-2 The Prover commits to $$6$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as 
+
+$$Com_{poly_{R_{l_1}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+4pk(0)=62\equiv 6 (mod\hspace{2mm}7)$$, 
+
+$$Com_{poly_{R_{l_2}}^{prover}}^{kzg}=0$$,
+
+$$Com_{poly_{R_{r_1}}^{prover}}^{kzg}=3pk(3)+pk(2)+3pk(0)=23\equiv 2 (mod\hspace{2mm}7)$$, 
+
+$$Com_{poly_{R_{r_2}}^{prover}}^{kzg}=3pk(3)+5pk(2)+2pk(1)+pk(0)=49\equiv 0(mod\hspace{2mm}7)$$, 
+
+$$Com_{poly_{R_{o_1}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\hspace{2mm}7)$$,
+
+ $$Com_{poly_{R_{o_2}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+2pk(0)=56\equiv 0 (mod\hspace{2mm}7)$$.
 
 1-3 The Prover sends $$\pi_1=Com_2^{kzg}=Com_{poly_{R_{l_1}}^{prover}}^{kzg}+....+Com_{poly_{R_{o_c}}^{prover}}^{kzg}$$ to the Verifier.
    
