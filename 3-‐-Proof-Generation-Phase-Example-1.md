@@ -38,7 +38,7 @@ $$Com_{poly_{R_{o_1}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\
    
 2- The Verifier selects a random number $$r\in\{1,2,3,4\}$$, for example $$r=2$$ and sends it to the Prover.
 
-3- The Prover sends value $$\pi_2=v=2$$ of output register of line $$2$$.
+3- The Prover sends value $$\pi_2=v=3$$ of output register of line $$2$$.
 
 4- The Prover wants to prove that line $$2$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^2=2)=num_{R_{l_2}}=3$$, $$poly_{R_r}^{prover}(g^2=2)=num_{R_{r_2}}=4$$, $$poly_{R_o}^{prover}(g^2=2)=num_{R_{o_2}}=2$$ and $$poly_{instruction}^{prover}(g^2=2)=id_{instruction_2}=id_{or}=2$$. To do that, the Prover do the following stages:
 
