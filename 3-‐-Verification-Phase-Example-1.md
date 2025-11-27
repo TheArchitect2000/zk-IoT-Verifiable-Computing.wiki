@@ -1,6 +1,6 @@
-Verify($$\mathbb{F}$$, $$Com=(Com_0^{kzg}=,Com_1^{kzg})$$, $$\pi$$): This function outputs $$1$$ if
+Verify($$\mathbb{F}$$, $$Com=(Com_0=6,Com_1=6)$$, $$\pi=(3,2,2,5,2,2,2,0,3,0,3,0,4)$$): This function outputs $$1$$ if
 
-1. $$e(Com_0^{kzg}-[num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}]_1,[1]_1)==e(\pi_0^{kzg},[x-g^r]_1)$$, where $$[x^i]_1=pk(i)=g\tau^i (mod\hspace{2mm}p)$$. Therefore for each $$a\in\mathbb{R}$$, $$[a]_1=[ax^0]_1=a[x^0]_1=a\hspace{1mm}pk(0)=ag$$. This equality is check by using commitment in blockchain.
+1. $$e(Com_0-[num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}]_1,[1]_1)==e(\pi_0^{kzg},[x-g^r]_1)$$, where $$[x^i]_1=pk(i)=g\tau^i (mod\hspace{2mm}p)$$. Therefore for each $$a\in\mathbb{R}$$, $$[a]_1=[ax^0]_1=a[x^0]_1=a\hspace{1mm}pk(0)=ag$$. This equality is check by using commitment in blockchain.
 
 2. $$e(Com_1^{kzg}-[id_{opcode_r}]_1,[1]_1)==e(\pi_1^{kzg},[x-g^r]_1)$$, where $$[x-g^r]_1=[x]_1-[g^r]_1=pk(1)-g^rpk(0)$$. This equality is check by using commitment in blockchain.
 
