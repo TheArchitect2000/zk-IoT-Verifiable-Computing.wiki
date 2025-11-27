@@ -4,7 +4,7 @@ Verify($$\mathbb{F}$$, $$Com=(Com_0,Com_1)$$, $$\pi$$): This function outputs $$
 
 2. $$e(Com_1-[id_{opcode_r}]_1,[1]_1)==e(\pi_6,[x-g^r]_1)$$, where $$[x-g^r]_1=[x]_1-[g^r]_1=pk(1)-g^rpk(0)$$. This equality is check by using commitment in blockchain.
 
-3. $$e(\pi_1-[v_{R_{l_{r_1}}}+v_{R_{l_{r_2}}}+...+v_{R_{o_{r_c}}}]_1,[1]_1)==e(\pi_{13},[x-g^r]_1)$$. 
+3. $$e(\pi_1-[v_{R_{l_{r1}}}+v_{R_{l_{r2}}}+...+v_{R_{o_{rc}}}]_1,[1]_1)==e(\pi_{13},[x-g^r]_1)$$. 
 
 This equality is check by using commitment to execution sent by the Prover.
 
