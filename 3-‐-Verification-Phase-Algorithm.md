@@ -11,4 +11,4 @@ This equality is check by using commitment to execution sent by the Prover.
 
 4. $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$ and $$v_{R_{o_{rj}}}$$ are in row $$idx_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}}+v_{R_{rj}}$$ of sub-lookup table $$T_{id_{opcode_r}j}$$ for $$j=1,2,..,c$$.
 
-5. $$v==\sum_{j=1}^{c} 2^{\frac{w}{c}(j-1)} v_{R_{o_{r_j}}}$$
+5. $$\pi_2==\sum_{j=1}^{c} 2^{\frac{w}{c}(j-1)} v_{R_{o_{r_j}}}$$
