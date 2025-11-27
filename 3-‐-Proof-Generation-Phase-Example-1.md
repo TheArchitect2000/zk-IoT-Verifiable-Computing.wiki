@@ -50,17 +50,16 @@ $$Com_{poly_{R_{o_1}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\
 
 4-4 The Prover sends proofs $$\pi_3=num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}}=3+4+2=9\equiv 2(mod\hspace{2mm}7)$$, $$\pi_4=\pi_0^{kzg}=Com_{q_0}^{kzg}=2pk(2)+4pk(1)+2pk(0)=40\equiv 5(mod\hspace{2mm}7)$$, $$\pi_5=id_{instruction_2}=id_{or}=2$$ and $$\pi_6=\pi_1^{kzg}=Com_{q_1}^{kzg}=2pk(2)+5pk(1)+pk(0)=37\equiv 2(mod\hspace{2mm}7)$$ to the Verifier.
 
-5- Also, the Prover should send values of the registers in line $$r$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{rc}}}$$, $$\pi_{c+7}=v_{R_{r_{r_1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{rc}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{rc}}}$$ along with the following proof:
+5- Also, the Prover should send values of the registers in line $$2$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{21}}}=2$$, $$\pi_8=v_{R_{l_{22}}}=0$$, $$\pi_9=v_{R_{r_{21}}}=3$$, $$\pi_{10}=v_{R_{r_{22}}}=0$$, $$\pi_{11}=v_{R_{o_{21}}}=3$$, $$\pi_{12}=v_{R_{o_{22}}}=0$$ along with the following proof:
 
-$$\pi_{3c+7}=\pi_2^{kzg}=Com_{q_2}^{kzg}$$ where
+$$\pi_{13}=Com_{q_2}^{kzg}$$ where
 
-$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}})}{x-g^r}$$,
-$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)$$
+$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{21}}}+...+v_{R_{o_{22}}})}{x-g^2}$$,
+$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_2}}}^{prover}(x)$$
+Therefore, $$p_2(x)=5x^3+6x^2+6x+2$$, $$q_2(x)=\frac{5x^3+6x^2+6x+2-(2+3+2)}{x-2}=5x^2+2x+3$$ and therefore, $$\pi_{13}=Com_{q_2}^{kzg}=5pk(2)+2pk(1)+3pk(0)=46\equiv 4(mod\hspace{2mm}7)$$
 
+The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{13})=(3,2,2,5,2,2,2,0,3,0,3,0,4)$$. 
 
-The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{3c+7})$$ where
-
-$$\pi_1=Com_2^{kzg},\hspace{2mm}\pi_2=v,\hspace{2mm}\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}},\hspace{2mm}\pi_4=\pi_0^{kzg},\hspace{2mm}\pi_5=id_{instruction_r},\hspace{2mm}\pi_6=\pi_1^{kzg},\hspace{2mm}\pi_7=v_{R_{l_{r1}}},...,\hspace{2mm}\pi_{c+6}=v_{R_{l_{rc}}},$$ $$\pi_{c+7}=v_{R_{r_{r1}}},...,\hspace{2mm}\pi_{2c+6}=v_{R_{r_{rc}}},\hspace{2mm}\pi_{2c+7}=v_{R_{o_{r1}}},...,\hspace{2mm}\pi_{3c+6}=v_{R_{o_{rc}}},\hspace{2mm}\pi_{3c+7}=\pi_2^{kzg}$$ 
 
 
  
