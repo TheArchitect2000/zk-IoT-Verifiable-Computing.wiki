@@ -13,8 +13,15 @@ $$e(\pi_4,[x-g^2]_1)=e(5,pk(1)-g^2pk(0))=e(5,0)=e(4 \times 3,0 \times 3)=4 \time
 
 Therefore, this equality is true.
 
-2. $$e(Com_1^{kzg}-[id_{opcode_r}]_1,[1]_1)==e(\pi_1^{kzg},[x-g^r]_1)$$, where $$[x-g^r]_1=[x]_1-[g^r]_1=pk(1)-g^rpk(0)$$. This equality is check by using commitment in blockchain.
+2. $$e(Com_1-[id_{opcode_2}]_1,[1]_1)==e(\pi_6,[x-g^2]_1)$$, where
 
+$$e(Com_1-[id_{opcode_2}]_1,[1]_1)=e(6-2pk(0),pk(0))=e(0,3)=e(0 \times 3, 1\times 3)=0\times 1e(3,3)=0$$
+
+and
+
+$$e(\pi_6,[x-g^2]_1)=e(2,pk(1)-2pk(0))=e(2,0)=e(3 \times 3,0\times 0)=3\times 0e(3,3)=0$$.
+
+Therefore, this equality is true.
 3. $$e(Com_2^{kzg}-[v_{R_{l_{r_1}}}+v_{R_{l_{r_2}}}+...+v_{R_{o_{r_c}}}]_1,[1]_1)==e(\pi_2^{kzg},[x-g^r]_1)$$. This equality is check by using commitment to execution sent by the Prover.
 
 4. $$v_{R_{l_{r_j}}}$$, $$v_{R_{r_{r_j}}}$$ and $$v_{R_{o_{r_j}}}$$ are in row $$idx=v_{R_{l_j}}\times 2^{\frac{w}{c}}+v_{R_{r_j}}$$ of sub-lookup table $$T_{j_{id_{opcode_r}}}$$.
