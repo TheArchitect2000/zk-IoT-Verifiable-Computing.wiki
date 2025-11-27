@@ -22,8 +22,16 @@ and
 $$e(\pi_6,[x-g^2]_1)=e(2,pk(1)-2pk(0))=e(2,0)=e(3 \times 3,0\times 0)=3\times 0e(3,3)=0$$.
 
 Therefore, this equality is true.
-3. $$e(Com_2^{kzg}-[v_{R_{l_{r_1}}}+v_{R_{l_{r_2}}}+...+v_{R_{o_{r_c}}}]_1,[1]_1)==e(\pi_2^{kzg},[x-g^r]_1)$$. This equality is check by using commitment to execution sent by the Prover.
+3. $$e(\pi_1-[v_{R_{l_{2_1}}}+v_{R_{l_{2_2}}}+...+v_{R_{o_{2_2}}}]_1,[1]_1)==e(\pi_{13},[x-g^2]_1)$$. where
 
+$$e(\pi_1-[v_{R_{l_{2_1}}}+v_{R_{l_{2_2}}}+...+v_{R_{o_{2_2}}}]_1,[1]_1)=e(3-[2+3+3]_1,[1]_1)=e(0,3)=e(0\times 3, 1\times 3)=0\times 1e(3,3)=0$$
+
+and
+
+$$e(\pi_{13},[x-g^2]_1)=e(4,pk(1)-2pk(0))=e(4,0)=e(6\times 3,0\times 3)=6\times 0e(3,3)=0$$.
+
+
+Therefore, this equality is true.
 4. $$v_{R_{l_{r_j}}}$$, $$v_{R_{r_{r_j}}}$$ and $$v_{R_{o_{r_j}}}$$ are in row $$idx=v_{R_{l_j}}\times 2^{\frac{w}{c}}+v_{R_{r_j}}$$ of sub-lookup table $$T_{j_{id_{opcode_r}}}$$.
 
 5. $$v==\sum_{j=1}^{c} 2^{\frac{w}{c}(j-1)} v_{R_{o_{r_j}}}$$
