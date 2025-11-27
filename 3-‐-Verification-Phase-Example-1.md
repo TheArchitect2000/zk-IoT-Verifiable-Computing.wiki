@@ -1,12 +1,15 @@
 Verify($$\mathbb{F}$$, $$Com=(Com_0=6,Com_1=6)$$, $$\pi=(3,2,2,5,2,2,2,0,3,0,3,0,4)$$): This function outputs $$1$$ if
 
-1. $$e(Com_0^{kzg}-[num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}]_1,[1]_1)==e(\pi_0^{kzg},[x-g^r]_1)$$, 
+1. $$e(Com_0-[num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}}]_1,[1]_1)== e(\pi_4,[x-g^2]_1)$$
+ where
 
+$$e(Com_0-[num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}}]_1,[1]_1)=e(6-[3+4+2]_1,[1]_1)=e(6-9pk(0),pk(0))=e(0\times 3, 1\times 3)=0\times 1 e(3,3)=0$$ 
 
-$$e(Com_0-[num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}}]_1,[1]_1)== e(\pi_4,[x-g^2]_1)$$
+and
 
+$$e(\pi_4,[x-g^2]_1)=e(5,pk(1)-g^2pk(0))=e(5,0)=e(4 \times 3,0 \times 3)=4 \times 0e(3,3)=0$$. 
 
- where $$e(Com_0-[num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}}]_1,[1]_1)=e(6-[3+4+2]_1,[1]_1)=e(6-9pk(0),pk(0))=e(0\times 3, 1\times 3)=0\times 1 e(3,3)=0$$ and $$e(\pi_4,[x-g^2]_1)=e(5,pk(1)-g^2pk(0))=e(5,0)=e(4 \times 3,0 \times 3)=4 \times 0e(3,3)=0$$. Therefore, this equality is true.
+Therefore, this equality is true.
 
 2. $$e(Com_1^{kzg}-[id_{opcode_r}]_1,[1]_1)==e(\pi_1^{kzg},[x-g^r]_1)$$, where $$[x-g^r]_1=[x]_1-[g^r]_1=pk(1)-g^rpk(0)$$. This equality is check by using commitment in blockchain.
 
