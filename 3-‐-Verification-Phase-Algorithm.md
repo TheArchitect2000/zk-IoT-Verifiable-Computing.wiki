@@ -9,6 +9,6 @@ Verify($$\mathbb{F}$$, $$Com=(Com_0,Com_1)$$, $$\pi$$): This function outputs $$
 
 This equality is check by using commitment to execution sent by the Prover.
 
-4. $$v_{R_{l_{r_j}}}$$, $$v_{R_{r_{r_j}}}$$ and $$v_{R_{o_{r_j}}}$$ are in row $$idx=v_{R_{l_j}}\times 2^{\frac{w}{c}}+v_{R_{r_j}}$$ of sub-lookup table $$T_{j_{id_{opcode_r}}}$$.
+4. $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$ and $$v_{R_{o_{rj}}}$$ are in row $$idx_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}}+v_{R_{rj}}$$ of sub-lookup table $$T_{id_{opcode_r}j}$$ for $$j=1,2,..,c$$.
 
 5. $$v==\sum_{j=1}^{c} 2^{\frac{w}{c}(j-1)} v_{R_{o_{r_j}}}$$
