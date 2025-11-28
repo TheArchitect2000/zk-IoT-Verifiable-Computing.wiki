@@ -22,19 +22,19 @@ The polynomial $$poly_{v_{R_{o_2}}}^{prover}(x)$$ is constructed such that passe
 
 1-2 The Prover commits to $$6$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as 
 
-$$Com_{poly_{R_{l_1}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+4pk(0)=62\equiv 6 (mod\hspace{2mm}7)$$, 
+$$Com_{poly_{v_{R_{l_1}}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+4pk(0)=62\equiv 6 (mod\hspace{2mm}7)$$, 
 
-$$Com_{poly_{R_{l_2}}^{prover}}^{kzg}=0$$,
+$$Com_{poly_{v_{R_{l_2}}}^{prover}}^{kzg}=0$$,
 
-$$Com_{poly_{R_{r_1}}^{prover}}^{kzg}=3pk(3)+pk(2)+3pk(0)=23\equiv 2 (mod\hspace{2mm}7)$$, 
+$$Com_{poly_{v_{R_{r_1}}}^{prover}}^{kzg}=3pk(3)+pk(2)+3pk(0)=23\equiv 2 (mod\hspace{2mm}7)$$, 
 
-$$Com_{poly_{R_{r_2}}^{prover}}^{kzg}=3pk(3)+5pk(2)+2pk(1)+pk(0)=49\equiv 0(mod\hspace{2mm}7)$$, 
+$$Com_{poly_{v_{R_{r_2}}}^{prover}}^{kzg}=3pk(3)+5pk(2)+2pk(1)+pk(0)=49\equiv 0(mod\hspace{2mm}7)$$, 
 
-$$Com_{poly_{R_{o_1}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\hspace{2mm}7)$$,
+$$Com_{poly_{v_{R_{o_1}}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\hspace{2mm}7)$$,
 
- $$Com_{poly_{R_{o_2}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+2pk(0)=56\equiv 0 (mod\hspace{2mm}7)$$.
+ $$Com_{poly_{v_{R_{o_2}}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+2pk(0)=56\equiv 0 (mod\hspace{2mm}7)$$.
 
-1-3 The Prover sends $$\pi_1=Com_{poly_{R_{l_1}}^{prover}}^{kzg}+....+Com_{poly_{R_{o_2}}^{prover}}^{kzg}=10\equiv 3(mod\hspace{2mm}7)$$ to the Verifier.
+1-3 The Prover sends $$\pi_1=Com_{poly_{v_{R_{l_1}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_{o_2}}}^{prover}}^{kzg}=10\equiv 3(mod\hspace{2mm}7)$$ to the Verifier.
    
 2- The Verifier selects a random number $$r\in {1,2,3,4\}$$, for example $$r=2$$ and sends it to the Prover.
 
