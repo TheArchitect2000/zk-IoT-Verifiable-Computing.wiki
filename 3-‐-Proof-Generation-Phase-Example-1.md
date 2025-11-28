@@ -4,21 +4,21 @@ Assume, have $$5$$ $$4$$-bits registers that have initial values $$R_1^{(1)}=3$$
 
 1- The Prover executes program and commits to execution as following:
 
-1-1 The Prover constructs $$6$$ polynomials $$poly_{R_{l_1}}^{prover}(x)$$, $$poly_{R_{l_2}}^{prover}(x)$$, $$poly_{R_{r_1}}^{prover}(x)$$, $$poly_{R_{r_2}}^{prover}(x)$$, $$poly_{R_{o_1}}^{prover}(x)$$, $$poly_{R_{o_2}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$4$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2$$) are $$2$$-bits. These polynomials are constructed on chunks.   
+1-1 The Prover constructs $$6$$ polynomials $$poly_{v_{R_{l_1}}}^{prover}(x)$$, $$poly_{v_{R_{l_2}}}^{prover}(x)$$, $$poly_{v_{R_{r_1}}}^{prover}(x)$$, $$poly_{v_{R_{r_2}}}^{prover}(x)$$, $$poly_{v_{R_{o_1}}}^{prover}(x)$$, $$poly_{v_{R_{o_2}}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$4$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2$$) are $$2$$-bits. These polynomials are constructed on chunks.   
 
 
-The polynomial $$poly_{R_{l_1}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{l_{11}}})=(3,2)$$, $$(g^2, v_{R_{l_{21}}})=(2,2)$$, $$(g^3, v_{R_{l_{31}}})=(6,2)$$, $$(g^4, v_{R_{l_{41}}})=(4,3)$$, where $$v_{R_{l_{i1}}}$$ is value of the first chunk of the left input in line $$i$$. Therefore, $$poly_{R_{l_1}}^{prover}(x)=2L_1(x)+2L_2(x)+2L_3(x)+3L_4(x)=5x^3+x^2+5x+4$$.
+The polynomial $$poly_{v_{R_{l_1}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{l_{11}}})=(3,2)$$, $$(g^2, v_{R_{l_{21}}})=(2,2)$$, $$(g^3, v_{R_{l_{31}}})=(6,2)$$, $$(g^4, v_{R_{l_{41}}})=(4,3)$$, where $$v_{R_{l_{i1}}}$$ is value of the first chunk of the left input in line $$i$$. Therefore, $$poly_{v_{R_{l_1}}}^{prover}(x)=2L_1(x)+2L_2(x)+2L_3(x)+3L_4(x)=5x^3+x^2+5x+4$$.
 
-The polynomial $$poly_{R_{l_2}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{l_{12}}})=(3,0)$$, $$(g^2, v_{R_{l_{22}}})=(2,0)$$, $$(g^3, v_{R_{l_{32}}})=(6,0)$$, $$(g^4, v_{R_{l_{42}}})=(4,0)$$, where $$v_{R_{l_{i2}}}$$ is value of the second chunk of the left input in line $$i$$. Therefore, $$poly_{R_{l_2}}^{prover}(x)=0L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=0$$.
+The polynomial $$poly_{v_{R_{l_2}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{l_{12}}})=(3,0)$$, $$(g^2, v_{R_{l_{22}}})=(2,0)$$, $$(g^3, v_{R_{l_{32}}})=(6,0)$$, $$(g^4, v_{R_{l_{42}}})=(4,0)$$, where $$v_{R_{l_{i2}}}$$ is value of the second chunk of the left input in line $$i$$. Therefore, $$poly_{v_{R_{l_2}}}^{prover}(x)=0L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=0$$.
 
 
- The polynomial $$poly_{R_{r_1}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{11}}})=(3,2)$$, $$(g^2, v_{R_{r_{21}}})=(2,3)$$, $$(g^3, v_{R_{r_{31}}})=(6,1)$$, $$(g^4, v_{R_{r_{41}}})=(4,1)$$,, where $$v_{R_{r_{i1}}}$$ is value of the first chunk of the right input in line $$i$$. Therefore, $$poly_{R_{r_1}}^{prover}(x)=2L_1(x)+3L_2(x)+L_3(x)+L_4(x)=3x^3+x^2+3$$. 
+ The polynomial $$poly_{v_{R_{r_1}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{11}}})=(3,2)$$, $$(g^2, v_{R_{r_{21}}})=(2,3)$$, $$(g^3, v_{R_{r_{31}}})=(6,1)$$, $$(g^4, v_{R_{r_{41}}})=(4,1)$$,, where $$v_{R_{r_{i1}}}$$ is value of the first chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_{r_1}}}^{prover}(x)=2L_1(x)+3L_2(x)+L_3(x)+L_4(x)=3x^3+x^2+3$$. 
 
- The polynomial $$poly_{R_{r_2}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(2,0)$$, $$(g^3, v_{R_{r_{32}}})=(6,1)$$, $$(g^4, v_{R_{r_{42}}})=(4,1)$$, where $$v_{R_{r_{i2}}}$$ is value of the second chunk of the right input in line $$i$$. Therefore, $$poly_{R_{r_2}}^{prover}(x)=0L_1(x)+0L_2(x)+L_3(x)+L_4(x)=3x^3+5x^2+2x+1$$.
+ The polynomial $$poly_{v_{R_{r_2}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(2,0)$$, $$(g^3, v_{R_{r_{32}}})=(6,1)$$, $$(g^4, v_{R_{r_{42}}})=(4,1)$$, where $$v_{R_{r_{i2}}}$$ is value of the second chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_{r_2}}}^{prover}(x)=0L_1(x)+0L_2(x)+L_3(x)+L_4(x)=3x^3+5x^2+2x+1$$.
  
-  The polynomial $$poly_{R_{o_1}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{11}}})=(3,2)$$, $$(g^2, v_{R_{r_{21}}})=(2,3)$$, $$(g^3, v_{R_{r_{31}}})=(6,0)$$, $$(g^4, v_{R_{r_{41}}})=(4,2)$$,  where $$v_{R_{o_{i1}}}$$ is value of the first chunk of the output in line $$i$$. Therefore, $$poly_{R_{o_1}}^{prover}(x)=2L_1(x)+3L_2(x)+2L_4(x)=3x^3+5x^2+x+6$$. 
+  The polynomial $$poly_{v_{R_{o_1}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{11}}})=(3,2)$$, $$(g^2, v_{R_{r_{21}}})=(2,3)$$, $$(g^3, v_{R_{r_{31}}})=(6,0)$$, $$(g^4, v_{R_{r_{41}}})=(4,2)$$,  where $$v_{R_{o_{i1}}}$$ is value of the first chunk of the output in line $$i$$. Therefore, $$poly_{v_{R_{o_1}}}^{prover}(x)=2L_1(x)+3L_2(x)+2L_4(x)=3x^3+5x^2+x+6$$. 
 
-The polynomial $$poly_{R_{o_2}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(2,0)$$, $$(g^3, v_{R_{r_{32}}})=(6,0)$$, $$(g^4, v_{R_{r_{42}}})=(4,1)$$,  where $$v_{R_{o_{i2}}}$$ is value of the second chunk of the output in line $$i$$. Therefore, $$poly_{R_{o_2}}^{prover}(x)=L_4(x)=5x^3+x^2+5x+2$$. 
+The polynomial $$poly_{v_{R_{o_2}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(2,0)$$, $$(g^3, v_{R_{r_{32}}})=(6,0)$$, $$(g^4, v_{R_{r_{42}}})=(4,1)$$,  where $$v_{R_{o_{i2}}}$$ is value of the second chunk of the output in line $$i$$. Therefore, $$poly_{v_{R_{o_2}}}^{prover}(x)=L_4(x)=5x^3+x^2+5x+2$$. 
 
 1-2 The Prover commits to $$6$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as 
 
@@ -34,11 +34,11 @@ $$Com_{poly_{R_{o_1}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\
 
  $$Com_{poly_{R_{o_2}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+2pk(0)=56\equiv 0 (mod\hspace{2mm}7)$$.
 
-1-3 The Prover sends $$\pi_1=Com_2^{kzg}=Com_{poly_{R_{l_1}}^{prover}}^{kzg}+....+Com_{poly_{R_{o_2}}^{prover}}^{kzg}=10\equiv 3(mod\hspace{2mm}7)$$ to the Verifier.
+1-3 The Prover sends $$\pi_1=Com_{poly_{R_{l_1}}^{prover}}^{kzg}+....+Com_{poly_{R_{o_2}}^{prover}}^{kzg}=10\equiv 3(mod\hspace{2mm}7)$$ to the Verifier.
    
-2- The Verifier selects a random number $$r\in\{1,2,3,4\}$$, for example $$r=2$$ and sends it to the Prover.
+2- The Verifier selects a random number $$r\in {1,2,3,4\}$$, for example $$r=2$$ and sends it to the Prover.
 
-3- The Prover sends value $$\pi_2=v=3$$ of output register of line $$2$$.
+3- The Prover sends value $$\pi_2=v=3$$, where $$v$$ is value of output register in line $$2$$.
 
 4- The Prover wants to prove that line $$2$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^2=2)=num_{R_{l_2}}=3$$, $$poly_{R_r}^{prover}(g^2=2)=num_{R_{r_2}}=4$$, $$poly_{R_o}^{prover}(g^2=2)=num_{R_{o_2}}=2$$ and $$poly_{instruction}^{prover}(g^2=2)=id_{instruction_2}=id_{or}=2$$. To do that, the Prover do the following stages:
 
@@ -48,7 +48,7 @@ $$Com_{poly_{R_{o_1}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\
 
 4-3 The Prover constructs $$q_0(x)=\frac{p_0(x)-(num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}})}{x-g^2}=\frac{2x^3+x+5-(3+4+2)}{x-2}=2x^2+4x+2 $$ and $$q_1(x)=\frac{p_1(x)-id_{instruction_2}}{x-g^2}=\frac{2x^3+x^2+5x-2}{x-2}=2x^2+5x+1$$.
 
-4-4 The Prover sends proofs $$\pi_3=num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}}=3+4+2=9\equiv 2(mod\hspace{2mm}7)$$, $$\pi_4=\pi_0^{kzg}=Com_{q_0}^{kzg}=2pk(2)+4pk(1)+2pk(0)=40\equiv 5(mod\hspace{2mm}7)$$, $$\pi_5=id_{instruction_2}=id_{or}=2$$ and $$\pi_6=\pi_1^{kzg}=Com_{q_1}^{kzg}=2pk(2)+5pk(1)+pk(0)=37\equiv 2(mod\hspace{2mm}7)$$ to the Verifier.
+4-4 The Prover sends proofs $$\pi_3=num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}}=3+4+2=9\equiv 2(mod\hspace{2mm}7)$$, $$\pi_4=Com_{q_0}^{kzg}=2pk(2)+4pk(1)+2pk(0)=40\equiv 5(mod\hspace{2mm}7)$$, $$\pi_5=id_{instruction_2}=id_{or}=2$$ and $$\pi_6=Com_{q_1}^{kzg}=2pk(2)+5pk(1)+pk(0)=37\equiv 2(mod\hspace{2mm}7)$$ to the Verifier.
 
 5- Also, the Prover should send values of the registers in line $$2$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{21}}}=2$$, $$\pi_8=v_{R_{l_{22}}}=0$$, $$\pi_9=v_{R_{r_{21}}}=3$$, $$\pi_{10}=v_{R_{r_{22}}}=0$$, $$\pi_{11}=v_{R_{o_{21}}}=3$$, $$\pi_{12}=v_{R_{o_{22}}}=0$$ along with the following proof:
 
