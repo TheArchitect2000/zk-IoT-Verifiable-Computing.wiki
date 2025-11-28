@@ -44,4 +44,6 @@ Therefore, this equality is true.
 
 5. $$\pi_2==\sum_{j=1}^{2} 2^{2(j-1)} \pi_{10+j}$$ where
 
-$$\pi_2=3$$ and $$\sum_{j=1}^{2} 2^{2(j-1)} \pi_{10+j}= \pi_{11}+2^2 \pi_{12}=3+4\times0=3
+$$\pi_2=3$$
+and
+$$\sum_{j=1}^{2} 2^{2(j-1)} \pi_{10+j}= \pi_{11}+2^2 \pi_{12}=3+4\times 0=3$$
