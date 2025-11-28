@@ -1,4 +1,4 @@
-Setup($$n$$, $$s$$, $$c$$, $$\tau$$, $$p$$, $$g$$): This function outputs $$nc$$ sub-lookup tables, proving key $$pk$$ and verifying key $$vk$$. 
+Setup($$n$$, $$s$$, $$w$$, $$c$$, $$\tau$$, $$p$$, $$g$$): This function outputs $$nc$$ sub-lookup tables, proving key $$pk$$ and verifying key $$vk$$. 
 
 Since decomposability is satisfied by all instructions in the RISC-V instruction set. Therefore, for each instruction with $$id_{instruction}=j$$ ($$j=1,2,..,n$$) and $$w$$-bits inputs, $$c$$ equal sub-lookup tables $$T_{j1}$$,..., $$T_{jc}$$ with $$2^{2\frac{w}{c}}$$ rows, for $$\frac{w}{c}$$-bits inputs can be constructed, where $$n$$ is the number of instructions. $$T_{j1}$$,..., $$T_{jc}$$ are decomposition of lookup table $$T_j$$ for instruction with $$id_{instruction}=j$$ that has $$2^{2w}$$ rows for $$w$$-bits inputs.
 
