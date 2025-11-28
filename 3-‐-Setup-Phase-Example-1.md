@@ -1,4 +1,4 @@
-Setup($$n$$, $$4$$, $$2$$, $$2$$, $$7$$, $$3$$): This function outputs $$2n$$ sub-lookup tables, proving key $$pk$$ and verifying key $$vk$$. 
+Setup($$3$$, $$4$$, $$4$$, $$2$$, $$2$$, $$7$$, $$3$$): This function outputs $$6$$ sub-lookup tables, proving key $$pk$$ and verifying key $$vk$$. 
 
 Consider program with $$4$$ lines. 
 
