@@ -18,7 +18,7 @@ Proof($$\mathbb{F}$$, program, $$X$$), where $$X$$ is initial values of register
    
 2- The Verifier selects a random number $$r \in$$ $$\{1,2,...,s \} $$ and sends it to the Prover.
 
-3- The Prover sends value $$\pi_2=v$$ of output register of line $$r$$.
+3- The Prover sends value $$\pi_2=v$$, where $$v$$ is value of output register in line $$r$$.
 
 4- The Prover wants to prove that line $$r$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^r)=num_{R_{l_r}}$$, $$poly_{R_r}^{prover}(g^r)=num_{R_{r_r}}$$, $$poly_{R_o}^{prover}(g^r)=num_{R_{o_r}}$$ and $$poly_{instruction}^{prover}(g^r)=id_{instruction_r}$$. To do that, the Prover do the following stages:
 
