@@ -1,3 +1,4 @@
+Com($$\mathbb{F_p}$$,program): This function outputs $$(Com_0,Com_1)$$ that is calculated in the following steps:
 Each line $$i$$ of program is as
 
 $$instruction_i\hspace{3mm}R_{l_i}, \hspace{2mm}R_{r_i},\hspace{2mm}R_{o_i}$$
