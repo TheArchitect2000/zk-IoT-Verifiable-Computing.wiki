@@ -36,7 +36,7 @@ $$e(\pi_{13},[x-g^2]_1)=e(4,pk(1)-2pk(0))=e(4,0)=e(6\times 3,0\times 3)=6\times 
 
 Therefore, this equality is true.
 
-4. $$v_{R_{l_{2j}}}$$, $$v_{R_{r_{2j}}}$$ and $$v_{R_{o_{2j}}}$$ are in row $$id_j=v_{R_{l_{2j}}}\times 2^{2}+v_{R_{r_{2j}}}$$ of sub-lookup table $$T_{id_{opcode_2}j}=T_{2j}$$ for $$j=1,2$$.
+4. $$v_{R_{l_{2j}}}$$, $$v_{R_{r_{2j}}}$$ and $$v_{R_{o_{2j}}}$$ are in row $$id_j=v_{R_{l_{2j}}}\times 2^{2}+v_{R_{r_{2j}}}$$ of sub-lookup table $$T_{id_{instruction_2}j}=T_{2j}$$ for $$j=1,2$$.
 
  For $$j=1$$, $$v_{R_{l_{21}}}=2$$, $$v_{R_{r_{21}}}=3$$ and $$v_{R_{o_{21}}}=3$$ are in row $$id_1=v_{R_{l_{21}}}\times 2^{2}+v_{R_{r_{21}}}=11$$ of sub-lookup table $$T_{21}$$. This is true.
 
