@@ -30,7 +30,7 @@ Proof($$\mathbb{F}$$, program, $$X$$), where $$X$$ is initial values of register
 
 4-4 The Prover sends proofs $$\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=Com_{q_0}^{kzg}$$, $$\pi_5=id_{instruction_r}$$ and $$\pi_6=Com_{q_1}^{kzg}$$ to the Verifier.
 
-5- Also, the Prover should send values of the registers in line $$r$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{rc}}}$$, $$\pi_{c+7}=v_{R_{r_{r_1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{rc}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{rc}}}$$ along with the following proof:
+5- Also, the Prover should send values of the registers in line $$r$$ along with a proof for them. To this work, the Prover sends  $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{rc}}}$$, $$\pi_{c+7}=v_{R_{r_{r_1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{rc}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{rc}}}$$ along with the following proof:
 
 $$\pi_{3c+7}=Com_{q_2}^{kzg}$$ where
 
