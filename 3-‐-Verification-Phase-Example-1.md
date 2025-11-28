@@ -42,6 +42,6 @@ Therefore, this equality is true.
  For $$j=2$$, $$v_{R_{l_{22}}}=0$$, $$v_{R_{r_{22}}}=0$$ and $$v_{R_{o_{22}}}=0$$ are in row $$id_2=v_{R_{l_{22}}}\times 2^{2}+v_{R_{22}}=0$$ of sub-lookup table $$T_{22}$$. This is true.
 
 
-5. $$\pi_2==\sum_{j=1}^{2} 2^{2(j-1)} v_{R_{o_{2j}}}$$ where
+5. $$\pi_2==\sum_{j=1}^{2} 2^{2(j-1)} \pi_{10+j}$$ where
 
-$$\pi_2=3$$ and $$\sum_{j=1}^{2} 2^{2(j-1)} v_{R_{o_{2j}}}= v_{R_{o_{21}}+2^2 v_{R_{o_{22}}=3+4\times0=3
+$$\pi_2=3$$ and $$\sum_{j=1}^{2} 2^{2(j-1)} \pi_{10+j}= \pi_{11}+2^2 \pi_{12}=3+4\times0=3
