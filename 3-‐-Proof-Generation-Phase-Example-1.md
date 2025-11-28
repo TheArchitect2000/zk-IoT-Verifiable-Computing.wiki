@@ -12,7 +12,7 @@ The polynomial $$poly_{v_{R_{l_1}}}^{prover}(x)$$ is constructed such that passe
 The polynomial $$poly_{v_{R_{l_2}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{l_{12}}})=(3,0)$$, $$(g^2, v_{R_{l_{22}}})=(2,0)$$, $$(g^3, v_{R_{l_{32}}})=(6,0)$$, $$(g^4, v_{R_{l_{42}}})=(4,0)$$, where $$v_{R_{l_{i2}}}$$ is value of the second chunk of the left input in line $$i$$. Therefore, $$poly_{v_{R_{l_2}}}^{prover}(x)=0L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=0$$.
 
 
- The polynomial $$poly_{v_{R_{r_1}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{11}}})=(3,2)$$, $$(g^2, v_{R_{r_{21}}})=(2,3)$$, $$(g^3, v_{R_{r_{31}}})=(6,1)$$, $$(g^4, v_{R_{r_{41}}})=(4,1)$$,, where $$v_{R_{r_{i1}}}$$ is value of the first chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_{r_1}}}^{prover}(x)=2L_1(x)+3L_2(x)+L_3(x)+L_4(x)=3x^3+x^2+3$$. 
+ The polynomial $$poly_{v_{R_{r_1}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{11}}})=(3,2)$$, $$(g^2, v_{R_{r_{21}}})=(2,3)$$, $$(g^3, v_{R_{r_{31}}})=(6,1)$$, $$(g^4, v_{R_{r_{41}}})=(4,1)$$,, where $$v_{R_{r_{i1}}}$$ is value of the first chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_{r_1}}}^{prover}(x)=2L_1(x)+3L_2(x)+L_3(x)+L_4(x)=3x^3+x^2+3$$. 
 
  The polynomial $$poly_{v_{R_{r_2}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(2,0)$$, $$(g^3, v_{R_{r_{32}}})=(6,1)$$, $$(g^4, v_{R_{r_{42}}})=(4,1)$$, where $$v_{R_{r_{i2}}}$$ is value of the second chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_{r_2}}}^{prover}(x)=0L_1(x)+0L_2(x)+L_3(x)+L_4(x)=3x^3+5x^2+2x+1$$.
  
