@@ -1,4 +1,4 @@
-Proof($$\mathbb{F}$$, program, $$X$$)
+Proof($$\mathbb{F_7}$$, program, $$X$$)
 
 Assume, have $$5$$ $$4$$-bits registers that have initial values $$R_1^{(1)}=3$$, $$R_2^{(1)}=2$$, $$R_3^{(1)}=2$$, $$R_4^{(1)}=3$$ and $$R_5^{(1)}=5$$. Therefore, $$X=(3,2,2,3,5)$$.
 
