@@ -2,7 +2,7 @@ Proof($$\mathbb{F_p}$$, program, $$X$$), where $$X$$ is initial values of regist
 
 1- The Prover executes program and commits to execution as following:
 
-1-1 The Prover constructs $$3c$$ polynomials $$poly_{v_{R_{l_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{l_c}}}^{prover}(x)$$, $$poly_{v_{R_{r_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{r_c}}}^{prover}(x)$$, $$poly_{v_{R_{o_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{o_c}}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$w$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2,...,c$$) are $$\frac{w}{c}$$-bits. These polynomials are constructed on chunks.   
+1-1- The Prover constructs $$3c$$ polynomials $$poly_{v_{R_{l_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{l_c}}}^{prover}(x)$$, $$poly_{v_{R_{r_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{r_c}}}^{prover}(x)$$, $$poly_{v_{R_{o_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{o_c}}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$w$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2,...,c$$) are $$\frac{w}{c}$$-bits. These polynomials are constructed on chunks.   
 
 
  The polynomial $$poly_{v_{R_{l_j}}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{l_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{l_{ij}}}$$ is value of $$j^{th}$$ chunk of the left input in line $$i$$. 
@@ -12,23 +12,23 @@ Proof($$\mathbb{F_p}$$, program, $$X$$), where $$X$$ is initial values of regist
  
   The polynomial $$poly_{v_{R_{o_j}}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{o_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{o_{ij}}}$$ is value of $$j^{th}$$ chunk of the output in line $$i$$. 
 
-1-2 The Prover commits to $$3c$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{v_{R_{l_1}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_{l_c}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_{r_1}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_{r_c}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_{o_1}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_{o_c}}}^{prover}}^{kzg}$$.
+1-2- The Prover commits to $$3c$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{v_{R_{l_1}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_{l_c}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_{r_1}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_{r_c}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_{o_1}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_{o_c}}}^{prover}}^{kzg}$$.
 
-1-3 The Prover sends $$\pi_1=Com_{poly_{v_{R_{l_1}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_{o_c}}}^{prover}}^{kzg}$$ to the Verifier.
+1-3- The Prover sends $$\pi_1=Com_{poly_{v_{R_{l_1}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_{o_c}}}^{prover}}^{kzg}$$ to the Verifier.
    
-2- The Verifier selects a random number $$r \in$$ $$\{1,2,...,s \} $$ and sends it to the Prover.
+2- The Verifier selects a random number $$r \in \left{1,2,...,s \right} $$ and sends it to the Prover.
 
 3- The Prover sends value $$\pi_2=v$$, where $$v$$ is value of output register in line $$r$$.
 
 4- The Prover wants to prove that line $$r$$ of program is read correctly. To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^r)=num_{R_{l_r}}$$, $$poly_{R_r}^{prover}(g^r)=num_{R_{r_r}}$$, $$poly_{R_o}^{prover}(g^r)=num_{R_{o_r}}$$ and $$poly_{instruction}^{prover}(g^r)=id_{instruction_r}$$. To do that, the Prover do the following stages:
 
-4-1 The Prover constructs polynomials  $$poly_{R_l}^{prover}(x)$$, $$poly_{R_r}^{prover}(x)$$, $$poly_{R_o}^{prover}(x)$$, $$poly_{instruction}^{prover}(x)$$.
+4-1- The Prover constructs polynomials  $$poly_{R_l}^{prover}(x)$$, $$poly_{R_r}^{prover}(x)$$, $$poly_{R_o}^{prover}(x)$$, $$poly_{instruction}^{prover}(x)$$.
 
-4-2 The Prover constructs two polynomials $$p_0(x)=poly_{R_l}^{prover}(x)+poly_{R_r}^{prover}(x)+poly_{R_o}^{prover}(x)$$ and $$p_1(x)=poly_{instruction}^{prover}(x)$$.
+4-2- The Prover constructs two polynomials $$p_0(x)=poly_{R_l}^{prover}(x)+poly_{R_r}^{prover}(x)+poly_{R_o}^{prover}(x)$$ and $$p_1(x)=poly_{instruction}^{prover}(x)$$.
 
-4-3 The Prover constructs $$q_0(x)=\frac{p_0(x)-(num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}})}{x-g^r} $$ and $$q_1(x)=\frac{p_1(x)-id_{instruction_r}}{x-g^r}$$.
+4-3- The Prover constructs $$q_0(x)=\frac{p_0(x)-(num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}})}{x-g^r} $$ and $$q_1(x)=\frac{p_1(x)-id_{instruction_r}}{x-g^r}$$.
 
-4-4 The Prover sends proofs $$\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=Com_{q_0}^{kzg}$$, $$\pi_5=id_{instruction_r}$$ and $$\pi_6=Com_{q_1}^{kzg}$$ to the Verifier.
+4-4- The Prover sends proofs $$\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=Com_{q_0}^{kzg}$$, $$\pi_5=id_{instruction_r}$$ and $$\pi_6=Com_{q_1}^{kzg}$$ to the Verifier.
 
 5- Also, the Prover should send values of the registers in line $$r$$ along with a proof for them. To this work, the Prover sends  $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{rc}}}$$, $$\pi_{c+7}=v_{R_{r_{r_1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{rc}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{rc}}}$$ along with the following proof:
 
