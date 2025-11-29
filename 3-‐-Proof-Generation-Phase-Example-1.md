@@ -1,40 +1,40 @@
 Proof($$\mathbb{F_7}$$, program, $$X$$)
 
-Assume, have $$5$$ $$4$$-bits registers that have initial values $$R_1^{(1)}=3$$, $$R_2^{(1)}=2$$, $$R_3^{(1)}=2$$, $$R_4^{(1)}=3$$ and $$R_5^{(1)}=5$$. Therefore, $$X=(3,2,2,3,5)$$.
+Assume, have $$5$$ $$4$$-bits registers that have initial values $$R_1^{(initiate)}=3$$, $$R_2^{(initiate)}=2$$, $$R_3^{(initiate)}=2$$, $$R_4^{(initiate)}=3$$ and $$R_5^{(initiate)}=5$$. Therefore, $$X=(3,2,2,3,5)$$.
 
 1- The Prover executes program and commits to execution as following:
 
-1-1 The Prover constructs $$6$$ polynomials $$poly_{v_{R_{l_1}}}^{prover}(x)$$, $$poly_{v_{R_{l_2}}}^{prover}(x)$$, $$poly_{v_{R_{r_1}}}^{prover}(x)$$, $$poly_{v_{R_{r_2}}}^{prover}(x)$$, $$poly_{v_{R_{o_1}}}^{prover}(x)$$, $$poly_{v_{R_{o_2}}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$4$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2$$) are $$2$$-bits. These polynomials are constructed on chunks.   
+1-1 The Prover constructs $$6$$ polynomials $$poly_{v_{R_l^{(1)}}}^{prover}(x)$$, $$poly_{v_{R_l^{(2)}}}^{prover}(x)$$, $$poly_{v_{R_r^{(1)}}}^{prover}(x)$$, $$poly_{v_{R_r^{(2)}}}^{prover}(x)$$, $$poly_{v_{R_o^{(1)}}}^{prover}(x)$$, $$poly_{v_{R_o^{(2)}}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$4$$-bits and each of their chunks ($$R_l^{(j)}$$, $$R_r^{(j)}$$ and $$R_o^{(j)}$$, $$j=1,2$$) are $$2$$-bits. These polynomials are constructed on chunks.   
 
 
-The polynomial $$poly_{v_{R_{l_1}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{l_{11}}})=(3,2)$$, $$(g^2, v_{R_{l_{21}}})=(2,2)$$, $$(g^3, v_{R_{l_{31}}})=(6,2)$$, $$(g^4, v_{R_{l_{41}}})=(4,3)$$, where $$v_{R_{l_{i1}}}$$ is value of the first chunk of the left input in line $$i$$. Therefore, $$poly_{v_{R_{l_1}}}^{prover}(x)=2L_1(x)+2L_2(x)+2L_3(x)+3L_4(x)=5x^3+x^2+5x+4$$.
+The polynomial $$poly_{v_{R_l^{(1)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{l_{11}}})=(3,2)$$, $$(g^2, v_{R_{l_{21}}})=(2,2)$$, $$(g^3, v_{R_{l_{31}}})=(6,2)$$, $$(g^4, v_{R_{l_{41}}})=(4,3)$$, where $$v_{R_{l_{i1}}}$$ is value of the first chunk of the left input in line $$i$$. Therefore, $$poly_{v_{R_l^{(1)}}}^{prover}(x)=2L_1(x)+2L_2(x)+2L_3(x)+3L_4(x)=5x^3+x^2+5x+4$$.
 
-The polynomial $$poly_{v_{R_{l_2}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{l_{12}}})=(3,0)$$, $$(g^2, v_{R_{l_{22}}})=(2,0)$$, $$(g^3, v_{R_{l_{32}}})=(6,0)$$, $$(g^4, v_{R_{l_{42}}})=(4,0)$$, where $$v_{R_{l_{i2}}}$$ is value of the second chunk of the left input in line $$i$$. Therefore, $$poly_{v_{R_{l_2}}}^{prover}(x)=0L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=0$$.
+The polynomial $$poly_{v_{R_l^{(2)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{l_{12}}})=(3,0)$$, $$(g^2, v_{R_{l_{22}}})=(2,0)$$, $$(g^3, v_{R_{l_{32}}})=(6,0)$$, $$(g^4, v_{R_{l_{42}}})=(4,0)$$, where $$v_{R_{l_{i2}}}$$ is value of the second chunk of the left input in line $$i$$. Therefore, $$poly_{v_{R_l^{(2)}}}^{prover}(x)=0L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=0$$.
 
 
- The polynomial $$poly_{v_{R_{r_1}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{11}}})=(3,2)$$, $$(g^2, v_{R_{r_{21}}})=(2,3)$$, $$(g^3, v_{R_{r_{31}}})=(6,1)$$, $$(g^4, v_{R_{r_{41}}})=(4,1)$$,, where $$v_{R_{r_{i1}}}$$ is value of the first chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_{r_1}}}^{prover}(x)=2L_1(x)+3L_2(x)+L_3(x)+L_4(x)=3x^3+x^2+3$$. 
+ The polynomial $$poly_{v_{R_r^{(1)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{11}}})=(3,2)$$, $$(g^2, v_{R_{r_{21}}})=(2,3)$$, $$(g^3, v_{R_{r_{31}}})=(6,1)$$, $$(g^4, v_{R_{r_{41}}})=(4,1)$$,, where $$v_{R_{r_{i1}}}$$ is value of the first chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_r^{(1)}}}^{prover}(x)=2L_1(x)+3L_2(x)+L_3(x)+L_4(x)=3x^3+x^2+3$$. 
 
- The polynomial $$poly_{v_{R_{r_2}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(2,0)$$, $$(g^3, v_{R_{r_{32}}})=(6,1)$$, $$(g^4, v_{R_{r_{42}}})=(4,1)$$, where $$v_{R_{r_{i2}}}$$ is value of the second chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_{r_2}}}^{prover}(x)=0L_1(x)+0L_2(x)+L_3(x)+L_4(x)=3x^3+5x^2+2x+1$$.
+ The polynomial $$poly_{v_{R_r^{(2)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(2,0)$$, $$(g^3, v_{R_{r_{32}}})=(6,1)$$, $$(g^4, v_{R_{r_{42}}})=(4,1)$$, where $$v_{R_{r_{i2}}}$$ is value of the second chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_r^{(2)}}}^{prover}(x)=0L_1(x)+0L_2(x)+L_3(x)+L_4(x)=3x^3+5x^2+2x+1$$.
  
-  The polynomial $$poly_{v_{R_{o_1}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{11}}})=(3,2)$$, $$(g^2, v_{R_{r_{21}}})=(2,3)$$, $$(g^3, v_{R_{r_{31}}})=(6,0)$$, $$(g^4, v_{R_{r_{41}}})=(4,2)$$,  where $$v_{R_{o_{i1}}}$$ is value of the first chunk of the output in line $$i$$. Therefore, $$poly_{v_{R_{o_1}}}^{prover}(x)=2L_1(x)+3L_2(x)+2L_4(x)=3x^3+5x^2+x+6$$. 
+  The polynomial $$poly_{v_{R_o^{(1)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{11}}})=(3,2)$$, $$(g^2, v_{R_{r_{21}}})=(2,3)$$, $$(g^3, v_{R_{r_{31}}})=(6,0)$$, $$(g^4, v_{R_{r_{41}}})=(4,2)$$,  where $$v_{R_{o_{i1}}}$$ is value of the first chunk of the output in line $$i$$. Therefore, $$poly_{v_{R_o^{(1)}}}^{prover}(x)=2L_1(x)+3L_2(x)+2L_4(x)=3x^3+5x^2+x+6$$. 
 
-The polynomial $$poly_{v_{R_{o_2}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(2,0)$$, $$(g^3, v_{R_{r_{32}}})=(6,0)$$, $$(g^4, v_{R_{r_{42}}})=(4,1)$$,  where $$v_{R_{o_{i2}}}$$ is value of the second chunk of the output in line $$i$$. Therefore, $$poly_{v_{R_{o_2}}}^{prover}(x)=L_4(x)=5x^3+x^2+5x+2$$. 
+The polynomial $$poly_{v_{R_o^{(2)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(2,0)$$, $$(g^3, v_{R_{r_{32}}})=(6,0)$$, $$(g^4, v_{R_{r_{42}}})=(4,1)$$,  where $$v_{R_{o_{i2}}}$$ is value of the second chunk of the output in line $$i$$. Therefore, $$poly_{v_{R_o^{(2)}}}^{prover}(x)=L_4(x)=5x^3+x^2+5x+2$$. 
 
 1-2 The Prover commits to $$6$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as 
 
-$$Com_{poly_{v_{R_{l_1}}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+4pk(0)=62\equiv 6 (mod\hspace{2mm}7)$$, 
+$$Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+4pk(0)=62\equiv 6 (mod\hspace{2mm}7)$$, 
 
-$$Com_{poly_{v_{R_{l_2}}}^{prover}}^{kzg}=0$$,
+$$Com_{poly_{v_{R_l^{(2)}}}^{prover}}^{kzg}=0$$,
 
-$$Com_{poly_{v_{R_{r_1}}}^{prover}}^{kzg}=3pk(3)+pk(2)+3pk(0)=23\equiv 2 (mod\hspace{2mm}7)$$, 
+$$Com_{poly_{v_{R_r^{(1)}}}^{prover}}^{kzg}=3pk(3)+pk(2)+3pk(0)=23\equiv 2 (mod\hspace{2mm}7)$$, 
 
-$$Com_{poly_{v_{R_{r_2}}}^{prover}}^{kzg}=3pk(3)+5pk(2)+2pk(1)+pk(0)=49\equiv 0(mod\hspace{2mm}7)$$, 
+$$Com_{poly_{v_{R_r^{(2)}}}^{prover}}^{kzg}=3pk(3)+5pk(2)+2pk(1)+pk(0)=49\equiv 0(mod\hspace{2mm}7)$$, 
 
-$$Com_{poly_{v_{R_{o_1}}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\hspace{2mm}7)$$,
+$$Com_{poly_{v_{R_o^{(1)}}}^{prover}}^{kzg}=3pk(3)+5pk(2)+pk(1)+6pk(0)=58\equiv 2(mod\hspace{2mm}7)$$,
 
- $$Com_{poly_{v_{R_{o_2}}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+2pk(0)=56\equiv 0 (mod\hspace{2mm}7)$$.
+ $$Com_{poly_{v_{R_o^{(2)}}}^{prover}}^{kzg}=5pk(3)+pk(2)+5pk(1)+2pk(0)=56\equiv 0 (mod\hspace{2mm}7)$$.
 
-1-3 The Prover sends $$\pi_1=Com_{poly_{v_{R_{l_1}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_{o_2}}}^{prover}}^{kzg}=10\equiv 3(mod\hspace{2mm}7)$$ to the Verifier.
+1-3 The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(2)}}}^{prover}}^{kzg}=10\equiv 3(mod\hspace{2mm}7)$$ to the Verifier.
    
 2- The Verifier selects a random number $$r\in {1,2,3,4\}$$, for example $$r=2$$ and sends it to the Prover.
 
