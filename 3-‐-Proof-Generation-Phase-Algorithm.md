@@ -2,7 +2,7 @@ Proof($$\mathbb{F_p}$$, program, $$X$$), where $$X$$ is initial values of regist
 
 1- The Prover executes program and commits to execution as following:
 
-1-1- The Prover constructs $$3c$$ polynomials $$poly_{v_{R_{l_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{l_c}}}^{prover}(x)$$, $$poly_{v_{R_{r_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{r_c}}}^{prover}(x)$$, $$poly_{v_{R_{o_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{o_c}}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$w$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2,...,c$$) are $$\frac{w}{c}$$-bits. These polynomials are constructed on chunks.   
+1-1- The Prover constructs $$3c$$ polynomials $$poly_{v_{R_{l^{(1)}}}}^{prover}(x)$$,..., $$poly_{v_{R_{l^{(c)}}}}^{prover}(x)$$, $$poly_{v_{R_{r_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{r_c}}}^{prover}(x)$$, $$poly_{v_{R_{o_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{o_c}}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$w$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2,...,c$$) are $$\frac{w}{c}$$-bits. These polynomials are constructed on chunks.   
 
 
  The polynomial $$poly_{v_{R_{l_j}}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{l_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{l_{ij}}}$$ is value of $$j^{th}$$ chunk of the left input in line $$i$$. 
