@@ -16,7 +16,7 @@ Proof($$\mathbb{F_p}$$, program, $$X$$), where $$X$$ is initial values of regist
 
 1-3- The Prover sends $$\pi_1=Com_{poly_{v_{R_{l_1}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_{o_c}}}^{prover}}^{kzg}$$ to the Verifier.
    
-2- The Verifier selects a random number $$r \in \left{1,2,...,s \right} $$ and sends it to the Prover.
+2- The Verifier selects a random number $$r \in \left\{1,2,...,s \right\} $$ and sends it to the Prover.
 
 3- The Prover sends value $$\pi_2=v$$, where $$v$$ is value of output register in line $$r$$.
 
