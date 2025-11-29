@@ -3,7 +3,7 @@ Com($$\mathbb{F_p}$$,program): This function outputs $$(Com_0,Com_1)$$ that is c
 
 Each line $$i$$ of program is as
 
-$$instruction_i\hspace{3mm}R_{l_i}, \hspace{2mm}R_{r_i},\hspace{2mm}R_{o_i}$$
+$$instruction_i\hspace{3mm}R_{o_i}, \hspace{2mm}R_{l_i},\hspace{2mm}R_{r_i}$$
 
 where $$i=1,2,..,s$$.
 
