@@ -1,8 +1,8 @@
-Setup($$3$$, $$4$$, $$4$$, $$2$$, $$2$$, $$7$$, $$3$$): This function outputs $$6$$ sub-lookup tables, proving key $$pk$$ and verifying key $$vk$$. 
+Setup($$3$$, $$4$$, $$4$$, $$2$$, $$2$$, $$7$$, $$3$$): This function outputs $$6$$ sub-lookup tables, proving key $$pk$$ and verifying key $$vk$$, that are calculated as following:  
 
 Consider program with $$4$$ lines. 
 
-Assume, $$w=4$$ and $$c=2$$. Therefore, have $$2$$ equal sub-lookup tables $$T_{j1}$$ and $$T_{j2}$$ with $$2^4=16$$ rows for instruction with $$id_{instruction}=j$$. 
+Assume, $$w=4$$ and $$c=2$$. Therefore, have $$2$$ equal sub-lookup tables $$T_{j1}$$ and $$T_{j2}$$ with $$2^4=16$$ rows for instruction with $$id_{instruction}=j$$ and $$2$$-bits inputs. 
 
 Assume, $$id_{and}=1$$, $$id_{or}=2$$ and $$id_{xor}=3$$. Therefore, have
 
