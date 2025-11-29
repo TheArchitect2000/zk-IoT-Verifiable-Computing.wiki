@@ -2,19 +2,19 @@ Proof($$\mathbb{F_p}$$, program, $$X$$), where $$X$$ is initial values of regist
 
 1- The Prover executes program and commits to execution as following:
 
-1-1- The Prover constructs $$3c$$ polynomials $$poly_{v_{R_l^{(1)}}}^{prover}(x)$$,..., $$poly_{v_{R_{l^{(c)}}}}^{prover}(x)$$, $$poly_{v_{R_{r_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{r_c}}}^{prover}(x)$$, $$poly_{v_{R_{o_1}}}^{prover}(x)$$,..., $$poly_{v_{R_{o_c}}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$w$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2,...,c$$) are $$\frac{w}{c}$$-bits. These polynomials are constructed on chunks.   
+1-1- The Prover constructs $$3c$$ polynomials $$poly_{v_{R_l^{(1)}}}^{prover}(x)$$,..., $$poly_{v_{R_l^{(c)}}}^{prover}(x)$$, $$poly_{v_{R_r^{(1)}}}^{prover}(x)$$,..., $$poly_{v_{R_r^{(c)}}}^{prover}(x)$$, $$poly_{v_{R_o^{(1)}}}^{prover}(x)$$,..., $$poly_{v_{R_o^{(c)}}}^{prover}(x)$$ using Lagrange interpolation. Note that each input and output are $$w$$-bits and each of their chunks ($$R_{l_j}$$, $$R_{r_j}$$ and $$R_{o_j}$$, $$j=1,2,...,c$$) are $$\frac{w}{c}$$-bits. These polynomials are constructed on chunks.   
 
 
- The polynomial $$poly_{v_{R_{l_j}}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{l_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{l_{ij}}}$$ is value of $$j^{th}$$ chunk of the left input in line $$i$$. 
+ The polynomial $$poly_{v_{R_l^{(j)}}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{l_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{l_{ij}}}$$ is value of $$j^{th}$$ chunk of the left input in line $$i$$. 
 
- The polynomial $$poly_{v_{R_{r_j}}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{r_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{r_{ij}}}$$ is value of $$j^{th}$$ chunk of the right input in line $$i$$.  
+ The polynomial $$poly_{v_{R_r^{(j)}}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{r_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{r_{ij}}}$$ is value of $$j^{th}$$ chunk of the right input in line $$i$$.  
 
  
-  The polynomial $$poly_{v_{R_{o_j}}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{o_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{o_{ij}}}$$ is value of $$j^{th}$$ chunk of the output in line $$i$$. 
+  The polynomial $$poly_{v_{R_o^{(j)}}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{o_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{o_{ij}}}$$ is value of $$j^{th}$$ chunk of the output in line $$i$$. 
 
-1-2- The Prover commits to $$3c$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{v_{R_{l_1}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_{l_c}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_{r_1}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_{r_c}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_{o_1}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_{o_c}}}^{prover}}^{kzg}$$.
+1-2- The Prover commits to $$3c$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_l^{(c)}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_r^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_r^{(c)}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_o^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}$$.
 
-1-3- The Prover sends $$\pi_1=Com_{poly_{v_{R_{l_1}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_{o_c}}}^{prover}}^{kzg}$$ to the Verifier.
+1-3- The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}$$ to the Verifier.
    
 2- The Verifier selects a random number $$r \in \{1,2,...,s \} $$ and sends it to the Prover.
 
