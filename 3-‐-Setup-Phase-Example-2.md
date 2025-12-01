@@ -144,6 +144,10 @@ $$T_{51}=T_{52}=\begin{pmatrix}
 \end{pmatrix}$$
 
 
-For logical instructions "and", "or" and "xor", in sub-lookup tables, $$T_{11}$$, $$T_{21}$$ and $$T_{31}$$, the first two columns are for the left input, the second two columns are for the right input, and the last two columns are for the output. For mathematical instruction "sub", in sub-lookup table $$T_{51}$$, the first two columns are for the left input, the second two columns are for the right input, the fifth column is for $$borrow_{in}$$, the sixth and seventh columns are for output and the last column is for $$borrow_{out}$$. In this sub-lookup table, $$output=left\hspace{1mm}input-right\hspace{1mm}input-borrow_{in}$$.
+For logical instructions "and", "or" and "xor", in sub-lookup tables, $$T_{11}$$, $$T_{21}$$ and $$T_{31}$$, the first two columns are for the left input, the second two columns are for the right input, and the last two columns are for the output. 
+
+For mathematical instruction "add", in sub-lookup table $$T_{41}$$, the first two columns are for the left input, the second two columns are for the right input, the fifth column is for $$carry_{in}$$, the sixth and seventh columns are for output and the last column is for $$carry_{out}$$. In this sub-lookup table, $$output=left\hspace{1mm}input+right\hspace{1mm}input+carry_{in}$$.
+
+For mathematical instruction "sub", in sub-lookup table $$T_{51}$$, the first two columns are for the left input, the second two columns are for the right input, the fifth column is for $$borrow_{in}$$, the sixth and seventh columns are for output and the last column is for $$borrow_{out}$$. In this sub-lookup table, $$output=left\hspace{1mm}input-right\hspace{1mm}input-borrow_{in}$$.
 
 Here, $$s=4$$. Assume, $$p=7$$ and $$g=3$$ is a generator of $$\mathbb{F}_p=\mathbb{F}_7$$. Also, assume $$\tau=2$$ a random number of $$\mathbb{F}_7$$. Therefore, $$pk=(g,g\tau,g\tau^2,g\tau^3,g\tau^4)=(3,6,5,3,6)$$ and $$vk=(g,g\tau)=(3,6)$$ are proving key and verifying key for KZG polynomial commitment schema.
