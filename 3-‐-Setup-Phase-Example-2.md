@@ -4,7 +4,7 @@ Consider program with $$4$$ lines.
 
 Assume, $$w=4$$ and $$c=2$$. Therefore, have $$2$$ equal sub-lookup tables $$T_{j1}$$ and $$T_{j2}$$ with $$2^4=16$$ rows for logical instructions and $$2^5=32$$ rows for mathematical instructions with $$id_{instruction}=j$$ and $$2$$-bits inputs. 
 
-Assume, $$id_{and}=1$$, $$id_{or}=2$$, $$id_{xor}=3$$, $$id_{add}=4$$, $$id_{sub}=5$$. Therefore, have
+Assume, $$id_{and}=1$$, $$id_{or}=2$$, $$id_{xor}=3$$, $$id_{add}=4$$, $$id_{sub}=5$$, $$id_{mul}=6$$, $$id_{div}=7$$. Therefore, have
 
 $$T_{11}=T_{12}=\begin{pmatrix} 0 & 0 & 0 & 0 & 0 & 0\\ 
 0 & 0 & 0 & 1 & 0 & 0\\
@@ -105,7 +105,7 @@ $$T_{41}=T_{42}=\begin{pmatrix}
 \end{pmatrix}$$
 
 
-and
+,
 
 
 $$T_{51}=T_{52}=\begin{pmatrix}
@@ -141,6 +141,20 @@ $$T_{51}=T_{52}=\begin{pmatrix}
 1&1&1&0&1&0&0&0\\
 1&1&1&1&0&0&0&0\\
 1&1&1&1&1&1&1&1\\
+\end{pmatrix}$$
+
+
+, 
+
+
+$$T_{61}=T_{62}=\begin{pmatrix}
+\end{pmatrix}$$
+
+
+and
+
+
+$$T_{71}=T_{72}=\begin{pmatrix}
 \end{pmatrix}$$
 
 
