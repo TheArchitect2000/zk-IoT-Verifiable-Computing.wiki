@@ -164,4 +164,4 @@ For mathematical instruction "add", in sub-lookup table $$T_{41}$$, the first tw
 
 For mathematical instruction "sub", in sub-lookup table $$T_{51}$$, the first two columns are for the left input, the second two columns are for the right input, the fifth column is for $$borrow_{in}$$, the sixth and seventh columns are for output and the last column is for $$borrow_{out}$$. In this sub-lookup table, $$output=left\hspace{1mm}input-right\hspace{1mm}input-borrow_{in}$$.
 
-Here, $$s=4$$. Assume, $$p=17$$ and $$g=3$$ is a generator of $$\mathbb{F}_p=\mathbb{F}_{17}$$. Also, assume $$\tau=7$$ a random number of $$\mathbb{F}_{17}$$. Therefore, $$pk=(g,g\tau,g\tau^2,g\tau^3,g\tau^4)=(3,4,11,9,12)$$ and $$vk=(g,g\tau)=(3,4)$$ are proving key and verifying key for KZG polynomial commitment schema.
+Here, $$s=4$$. Assume, $$p=17$$ and $$g=3$$ is a generator of $$\mathbb{F}_p=\mathbb{F_{17}}$$. Also, assume $$\tau=7$$ a random number of $$\mathbb{F}_{17}$$. Therefore, $$pk=(g,g\tau,g\tau^2,g\tau^3,g\tau^4)=(3,4,11,9,12)$$ and $$vk=(g,g\tau)=(3,4)$$ are proving key and verifying key for KZG polynomial commitment schema.
