@@ -31,4 +31,4 @@ $$Com_{poly_{R_r}^{Com_{prog}}}^{kzg}=15pk(3)+14pk(2)+pk(1)+13pk(0)=332\equiv 9(
 
 $$Com_{poly_{R_o}^{Com_{prog}}}^{kzg}=13pk(3)+10pk(2)+11pk(1)+3pk(0)=280\equiv 8 (\textrm{mod}17)$$.
 
-Outputs of this phase are two commitments $$Com_0=Com_{poly_{R_l}^{Com_{prog}}}^{kzg}+Com_{poly_{R_r}^{Com_{prog}}}^{kzg}+Com_{poly_{R_o}^{Com_{prog}}}^{kzg}=\equiv (\textrm{mod}17)$$ and $$Com_1=Com_{poly_{instruction}^{Com_{prog}}}^{kzg}=$$.
+Outputs of this phase are two commitments $$Com_0=Com_{poly_{R_l}^{Com_{prog}}}^{kzg}+Com_{poly_{R_r}^{Com_{prog}}}^{kzg}+Com_{poly_{R_o}^{Com_{prog}}}^{kzg}=26\equiv 9(\textrm{mod}17)$$ and $$Com_1=Com_{poly_{instruction}^{Com_{prog}}}^{kzg}=9$$.
