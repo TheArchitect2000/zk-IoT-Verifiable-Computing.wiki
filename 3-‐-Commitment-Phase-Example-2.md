@@ -23,12 +23,12 @@ polynomial $$poly_{R_o}^{Com_{prog}}(x)$$ is constructed such that passes throug
 
 Using a polynomial commitment schema, commit to these four polynomial. Here, use KZG commitment schema. Therefore,
 
-$$Com_{poly_{instruction}^{Com_{prog}}}^{kzg}=\equiv (\textrm{mod}17)$$, 
+$$Com_{poly_{instruction}^{Com_{prog}}}^{kzg}=11pk(3)+7pk(2)+pk(0)=179\equiv 9 (\textrm{mod}17)$$, 
 
-$$Com_{poly_{R_l}^{Com_{prog}}}^{kzg}=\equiv (\textrm{mod}17)$$,  
+$$Com_{poly_{R_l}^{Com_{prog}}}^{kzg}=12pk(2)+12pk(1)+11pk(0)=213\equiv 9 (\textrm{mod}17)$$,  
 
-$$Com_{poly_{R_r}^{Com_{prog}}}^{kzg}=\equiv (\textrm{mod}17)$$ and 
+$$Com_{poly_{R_r}^{Com_{prog}}}^{kzg}=15pk(3)+14pk(2)+pk(1)+13pk(0)=332\equiv 9(\textrm{mod}17)$$ and 
 
-$$Com_{poly_{R_o}^{Com_{prog}}}^{kzg}=\equiv (\textrm{mod}17)$$.
+$$Com_{poly_{R_o}^{Com_{prog}}}^{kzg}=13pk(3)+10pk(2)+11pk(1)+3pk(0)=280\equiv 8 (\textrm{mod}17)$$.
 
 Outputs of this phase are two commitments $$Com_0=Com_{poly_{R_l}^{Com_{prog}}}^{kzg}+Com_{poly_{R_r}^{Com_{prog}}}^{kzg}+Com_{poly_{R_o}^{Com_{prog}}}^{kzg}=\equiv (\textrm{mod}17)$$ and $$Com_1=Com_{poly_{instruction}^{Com_{prog}}}^{kzg}=$$.
