@@ -14,11 +14,11 @@ The polynomial $$poly_{v_{R_l^{(2)}}}^{prover}(x)$$ is constructed such that pas
 
  The polynomial $$poly_{v_{R_r^{(1)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{11}}})=(3,3)$$, $$(g^2, v_{R_{r_{21}}})=(9,1)$$, $$(g^3, v_{R_{r_{31}}})=(10,0)$$, $$(g^4, v_{R_{r_{41}}})=(13,1)$$,, where $$v_{R_{r_{i1}}}$$ is value of the first chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_r^{(1)}}}^{prover}(x)=3L_1(x)+L_2(x)+0L_3(x)+L_4(x)=$$. 
 
- The polynomial $$poly_{v_{R_r^{(2)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(9,)$$, $$(g^3, v_{R_{r_{32}}})=(10,)$$, $$(g^4, v_{R_{r_{42}}})=(13,)$$, where $$v_{R_{r_{i2}}}$$ is value of the second chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_r^{(2)}}}^{prover}(x)=$$.
+ The polynomial $$poly_{v_{R_r^{(2)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{r_{12}}})=(3,0)$$, $$(g^2, v_{R_{r_{22}}})=(9,0)$$, $$(g^3, v_{R_{r_{32}}})=(10,2)$$, $$(g^4, v_{R_{r_{42}}})=(13,0)$$, where $$v_{R_{r_{i2}}}$$ is value of the second chunk of the right input in line $$i$$. Therefore, $$poly_{v_{R_r^{(2)}}}^{prover}(x)=$$.
  
-  The polynomial $$poly_{v_{R_o^{(1)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{11}}})=(3,)$$, $$(g^2, v_{R_{r_{21}}})=(9,)$$, $$(g^3, v_{R_{r_{31}}})=(10,)$$, $$(g^4, v_{R_{r_{41}}})=(13,)$$,  where $$v_{R_{o_{i1}}}$$ is value of the first chunk of the output in line $$i$$. Therefore, $$poly_{v_{R_o^{(1)}}}^{prover}(x)=$$. 
+  The polynomial $$poly_{v_{R_o^{(1)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{11}}})=(3,0)$$, $$(g^2, v_{R_{r_{21}}})=(9,3)$$, $$(g^3, v_{R_{r_{31}}})=(10,2)$$, $$(g^4, v_{R_{r_{41}}})=(13,1)$$,  where $$v_{R_{o_{i1}}}$$ is value of the first chunk of the output in line $$i$$. Therefore, $$poly_{v_{R_o^{(1)}}}^{prover}(x)=$$. 
 
-The polynomial $$poly_{v_{R_o^{(2)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{12}}})=(3,)$$, $$(g^2, v_{R_{r_{22}}})=(9,)$$, $$(g^3, v_{R_{r_{32}}})=(10,)$$, $$(g^4, v_{R_{r_{42}}})=(13,)$$,  where $$v_{R_{o_{i2}}}$$ is value of the second chunk of the output in line $$i$$. Therefore, $$poly_{v_{R_o^{(2)}}}^{prover}(x)=L_4(x)=$$. 
+The polynomial $$poly_{v_{R_o^{(2)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{12}}})=(3,2)$$, $$(g^2, v_{R_{r_{22}}})=(9,0)$$, $$(g^3, v_{R_{r_{32}}})=(10,0)$$, $$(g^4, v_{R_{r_{42}}})=(13,0)$$,  where $$v_{R_{o_{i2}}}$$ is value of the second chunk of the output in line $$i$$. Therefore, $$poly_{v_{R_o^{(2)}}}^{prover}(x)=L_4(x)=$$. 
 
 The polynomial $$poly_{carry_{in}^{(1)}}^{prover}(x)$$ is constructed such that passes through points
 
