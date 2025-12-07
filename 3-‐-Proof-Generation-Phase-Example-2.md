@@ -40,7 +40,7 @@ The polynomial $$poly_{borrow_{out}^{(1)}}^{prover}(x)$$ is constructed such tha
 The polynomial $$poly_{borrow_{out}^{(2)}}^{prover}(x)$$ is constructed such that passes through points $$(g,0)=(3,0)$$, $$(g^2,0)=(9,0)$$, $$(g^3,0)=(10,0)$$ and $$(g^4,0)=(13,0)$$. Therefore, $$poly_{borrow_{out}^{(2)}}^{prover}(x)=0L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=0$$
 
 
-1-2 The Prover commits to $$$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as 
+1-2 The Prover commits to $$14$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as 
 
 $$Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}=16pk(3)+4pk(2)+7pk(1)+5pk(0)=231\equiv 10(mod\hspace{2mm}17)$$, 
 
@@ -71,7 +71,7 @@ $$Com_{poly_{borrow_{out}^{(1)}}^{prover}}^{kzg}=4pk(3)+2pk(2)+pk(1)+7pk(0)=83\e
 $$Com_{poly_{borrow_{out}^{(2)}}^{prover}}^{kzg}=0pk(3)+0pk(2)+0pk(1)+0pk(0)=0\equiv 0(mod\hspace{2mm}17)$$.
 
 
-1-3 The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(2)}}}^{prover}}^{kzg}=\equiv (mod\hspace{2mm}17)$$ to the Verifier.
+1-3 The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(2)}}}^{prover}}^{kzg}+Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}+...+Com_{poly_{borrow_{out}^{(2)}}^{prover}}^{kzg}=\equiv (mod\hspace{2mm}17)$$ to the Verifier.
    
 2- The Verifier selects a random number $$r\in {1,2,3,4\}$$, for example $$r=$$ and sends it to the Prover.
 
