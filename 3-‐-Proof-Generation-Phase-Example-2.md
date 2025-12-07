@@ -42,17 +42,34 @@ The polynomial $$poly_{borrow_{out}^{(2)}}^{prover}(x)$$ is constructed such tha
 
 1-2 The Prover commits to $$$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as 
 
-$$Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}=\equiv (mod\hspace{2mm}17)$$, 
+$$Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}=16pk(3)+4pk(2)+7pk(1)+5pk(0)=231\equiv 10(mod\hspace{2mm}17)$$, 
 
-$$Com_{poly_{v_{R_l^{(2)}}}^{prover}}^{kzg}=$$,
+$$Com_{poly_{v_{R_l^{(2)}}}^{prover}}^{kzg}=7pk(3)+14pk(2)+13pk(1)+4pk(0)=281\equiv 9(mod\hspace{2mm}17)$$,
 
-$$Com_{poly_{v_{R_r^{(1)}}}^{prover}}^{kzg}=\equiv  (mod\hspace{2mm}17)$$, 
+$$Com_{poly_{v_{R_r^{(1)}}}^{prover}}^{kzg}=10pk(3)+9pk(2)+8pk(1)+2pk(0)=227\equiv  6(mod\hspace{2mm}17)$$, 
 
-$$Com_{poly_{v_{R_r^{(2)}}}^{prover}}^{kzg}=\equiv (mod\hspace{2mm}17)$$, 
+$$Com_{poly_{v_{R_r^{(2)}}}^{prover}}^{kzg}=8pk(3)+4pk(2)+2pk(1)+14pk(0)=166\equiv 13(mod\hspace{2mm}17)$$, 
 
-$$Com_{poly_{v_{R_o^{(1)}}}^{prover}}^{kzg}=\equiv (mod\hspace{2mm}17)$$,
+$$Com_{poly_{v_{R_o^{(1)}}}^{prover}}^{kzg}=7pk(3)+6pk(1)+14pk(0)=129\equiv 10(mod\hspace{2mm}17)$$,
 
- $$Com_{poly_{v_{R_o^{(2)}}}^{prover}}^{kzg}=\equiv (mod\hspace{2mm}17)$$.
+ $$Com_{poly_{v_{R_o^{(2)}}}^{prover}}^{kzg}=14pk(3)+11pk(2)+9pk(1)+8pk(0)=307\equiv 1(mod\hspace{2mm}17)$$.
+
+$$Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}=7pk(3)+14pk(2)+13pk(1)+4pk(0)=281\equiv 9(mod\hspace{2mm}17)$$.
+
+$$Com_{poly_{carry_{in}^{(2)}}^{prover}}^{kzg}=0pk(3)+0pk(2)+0pk(1)+0pk(0)=0\equiv 0(mod\hspace{2mm}17)$$.
+
+$$Com_{poly_{carry_{out}^{(1)}}^{prover}}^{kzg}=0pk(3)+0pk(2)+0pk(1)+0pk(0)=0\equiv 0(mod\hspace{2mm}17)$$.
+
+$$Com_{poly_{carry_{out}^{(2)}}^{prover}}^{kzg}=7pk(3)+14pk(2)+13pk(1)+4pk(0)=281\equiv 9(mod\hspace{2mm}17)$$.
+
+$$Com_{poly_{borrow_{in}^{(1)}}^{prover}}^{kzg}=0pk(3)+0pk(2)+0pk(1)+0pk(0)=0\equiv 0(mod\hspace{2mm}17)$$.
+
+$$Com_{poly_{borrow_{in}^{(2)}}^{prover}}^{kzg}=0pk(3)+0pk(2)+0pk(1)+0pk(0)=0\equiv 0(mod\hspace{2mm}17)$$.
+
+$$Com_{poly_{borrow_{out}^{(1)}}^{prover}}^{kzg}=4pk(3)+2pk(2)+pk(1)+7pk(0)=83\equiv 15(mod\hspace{2mm}17)$$.
+
+$$Com_{poly_{borrow_{out}^{(2)}}^{prover}}^{kzg}=0pk(3)+0pk(2)+0pk(1)+0pk(0)=0\equiv 0(mod\hspace{2mm}17)$$.
+
 
 1-3 The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(2)}}}^{prover}}^{kzg}=\equiv (mod\hspace{2mm}17)$$ to the Verifier.
    
