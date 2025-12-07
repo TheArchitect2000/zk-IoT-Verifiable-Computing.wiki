@@ -20,21 +20,25 @@ The polynomial $$poly_{v_{R_l^{(2)}}}^{prover}(x)$$ is constructed such that pas
 
 The polynomial $$poly_{v_{R_o^{(2)}}}^{prover}(x)$$ is constructed such that passes through points $$(g, v_{R_{o_{12}}})=(3,2)$$, $$(g^2, v_{R_{r_{22}}})=(9,0)$$, $$(g^3, v_{R_{r_{32}}})=(10,0)$$, $$(g^4, v_{R_{r_{42}}})=(13,0)$$,  where $$v_{R_{o_{i2}}}$$ is value of the second chunk of the output in line $$i$$. Therefore, $$poly_{v_{R_o^{(2)}}}^{prover}(x)=2L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=14x^3+11x^2+9x+8$$. 
 
-The polynomial $$poly_{carry_{in}^{(1)}}^{prover}(x)$$ is constructed such that passes through points
+The polynomial $$poly_{carry_{in}^{(1)}}^{prover}(x)$$ is constructed such that passes through points $$(g,1)=(3,1)$$, $$(g^2,0)=(9,0)$$, $$(g^3,0)=(10,0)$$ and $$(g^4,0)=(13,0)$$. Therefore, $$poly_{carry_{in}^{(1)}}^{prover}(x)=L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=7x^3+14x^2+13x+4$$
 
-The polynomial $$poly_{carry_{in}^{(2)}}^{prover}(x)$$ is constructed such that passes through points
+The polynomial $$poly_{carry_{in}^{(2)}}^{prover}(x)$$ is constructed such that passes through points $$(g,0)=(3,0)$$, $$(g^2,0)=(9,0)$$, $$(g^3,0)=(10,0)$$ and $$(g^4,0)=(13,0)$$. Therefore, $$poly_{carry_{in}^{(2)}}^{prover}(x)=0L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=0$$
 
-The polynomial $$poly_{carry_{out}^{(1)}}^{prover}(x)$$ is constructed such that passes through points
+The polynomial $$poly_{carry_{out}^{(1)}}^{prover}(x)$$ is constructed such that passes through points $$(g,0)=(3,0)$$, $$(g^2,0)=(9,0)$$, $$(g^3,0)=(10,0)$$ and $$(g^4,0)=(13,0)$$. Therefore, $$poly_{carry_{out}^{(1)}}^{prover}(x)=0L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=0$$
 
-The polynomial $$poly_{carry_{out}^{(2)}}^{prover}(x)$$ is constructed such that passes through points
+The polynomial $$poly_{carry_{out}^{(2)}}^{prover}(x)$$ is constructed such that passes through points $$(g,1)=(3,1)$$, $$(g^2,0)=(9,0)$$, $$(g^3,0)=(10,0)$$ and $$(g^4,0)=(13,0)$$. Therefore, $$poly_{carry_{out}^{(2)}}^{prover}(x)=L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=7x^3+14x^2+13x+4$$
 
-The polynomial $$poly_{borrow_{in}^{(1)}}^{prover}(x)$$ is constructed such that passes through points
+The polynomial $$poly_{borrow_{in}^{(1)}}^{prover}(x)$$ is constructed such that passes through points $$(g,0)=(3,0)$$, $$(g^2,0)=(9,0)$$, $$(g^3,0)=(10,0)$$ and $$(g^4,0)=(13,0)$$. Therefore, $$poly_{borrow_{in}^{(1)}}^{prover}(x)=0L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=0$$
 
-The polynomial $$poly_{borrow_{in}^{(2)}}^{prover}(x)$$ is constructed such that passes through points
 
-The polynomial $$poly_{borrow_{out}^{(1)}}^{prover}(x)$$ is constructed such that passes through points
+The polynomial $$poly_{borrow_{in}^{(2)}}^{prover}(x)$$ is constructed such that passes through points $$(g,0)=(3,0)$$, $$(g^2,0)=(9,0)$$, $$(g^3,0)=(10,0)$$ and $$(g^4,0)=(13,0)$$. Therefore, $$poly_{borrow_{in}^{(2)}}^{prover}(x)=0L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=0$$
 
-The polynomial $$poly_{borrow_{out}^{(2)}}^{prover}(x)$$ is constructed such that passes through points
+
+The polynomial $$poly_{borrow_{out}^{(1)}}^{prover}(x)$$ is constructed such that passes through points $$(g,0)=(3,0)$$, $$(g^2,0)=(9,0)$$, $$(g^3,1)=(10,1)$$ and $$(g^4,0)=(13,0)$$. Therefore, $$poly_{borrow_{out}^{(1)}}^{prover}(x)=0L_1(x)+0L_2(x)+L_3(x)+0L_4(x)=4x^3+2x^2+x+7$$
+
+
+The polynomial $$poly_{borrow_{out}^{(2)}}^{prover}(x)$$ is constructed such that passes through points $$(g,0)=(3,0)$$, $$(g^2,0)=(9,0)$$, $$(g^3,0)=(10,0)$$ and $$(g^4,0)=(13,0)$$. Therefore, $$poly_{borrow_{out}^{(2)}}^{prover}(x)=0L_1(x)+0L_2(x)+0L_3(x)+0L_4(x)=0$$
+
 
 1-2 The Prover commits to $$$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as 
 
