@@ -71,13 +71,13 @@ $$Com_{poly_{borrow_{out}^{(1)}}^{prover}}^{kzg}=4pk(3)+2pk(2)+pk(1)+7pk(0)=83\e
 $$Com_{poly_{borrow_{out}^{(2)}}^{prover}}^{kzg}=0pk(3)+0pk(2)+0pk(1)+0pk(0)=0\equiv 0(mod\hspace{2mm}17)$$.
 
 
-1-3 The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(2)}}}^{prover}}^{kzg}+Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}+...+Com_{poly_{borrow_{out}^{(2)}}^{prover}}^{kzg}=\equiv (mod\hspace{2mm}17)$$ to the Verifier.
+1-3 The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(2)}}}^{prover}}^{kzg}+Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}+...+Com_{poly_{borrow_{out}^{(2)}}^{prover}}^{kzg}=51\equiv 1(mod\hspace{2mm}17)$$ to the Verifier.
    
-2- The Verifier selects a random number $$r\in {1,2,3,4\}$$, for example $$r=$$ and sends it to the Prover.
+2- The Verifier selects a random number $$r\in {1,2,3,4\}$$, for example $$r=3$$ and sends it to the Prover.
 
-3- The Prover sends value $$\pi_2=v$$, where $$v$$ is value of output register in line $$2$$.
+3- The Prover sends value $$\pi_2=v=2$$, where $$v$$ is value of output register in line $$3$$.
 
-4- The Prover wants to prove that line $$$$ of program is read correctly. 
+4- The Prover wants to prove that line $$3$$ of program is read correctly. 
 
 
  
