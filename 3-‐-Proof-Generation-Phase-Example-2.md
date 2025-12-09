@@ -77,7 +77,29 @@ $$Com_{poly_{borrow_{out}^{(2)}}^{prover}}^{kzg}=0pk(3)+0pk(2)+0pk(1)+0pk(0)=0\e
 
 3- The Prover sends value $$\pi_2=v=2$$, where $$v$$ is value of output register in line $$3$$.
 
-4- The Prover wants to prove that line $$3$$ of program is read correctly. 
+4- The Prover wants to prove that line $$3$$ of program is read correctly.  To prove this, the Prover should prove that $$poly_{R_l}^{prover}(g^3=10)=num_{R_{l_3}}=5$$, $$poly_{R_r}^{prover}(g^3=10)=num_{R_{r_3}}=1$$, $$poly_{R_o}^{prover}(g^3=10)=num_{R_{o_3}}=3$$ and $$poly_{instruction}^{prover}(g^3=10)=id_{instruction_3}=id_{sub}=5$$. To do that, the Prover do the following stages:
+
+4-1 The Prover constructs polynomials  $$poly_{R_l}^{prover}(x)=12x^2+12x+11$$, $$poly_{R_r}^{prover}(x)=15x^3+14x^2+x+13$$, $$poly_{R_o}^{prover}(x)=13x^3+10x^2+11x+3$$, $$poly_{instruction}^{prover}(x)=11x^3+7x^2+1$$.
+
+4-2 The Prover constructs two polynomials $$p_0(x)=poly_{R_l}^{prover}(x)+poly_{R_r}^{prover}(x)+poly_{R_o}^{prover}(x)=2x^3+x+5$$ and $$p_1(x)=poly_{instruction}^{prover}(x)=2x^3+x^2+5x$$.
+
+4-3 The Prover constructs $$q_0(x)=\frac{p_0(x)-(num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}})}{x-g^2}=\frac{2x^3+x+5-(3+4+2)}{x-2}=2x^2+4x+2 $$ and $$q_1(x)=\frac{p_1(x)-id_{instruction_2}}{x-g^2}=\frac{2x^3+x^2+5x-2}{x-2}=2x^2+5x+1$$.
+
+4-4 The Prover sends proofs $$\pi_3=num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}}=3+4+2=9\equiv 2(mod\hspace{2mm}7)$$, $$\pi_4=Com_{q_0}^{kzg}=2pk(2)+4pk(1)+2pk(0)=40\equiv 5(mod\hspace{2mm}7)$$, $$\pi_5=id_{instruction_2}=id_{or}=2$$ and $$\pi_6=Com_{q_1}^{kzg}=2pk(2)+5pk(1)+pk(0)=37\equiv 2(mod\hspace{2mm}7)$$ to the Verifier.
+
+5- Also, the Prover should send values of the registers in line $$2$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{21}}}=2$$, $$\pi_8=v_{R_{l_{22}}}=0$$, $$\pi_9=v_{R_{r_{21}}}=3$$, $$\pi_{10}=v_{R_{r_{22}}}=0$$, $$\pi_{11}=v_{R_{o_{21}}}=3$$, $$\pi_{12}=v_{R_{o_{22}}}=0$$ along with the following proof:
+
+$$\pi_{13}=Com_{q_2}^{kzg}$$ where
+
+$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{21}}}+...+v_{R_{o_{22}}})}{x-g^2}$$,
+$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_2}}}^{prover}(x)$$
+Therefore, $$p_2(x)=5x^3+6x^2+6x+2$$, $$q_2(x)=\frac{5x^3+6x^2+6x+2-(2+3+2)}{x-2}=5x^2+2x+3$$ and therefore, $$\pi_{13}=Com_{q_2}^{kzg}=5pk(2)+2pk(1)+3pk(0)=46\equiv 4(mod\hspace{2mm}7)$$
+
+The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{13})=(3,2,2,5,2,2,2,0,3,0,3,0,4)$$. 
+
+
+
+ 
 
 
  
