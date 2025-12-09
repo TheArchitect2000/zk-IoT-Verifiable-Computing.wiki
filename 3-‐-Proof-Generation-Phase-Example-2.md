@@ -87,15 +87,15 @@ $$Com_{poly_{borrow_{out}^{(2)}}^{prover}}^{kzg}=0pk(3)+0pk(2)+0pk(1)+0pk(0)=0\e
 
 4-4 The Prover sends proofs $$\pi_3=num_{R_{l_3}}+num_{R_{r_3}}+num_{R_{o_3}}=5+1+3=9\equiv 9(mod\hspace{2mm}17)$$, $$\pi_4=Com_{q_0}^{kzg}=11pk(2)+10pk(1)+5pk(0)=176\equiv 6(mod\hspace{2mm}17)$$, $$\pi_5=id_{instruction_3}=id_{sub}=5$$ and $$\pi_6=Com_{q_1}^{kzg}=11pk(2)+15pk(1)+14pk(0)=223\equiv 2(mod\hspace{2mm}17)$$ to the Verifier.
 
-5- Also, the Prover should send values of the registers in line $$3$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{31}}}=2$$, $$\pi_8=v_{R_{l_{32}}}=0$$, $$\pi_9=v_{R_{r_{31}}}=0$$, $$\pi_{10}=v_{R_{r_{32}}}=2$$, $$\pi_{11}=v_{R_{o_{31}}}=2$$, $$\pi_{12}=v_{R_{o_{32}}}=0$$, $$\pi_{13}=v_{borrow_{in}_{31}}}=0$$, $$\pi_{14}=v_{borrow_{in}_{32}}}=0$$, $$\pi_{15}=v_{borrow_{out}_{31}}}=0$$, $$\pi_{14}=v_{borrow_{out}_{32}}}=1$$ along with the following proof:
+5- Also, the Prover should send values of the registers in line $$3$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{31}}}=2$$, $$\pi_8=v_{R_{l_{32}}}=0$$, $$\pi_9=v_{R_{r_{31}}}=0$$, $$\pi_{10}=v_{R_{r_{32}}}=2$$, $$\pi_{11}=v_{R_{o_{31}}}=2$$, $$\pi_{12}=v_{R_{o_{32}}}=0$$, $$\pi_{13}=borrow_{in}_{31}=0$$, $$\pi_{14}=borrow_{in}_{32}=0$$, $$\pi_{15}=borrow_{out}_{31}=0$$, $$\pi_{16}=borrow_{out}_{32}=1$$ along with the following proof:
 
-$$\pi_{13}=Com_{q_2}^{kzg}$$ where
+$$\pi_{17}=Com_{q_2}^{kzg}$$ where
 
-$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{21}}}+...+v_{R_{o_{22}}})}{x-g^2}$$,
-$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_2}}}^{prover}(x)$$
-Therefore, $$p_2(x)=5x^3+6x^2+6x+2$$, $$q_2(x)=\frac{5x^3+6x^2+6x+2-(2+3+2)}{x-2}=5x^2+2x+3$$ and therefore, $$\pi_{13}=Com_{q_2}^{kzg}=5pk(2)+2pk(1)+3pk(0)=46\equiv 4(mod\hspace{2mm}7)$$
+$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{21}}}+...+v_{R_{o_{22}}}+borrow_{in}_{31}-borrow_{in}_{31}-borrow_{in}_{32})}{x-g^3}$$,
+$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_2}}}^{prover}(x)-poly_{borrow_{in}^{(1)}}^{prover}-poly_{borrow_{in}^{(2)}}^{prover}$$
+Therefore, $$p_2(x)=$$, $$q_2(x)=\frac{}{x-10}=$$ and therefore, $$\pi_{17}=Com_{q_2}^{kzg}=\equiv (mod\hspace{2mm}17)$$
 
-The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{13})=(3,2,2,5,2,2,2,0,3,0,3,0,4)$$. 
+The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{17})=()$$. 
 
 
 
