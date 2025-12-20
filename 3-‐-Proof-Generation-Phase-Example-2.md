@@ -93,9 +93,9 @@ $$\pi_{17}=Com_{q_2}^{kzg}$$ where
 
 $$q_2(x)=\frac{p_2(x)-(v_{R_{l_{31}}}+...+v_{R_{o_{32}}}+carry_{in_{31}}+...+borrow_{out_{32}})}{x-g^3}$$,
 $$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_2}}}^{prover}(x)+poly_{carry_{in}^{(1)}}^{prover}+...+poly_{borrow_{out}^{(2)}}^{prover}$$
-Therefore, $$p_2(x)=12x^3+4x^2+4x+11$$, $$q_2(x)=\frac{12x^3+4x^2+4x+11-(2+0+0+2+2+0+0+0+0+0+0+0+1+0)}{x-10}=12x^2+5x+3$$ and therefore, $$\pi_{17}=Com_{q_2}^{kzg}=\equiv (mod\hspace{2mm}17)$$
+Therefore, $$p_2(x)=12x^3+4x^2+4x+11$$, $$q_2(x)=\frac{12x^3+4x^2+4x+11-(2+0+0+2+2+0+0+0+0+0+0+0+1+0)}{x-10}=12x^2+5x+3$$ and therefore, $$\pi_{17}=Com_{q_2}^{kzg}=161\equiv 8 (mod\hspace{2mm}17)$$
 
-The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{17})=()$$. 
+The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{17})=(1,2,9,6,5,2,2,0,0,2,2,0,0,0,0,1,8)$$. 
 
 
 
