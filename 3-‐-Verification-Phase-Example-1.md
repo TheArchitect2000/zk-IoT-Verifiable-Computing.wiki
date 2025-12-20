@@ -1,11 +1,11 @@
 Verify($$\mathbb{F_7}$$, $$Com=(Com_0=6,Com_1=6)$$, $$\pi=(3,2,2,5,2,2,2,0,3,0,3,0,4)$$): This function outputs $$1$$ if
 
-1. $$e(Com_0-[num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}}]_1,[1]_1)== e(\pi_4,[x-g^2]_1)$$, 
+1. $$e(Com_0-[\pi_3]_1,[1]_1)== e(\pi_4,[x-g^2]_1)$$, 
 
 
 where
 
-$$e(Com_0-[num_{R_{l_2}}+num_{R_{r_2}}+num_{R_{o_2}}]_1,[1]_1)=e(6-[3+4+2]_1,[1]_1)=e(6-9pk(0),pk(0))$$
+$$e(Com_0-[\pi_3]_1,[1]_1)=e(6-[3+4+2]_1,[1]_1)=e(6-9pk(0),pk(0))$$
 
 $$\hspace{5.7cm}=e(0\times 3, 1\times 3)=0\times 1 e(3,3)=0$$ 
 
@@ -15,9 +15,9 @@ $$e(\pi_4,[x-g^2]_1)=e(5,pk(1)-g^2pk(0))=e(5,0)=e(4 \times 3,0 \times 3)=4 \time
 
 Therefore, this equality is true.
 
-2. $$e(Com_1-[id_{opcode_2}]_1,[1]_1)==e(\pi_6,[x-g^2]_1)$$, where
+2. $$e(Com_1-[\pi_5]_1,[1]_1)==e(\pi_6,[x-g^2]_1)$$, where
 
-$$e(Com_1-[id_{opcode_2}]_1,[1]_1)=e(6-2pk(0),pk(0))=e(0,3)=e(0 \times 3, 1\times 3)=0\times 1e(3,3)=0$$
+$$e(Com_1-[\pi_5]_1,[1]_1)=e(6-2pk(0),pk(0))=e(0,3)=e(0 \times 3, 1\times 3)=0\times 1e(3,3)=0$$
 
 and
 
@@ -25,9 +25,9 @@ $$e(\pi_6,[x-g^2]_1)=e(2,pk(1)-2pk(0))=e(2,0)=e(3 \times 3,0\times 0)=3\times 0e
 
 Therefore, this equality is true.
 
-3. $$e(\pi_1-[v_{R_{l_{2_1}}}+v_{R_{l_{2_2}}}+...+v_{R_{o_{2_2}}}]_1,[1]_1)==e(\pi_13,[x-g^2]_1)$$, where
+3. $$e(\pi_1-[\pi_7+...+\pi_{12}]_1,[1]_1)==e(\pi_13,[x-g^2]_1)$$, where
 
-$$e(\pi_1-[v_{R_{l_{2_1}}}+v_{R_{l_{2_2}}}+...+v_{R_{o_{2_2}}}]_1,[1]_1)=e(3-[2+3+3]_1,[1]_1)=e(0,3)=e(0\times 3, 1\times 3)=0\times 1e(3,3)=0$$
+$$e(\pi_1-[\pi_7+...+\pi_{12}]_1,[1]_1)=e(3-[2+3+3]_1,[1]_1)=e(0,3)=e(0\times 3, 1\times 3)=0\times 1e(3,3)=0$$
 
 and
 
