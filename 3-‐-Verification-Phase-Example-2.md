@@ -6,7 +6,7 @@ where
 
 $$e(Com_0-[\pi_3]_1,[1]_1)=e(9-[9]_1,[1]_1)=e(9-9pk(0),pk(0))$$
 
-$$\hspace{5.7cm}=e(16,3)=e(11\times 3, 1\times 3)=11\times 1 e(3,3)=11e(3,3)$$ 
+$$\hspace{7cm}=e(16,3)=e(11\times 3, 1\times 3)=11\times 1 e(3,3)=11e(3,3)$$ 
 
 and
 
