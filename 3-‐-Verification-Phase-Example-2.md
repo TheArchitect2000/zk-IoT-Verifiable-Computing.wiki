@@ -20,7 +20,7 @@ $$e(Com_1-[\pi_5]_1,[1]_1)=e(9-5pk(0),pk(0))=e(11,3)=e(15 \times 3, 1\times 3)=1
 
 and
 
-$$e(\pi_6,[x-g^3]_1)=e(2,pk(1)-10pk(0))=e(2,8)=e(12 \times 3,14\times 0)=12\times 14e(3,3)=15e(3,3)$$.
+$$e(\pi_6,[x-g^3]_1)=e(2,pk(1)-10pk(0))=e(2,8)=e(12 \times 3,14\times 3)=12\times 14e(3,3)=15e(3,3)$$.
 
 Therefore, this equality is true.
 
