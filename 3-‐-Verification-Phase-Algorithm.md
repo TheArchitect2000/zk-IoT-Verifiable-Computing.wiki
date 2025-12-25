@@ -7,7 +7,7 @@ Verify($$\mathbb{F_p}$$, $$Com=(Com_0,Com_1)$$, $$\pi$$): This function outputs 
 
 3.If all instructions are logical $$e(\pi_1-[\pi_7+...+\pi_12]_1,[1]_1)==e(\pi_13,[x-g^r]_1)$$ and if there is at least a mathematical instruction  $$e(\pi_1-[\pi_7+...+\pi_12]_1,[1]_1)==e(\pi_17,[x-g^r]_1)$$. 
 
-This equality is check by using commitment to execution sent by the Prover.
+
 
 4. $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$ and $$v_{R_{o_{rj}}}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}}+v_{R_{r_{rj}}}$$ of sub-lookup table $$T_{id_{instruction_r}j}$$ for $$j=1,2,..,c$$.
 
