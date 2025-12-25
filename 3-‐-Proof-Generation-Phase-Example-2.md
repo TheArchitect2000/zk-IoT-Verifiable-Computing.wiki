@@ -87,13 +87,15 @@ $$Com_{poly_{borrow_{out}^{(2)}}^{prover}}^{kzg}=0pk(3)+0pk(2)+0pk(1)+0pk(0)=0\e
 
 4-4 The Prover sends proofs $$\pi_3=num_{R_{l_3}}+num_{R_{r_3}}+num_{R_{o_3}}=5+1+3=9\equiv 9(mod\hspace{2mm}17)$$, $$\pi_4=Com_{q_0}^{kzg}=11pk(2)+10pk(1)+5pk(0)=176\equiv 6(mod\hspace{2mm}17)$$, $$\pi_5=id_{instruction_3}=id_{sub}=5$$ and $$\pi_6=Com_{q_1}^{kzg}=11pk(2)+15pk(1)+14pk(0)=223\equiv 2(mod\hspace{2mm}17)$$ to the Verifier.
 
-5- Also, the Prover should send values of the registers in line $$3$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{31}}}=2$$, $$\pi_8=v_{R_{l_{32}}}=0$$, $$\pi_9=v_{R_{r_{31}}}=0$$, $$\pi_{10}=v_{R_{r_{32}}}=2$$, $$\pi_{11}=v_{R_{o_{31}}}=2$$, $$\pi_{12}=v_{R_{o_{32}}}=0$$, $$\pi_{13}=borrow_{in_{31}}=0$$, $$\pi_{14}=borrow_{in_{32}}=0$$, $$\pi_{15}=borrow_{out_{31}}=0$$, $$\pi_{16}=borrow_{out_{32}}=1$$ along with the following proof:
+5- Also, the Prover should send values of the registers in line $$3$$ along with a proof for them. To this work, the Prover sends values $$\pi_7=v_{R_{l_{31}}}=2$$, $$\pi_8=v_{R_{l_{32}}}=0$$, $$\pi_9=v_{R_{r_{31}}}=0$$, $$\pi_{10}=v_{R_{r_{32}}}=2$$, $$\pi_{11}=v_{R_{o_{31}}}=2$$, $$\pi_{12}=v_{R_{o_{32}}}=2$$, $$\pi_{13}=borrow_{in_{31}}=0$$, $$\pi_{14}=borrow_{in_{32}}=0$$, $$\pi_{15}=borrow_{out_{31}}=0$$, $$\pi_{16}=borrow_{out_{32}}=1$$ along with the following proof:
 
 $$\pi_{17}=Com_{q_2}^{kzg}$$ where
 
 $$q_2(x)=\frac{p_2(x)-(v_{R_{l_{31}}}+...+v_{R_{o_{32}}}+carry_{in_{31}}+...+borrow_{out_{32}})}{x-g^3}$$,
 $$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_2}}}^{prover}(x)+poly_{carry_{in}^{(1)}}^{prover}+...+poly_{borrow_{out}^{(2)}}^{prover}$$
-Therefore, $$p_2(x)=12x^3+4x^2+4x+11$$, $$q_2(x)=\frac{12x^3+4x^2+4x+11-(2+0+0+2+2+0+0+0+0+0+0+0+1+0)}{x-10}=12x^2+5x+3$$ and therefore, $$\pi_{17}=Com_{q_2}^{kzg}=161\equiv 8 (mod\hspace{2mm}17)$$
+Therefore, $$p_2(x)=12x^3+4x^2+4x+11$$, $$q_2(x)=\frac{12x^3+4x^2+4x+11-(2+0+0+2+2+0+0+0+0+0+0+0+1+0)}{x-10}=12x^2+5x+3$$ and therefore, $$\pi_{17}=Com_{q_2}^{kzg}=161\equiv 8 (mod\hspace{2mm}17)$$ 
+
+
 
 The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{17})=(1,2,9,6,5,2,2,0,0,2,2,0,0,0,0,1,8)$$. 
 
