@@ -11,4 +11,4 @@ Verify($$\mathbb{F_p}$$, $$Com=(Com_0,Com_1)$$, $$\pi$$): This function outputs 
 
 4. $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$ and $$v_{R_{o_{rj}}}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}}+v_{R_{r_{rj}}}$$ of sub-lookup table $$T_{id_{instruction_r}j}$$ for $$j=1,2,..,c$$.
 
-5. $$\pi_2==\sum_{j=1}^{c} 2^{\frac{w}{c}(j-1)} \pi_{2c+6+j}\hspace{2mm}mod\hspace{1mm}c$$
+5. $$\pi_2==\sum_{j=1}^{c} 2^{\frac{w}{c}(j-1)} \pi_{2c+6+j}\hspace{2mm}(mod\hspace{1mm}c)$$
