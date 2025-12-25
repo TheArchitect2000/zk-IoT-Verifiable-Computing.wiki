@@ -33,9 +33,9 @@ and
 $$e(\pi_{17},[x-g^3]_1)=e(8,pk(1)-10pk(0))=e(8,8)=e(14\times 3,14\times 3)=14\times 14e(3,3)=9e(3,3)$$.
 
 
-4. $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$, $$v_{R_{o_{rj}}}$$, $$carry_{in_j}$$, $$carry_{out_j}$$, $$borrow_{in_j}$$ and $$borrow_{out_j}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}+1}+v_{R_{r_{rj}}}+borrow_{in_j}$$ of sub-lookup table $$T_{id_{instruction_{rj}}}$$ for $$j=1,2,..,c$$.
+4. $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$, $$v_{R_{o_{rj}}}$$, $$carry_{in_{rj}}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}+1}+v_{R_{r_{rj}}}+carry_{in_{rj}}$$ of sub-lookup table $$T_{id_{instruction_{rj}}}$$ for $$j=1,2,..,c$$ if $$\pi_5=4$$ and $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$, $$v_{R_{o_{rj}}}$$, $$borrow_{in_{rj}}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}+1}+v_{R_{r_{rj}}}+borrow_{in_{rj}}$$ of sub-lookup table $$T_{id_{instruction_{r}}j}$$ for $$j=1,2,..,c$$ if $$\pi_5=5$$.
 
-For $$j=1$$, $$v_{R_{l_{31}}}=\pi_7=2$$, $$v_{R_{r_{31}}}=\pi_9=0$$, $$v_{R_{o_{31}}}=\pi_{11}=2$$, $$carry_{in_1}=$$, $$carry_{out_j}$$, $$borrow_{in_j}$$ and $$borrow_{out_j}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}+1}+v_{R_{r_{rj}}}+borrow_{in_j}$$ of sub-lookup table $$T_{id_{instruction_{rj}}}$$ for $$j=1,2,..,c$$.
+Since, $$\pi_5=5$$, for $$j=1$$, $$v_{R_{l_{31}}}=\pi_7=2$$, $$v_{R_{r_{31}}}=\pi_9=0$$, $$v_{R_{o_{31}}}=\pi_{11}=2$$, $$borrow_{in_{31}}=\pi_{13}=0$$,  are in row $$id_1=v_{R_{l_{31}}}\times 2^3+v_{R_{r_{31}}}+borrow_{in_{31}}=2\times 2^3+0+0=16$$ of sub-lookup table $$T_{id_{instruction_{3}}1}=T{51}$$. Also, for $$j=2$$, $$v_{R_{l_{32}}}=\pi_8=0$$, $$v_{R_{r_{32}}}=\pi_{10}=2$$, $$v_{R_{o_{32}}}=\pi_{12}=0$$, $$borrow_{in_{32}}=\pi_{14}=0$$,  are in row $$id_2=v_{R_{l_{32}}}\times 2^3+v_{R_{r_{32}}}+borrow_{in_{32}}=0\times 2^3+2+0=2$$ of sub-lookup table $$T_{id_{instruction_{3}}2}=T{52}$$
 
 
 5. $$\pi_2==\sum_{j=1}^{c} 2^{\frac{w}{c}(j-1)} \pi_{2c+6+j}$$
