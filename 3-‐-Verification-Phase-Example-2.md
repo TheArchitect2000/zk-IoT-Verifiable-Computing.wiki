@@ -35,6 +35,9 @@ $$e(\pi_{17},[x-g^3]_1)=e(8,pk(1)-10pk(0))=e(8,8)=e(14\times 3,14\times 3)=14\ti
 
 4. $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$, $$v_{R_{o_{rj}}}$$, $$carry_{in_j}$$, $$carry_{out_j}$$, $$borrow_{in_j}$$ and $$borrow_{out_j}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}+1}+v_{R_{r_{rj}}}+borrow_{in_j}$$ of sub-lookup table $$T_{id_{instruction_{rj}}}$$ for $$j=1,2,..,c$$.
 
+For $$j=1$$, $$v_{R_{l_{31}}}=\pi_7=2$$, $$v_{R_{r_{31}}}=\pi_9=0$$, $$v_{R_{o_{31}}}=\pi_{11}=2$$, $$carry_{in_1}=$$, $$carry_{out_j}$$, $$borrow_{in_j}$$ and $$borrow_{out_j}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}+1}+v_{R_{r_{rj}}}+borrow_{in_j}$$ of sub-lookup table $$T_{id_{instruction_{rj}}}$$ for $$j=1,2,..,c$$.
+
+
 5. $$\pi_2==\sum_{j=1}^{c} 2^{\frac{w}{c}(j-1)} \pi_{2c+6+j}$$
 
 
