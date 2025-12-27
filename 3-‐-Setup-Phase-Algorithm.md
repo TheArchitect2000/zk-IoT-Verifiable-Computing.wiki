@@ -6,6 +6,6 @@ Now, since decomposability is satisfied by all instructions in the RISC-V instru
 
 Also, in this schema, need to a polynomial commitment schema. If use KZG polynomial commitment schema, then need to  proving key $$pk$$ and verifying key $$vk$$ that are calculated as following:
 
-$$pk=(g,g\tau,g\tau^2,g\tau^3,..,g\tau^s)$$ and $$vk=(g,g\tau)$$ where $$g$$ is a generator of field $$\mathbb{F_p}$$ with prime order $$p>s$$ for a program with $$s$$ lines and $$\tau$$ is a random number of $$\mathbb{F_p}$$.
+$$pk=(g,g\tau,g\tau^2,g\tau^3,..,g\tau^s)$$ and $$vk=(g,g\tau)$$ where $$g$$ is a generator of field $$\mathbb{F_p}$$ with prime order $$p>s$$ for a program with $$s$$ lines and $$\tau$$ is a random number of $$\mathbb{F_p}$$. Note that the components in $$pk$$ and $$vk$$ are calculated in modularity $$p$$.
 
 The outputs of this phase are $$c$$ sub-lookup tables for each instruction that are sent to the Prover and the Verifier and $$pk$$ that is sent to the Prover and $$vk$$ that is sent to the Verifier.
