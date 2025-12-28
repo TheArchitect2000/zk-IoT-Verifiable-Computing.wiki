@@ -1,4 +1,4 @@
-Com($$\mathbb{F_p}$$, g, program): This function outputs $$(Com_0,Com_1)$$ that is calculated in the following steps:
+Com($$\mathbb{F_p}$$, $$g$$, program): This function outputs $$(Com_0,Com_1)$$ that is calculated in the following steps:
 
 
 Each line $$i$$ of program is as
