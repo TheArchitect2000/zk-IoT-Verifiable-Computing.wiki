@@ -12,6 +12,17 @@ Proof($$\mathbb{F_p}$$, program, $$X$$), where $$X$$ is initial values of regist
  
   The polynomial $$poly_{v_{R_o^{(j)}}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{o_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{o_{ij}}}$$ is value of $$j^{th}$$ chunk of the output in line $$i$$. 
 
+
+The polynomial $$poly_{carry_{in}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is constructed such that passes through points $$(g^i, carry_{in}_{ij})$$, $$i=1,2,...,s$$, where $$carry_{in}_{ij}$$ is value of $$carry_{in}$$ in $$j^{th}$$ chunk of instruction(left input, right input and output) in line $$i$$. $$carry_{in}_{ij}$$ only for lines with instruction $$sum$$ can be nonzero.
+
+ 
+The polynomial $$poly_{carry_{out}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is constructed such that passes through points $$(g^i, carry_{out}_{ij})$$, $$i=1,2,...,s$$, where $$carry_{out}_{ij}$$ is value of $$carry_{out}$$ in $$j^{th}$$ chunk of instruction(left input, right input and output) in line $$i$$. $$carry_{out}_{ij}$$ only for lines with instruction $$sum$$ can be nonzero. 
+
+The polynomial $$poly_{borrow_{in}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is constructed such that passes through points $$(g^i, borrow_{in}_{ij})$$, $$i=1,2,...,s$$, where $$borrow_{in}_{ij}$$ is value of $$borrow_{in}$$ in $$j^{th}$$ chunk of instruction(left input, right input and output) in line $$i$$. $$borrow_{in}_{ij}$$ only for lines with instruction $$sub$$ can be nonzero.
+
+ 
+The polynomial $$poly_{borrow_{out}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is constructed such that passes through points $$(g^i, borrow_{out}_{ij})$$, $$i=1,2,...,s$$, where $$borrow_{out}_{ij}$$ is value of $$borrow_{out}$$ in $$j^{th}$$ chunk of instruction(left input, right input and output) in line $$i$$. $$borrow_{out}_{ij}$$ only for lines with instruction $$sub$$ can be nonzero. 
+
 1-2- The Prover commits to $$3c$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_l^{(c)}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_r^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_r^{(c)}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_o^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}$$.
 
 1-3- The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}$$ to the Verifier.
