@@ -1,4 +1,4 @@
-Proof($$\mathbb{F_p}$$, $$g$$, program, $$X$$), where $$X$$ is initial values of registers. This function outputs $$\pi=(\pi_1,\pi_2,...,\pi_{3c+11})$$ that is calculated in following stages: 
+Proof($$\mathbb{F_p}$$, $$g$$, program, $$X$$), where $$X$$ is initial values of registers. This function outputs $$\pi=(\pi_1,\pi_2,...,\pi_{5c+7})$$ that is calculated in following stages: 
 
 1- The Prover executes program and commits to execution as following:
 
@@ -23,9 +23,9 @@ The polynomial $$poly_{borrow_{in}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is cons
  
 The polynomial $$poly_{borrow_{out}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is constructed such that passes through points $$(g^i, borrow_{out_{ij}})$$, $$i=1,2,...,s$$, where $$borrow_{out_{ij}}$$ is value of $$borrow_{out}$$ in $$j^{th}$$ chunk of instruction(left input, right input and output) in line $$i$$. $$borrow_{out_{ij}}$$ only for lines with instruction $$sub$$ can be nonzero. 
 
-1-2- The Prover commits to $$3c$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_l^{(c)}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_r^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_r^{(c)}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_o^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}$$.
+1-2- The Prover commits to $$7c$$ constructed polynomials using KZG polynomial commitment schema. These commitments are shown as $$Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_l^{(c)}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_r^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_r^{(c)}}}^{prover}}^{kzg}$$, $$Com_{poly_{v_{R_o^{(1)}}}^{prover}}^{kzg}$$,..., $$Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}$$, $$Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}$$,..., $$Com_{poly_{carry_{in}^{(c)}}^{prover}}^{kzg}$$, $$Com_{poly_{carry_{out}^{(1)}}^{prover}}^{kzg}$$,..., $$Com_{poly_{carry_{out}^{(c)}}^{prover}}^{kzg}$$, $$Com_{poly_{borrow_{in}^{(1)}}^{prover}}^{kzg}$$,..., $$Com_{poly_{borrow_{in}^{(c)}}^{prover}}^{kzg}$$, $$Com_{poly_{borrow_{out}^{(1)}}^{prover}}^{kzg}$$,..., $$Com_{poly_{borrow_{out}^{(c)}}^{prover}}^{kzg}$$
 
-1-3- The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}$$ to the Verifier.
+1-3- The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}+Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}+...+Com_{poly_{borrow_{out}^{(c)}}^{prover}}^{kzg}$$ to the Verifier.
    
 2- The Verifier selects a random number $$r \in \{1,2,...,s \} $$ and sends it to the Prover.
 
@@ -41,20 +41,20 @@ The polynomial $$poly_{borrow_{out}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is con
 
 4-4- The Prover sends proofs $$\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$, $$\pi_4=Com_{q_0}^{kzg}$$, $$\pi_5=id_{instruction_r}$$ and $$\pi_6=Com_{q_1}^{kzg}$$ to the Verifier.
 
-5- Also, the Prover should send values of the registers in line $$r$$ along with a proof for them. To this work, the Prover sends  $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{rc}}}$$, $$\pi_{c+7}=v_{R_{r_{r_1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{rc}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{rc}}}$$ along with the following proof:
+5- Also, the Prover should send values of the registers in line $$r$$ along with a proof for them. To this work, the Prover sends  $$\pi_7=v_{R_{l_{r1}}}$$,..., $$\pi_{c+6}=v_{R_{l_{rc}}}$$, $$\pi_{c+7}=v_{R_{r_{r_1}}}$$,..., $$\pi_{2c+6}=v_{R_{r_{rc}}}$$, $$\pi_{2c+7}=v_{R_{o_{r1}}}$$,..., $$\pi_{3c+6}=v_{R_{o_{rc}}}$$ and if $$\pi_5=id_{sum}$$, then $$\pi_{3c+7}=carry_{in_{r1}}$$,..., $$\pi_{4c+6}=carry_{in_{rc}}$$, $$\pi_{4c+7}=carry_{out_{r1}}$$,..., $$\pi_{5c+6}=carry_{out_{rc}}$$ and if $$\pi_5=id_{sub}$$, then  $$\pi_{3c+7}=borrow_{in_{r1}}$$,..., $$\pi_{4c+6}=borrow_{in_{rc}}$$, $$\pi_{4c+7}=borrow_{out_{r1}}$$,..., $$\pi_{5c+6}=borrow_{out_{rc}}$$, along with the following proof:
 
-$$\pi_{3c+7}=Com_{q_2}^{kzg}$$ where
+$$\pi_{5c+7}=Com_{q_2}^{kzg}$$ where
 
 $$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}})}{x-g^r}$$,
-$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)$$
+$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)+poly_{carry_{in}^{(1)}}^{prover}(x)+...+poly_{borrow_{out}^{(c)}}^{prover}(x)$$
 
 
-The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{3c+7})$$ where
+The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{5c+7})$$ where
 
-$$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg},\hspace{2mm}\pi_2=v,\hspace{2mm}\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}},\hspace{2mm}\pi_4=Com_{q_0}^{kzg},\hspace{2mm}\pi_5=id_{instruction_r},$$
+$$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}+Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}+...+Com_{poly_{borrow_{out}^{(c)}}^{prover}}^{kzg},\hspace{2mm}\pi_2=v,\hspace{2mm}\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}},\hspace{2mm}\pi_4=Com_{q_0}^{kzg},\hspace{2mm}\pi_5=id_{instruction_r},$$
 
-$$\pi_6=Com_{q_1}^{kzg},\hspace{2mm}\pi_7=v_{R_{l_{r1}}},...,\hspace{2mm}\pi_{c+6}=v_{R_{l_{rc}}},\hspace{2mm}\pi_{c+7}=v_{R_{r_{r1}}},...,\hspace{2mm}\pi_{2c+6}=v_{R_{r_{rc}}},\hspace{2mm}\pi_{2c+7}=v_{R_{o_{r1}}},...,\hspace{2mm}\pi_{3c+6}=v_{R_{o_{rc}}},$$
-$$\hspace{2mm}\pi_{3c+7}=Com_{q_2}^{kzg}$$ 
+$$\pi_6=Com_{q_1}^{kzg},\hspace{2mm}\pi_7=v_{R_{l_{r1}}},...,\hspace{2mm}\pi_{c+6}=v_{R_{l_{rc}}},\hspace{2mm}\pi_{c+7}=v_{R_{r_{r1}}},...,\hspace{2mm}\pi_{2c+6}=v_{R_{r_{rc}}},\hspace{2mm}\pi_{2c+7}=v_{R_{o_{r1}}},...,\hspace{2mm}\pi_{3c+6}=v_{R_{o_{rc}}},$$ if $$\pi_5=id_{sum}$$, then $$\pi_{3c+7}=carry_{in_{r1}}$$,..., $$\pi_{4c+6}=carry_{in_{rc}}$$, $$\pi_{4c+7}=carry_{out_{r1}}$$,..., $$\pi_{5c+6}=carry_{out_{rc}}$$ and if $$\pi_5=id_{sub}$$, then  $$\pi_{3c+7}=borrow_{in_{r1}}$$,..., $$\pi_{4c+6}=borrow_{in_{rc}}$$, $$\pi_{4c+7}=borrow_{out_{r1}}$$,..., $$\pi_{5c+6}=borrow_{out_{rc}}$$
+$$\hspace{2mm}\pi_{5c+7}=Com_{q_2}^{kzg}$$ 
 
 
  
