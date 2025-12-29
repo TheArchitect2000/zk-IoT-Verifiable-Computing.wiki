@@ -4,7 +4,7 @@ Verify($$\mathbb{F_p}$$, $$vk$$, $$Com=(Com_0,Com_1)$$, $$\pi$$): This function 
 
 2. $$e(Com_1-[\pi_5]_1,[1]_1)==e(\pi_6,[x-g^r]_1)$$, where $$[x-g^r]_1=[x]_1-[g^r]_1=pk(1)-g^rpk(0)$$. This equality is check by using commitment, $$Com_1$$, in blockchain.
 
-3.If $$\pi_5\in\{1,2,3\}$$, then $$e(\pi_1-[\pi_7+...$$ $$+\pi_{3c+6}]_1$$ $$,[1]_1)====e(,[x-g^r]_1)$$ 
+3.If $$\pi_5\in\{1,2,3\}$$, then $$e(\pi_1-[\pi_7+...$$ $$+\pi_{3c+6}]_1$$ $$,[1]_1)====e($$ $$\pi_{3c+7}$$  $$,[x-g^r]_1)$$ 
 
 3.If $$\pi_5\in\{1,2,3\}$$, then $$e(\pi_1-[\pi_7+...+$$ $$\pi_{3c+6}]$$ $$,[1]_1)$$ $$==e(\pi_{3c+7},[x-g^r]_1)$$ and if $$\pi_5\in\{4,5\}$$, then  $$e(\pi_1-[\pi_7+...+\pi_{5c+6}]_1,[1]_1)==e(\pi_{5c+7},[x-g^r]_1)$$. 
 
