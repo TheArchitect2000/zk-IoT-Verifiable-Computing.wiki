@@ -34,7 +34,7 @@
 ##  [2-Verification Phase - Example 1](https://github.com/TheArchitect2000/zk-IoT/wiki/2-%E2%80%90-Verification-Phase-Example-1)
 ##  [2-Verification Phase - Example 2](https://github.com/TheArchitect2000/zk-IoT/wiki/2-%E2%80%90-Verification-Phase-Example-2)
 
-# [3-all instructions](https://github.com/TheArchitect2000/zk-IoT/wiki/3-%E2%80%90-Logical-instruction)
+# [3-all  RISC-V instructions](https://github.com/TheArchitect2000/zk-IoT/wiki/3-%E2%80%90-Logical-instruction)
 # [3-Step 1 - Setup Phase ](https://github.com/TheArchitect2000/zk-IoT/wiki/3-Step-1-%E2%80%90-Setup-Phase)
 ## [3-Setup Phase - Algorithm](https://github.com/TheArchitect2000/zk-IoT/wiki/3-%E2%80%90-Setup-Phase-Algorithm)
 ##  [3-Setup Phase  - Example 1](https://github.com/TheArchitect2000/zk-IoT/wiki/3-%E2%80%90-Setup-Phase-Example-1)
