@@ -1,4 +1,4 @@
-Proof($$\mathbb{F_17}$$, program, $$X$$)
+Proof($$\mathbb{F_17}$$, $$pk$$, program, $$X$$)
 
 Assume, have $$5$$ $$4$$-bits registers that have initial values $$R_1^{(initiate)}=4$$, $$R_2^{(initiate)}=5$$, $$R_3^{(initiate)}=3$$, $$R_4^{(initiate)}=1$$ and $$R_5^{(initiate)}=2$$. Therefore, $$X=(4,5,3,1,2)$$.
 
