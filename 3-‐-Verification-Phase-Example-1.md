@@ -1,4 +1,4 @@
-Verify($$\mathbb{F_7}$$, $$Com=(Com_0=6,Com_1=6)$$, $$\pi=(3,2,2,5,2,2,2,0,3,0,3,0,4)$$): This function outputs $$1$$ if
+Verify($$\mathbb{F_7}$$, $$vk$$, $$Com=(Com_0=6,Com_1=6)$$, $$\pi=(3,2,2,5,2,2,2,0,3,0,3,0,4)$$): This function outputs $$1$$ if
 
 1. $$e(Com_0-[\pi_3]_1,[1]_1)== e(\pi_4,[x-g^2]_1)$$, 
 
