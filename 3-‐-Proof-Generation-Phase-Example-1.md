@@ -1,4 +1,4 @@
-Proof($$\mathbb{F_7}$$, program, $$X$$)
+Proof($$\mathbb{F_7}$$, $$pk$$, program, $$X$$)
 
 Assume, have $$5$$ $$4$$-bits registers that have initial values $$R_1^{(initiate)}=3$$, $$R_2^{(initiate)}=2$$, $$R_3^{(initiate)}=2$$, $$R_4^{(initiate)}=3$$ and $$R_5^{(initiate)}=5$$. Therefore, $$X=(3,2,2,3,5)$$.
 
