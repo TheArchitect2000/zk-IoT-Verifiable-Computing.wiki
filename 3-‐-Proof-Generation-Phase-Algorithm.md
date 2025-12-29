@@ -13,7 +13,7 @@ Proof($$\mathbb{F_p}$$, $$g$$, program, $$X$$), where $$X$$ is initial values of
   The polynomial $$poly_{v_{R_o^{(j)}}}^{prover}(x)$$, $$j=1,2,..,c$$ is constructed such that passes through points $$(g^i, v_{R_{o_{ij}}})$$, $$i=1,2,...,s$$, where $$v_{R_{o_{ij}}}$$ is value of $$j^{th}$$ chunk of the output in line $$i$$. 
 
 
-The polynomial $$poly_{carry_{in}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is constructed such that passes through points $$(g^i, carry_{{in}_{ij}})$$, $$i=1,2,...,s$$, where $$carry_{{in}_{ij}}$$ is value of $$carry_{in}$$ in $$j^{th}$$ chunk of instruction(left input, right input and output) in line $$i$$. $$carry_{{in}_{ij}}$$ only for lines with instruction $$sum$$ can be nonzero.
+The polynomial $$poly_{carry_{in}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is constructed such that passes through points $$(g^i, carry_{in_{ij}})$$, $$i=1,2,...,s$$, where $$carry_{{in}_{ij}}$$ is value of $$carry_{in}$$ in $$j^{th}$$ chunk of instruction(left input, right input and output) in line $$i$$. $$carry_{{in}_{ij}}$$ only for lines with instruction $$sum$$ can be nonzero.
 
  
 The polynomial $$poly_{carry_{out}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is constructed such that passes through points $$(g^i, carry_{out}_{ij})$$, $$i=1,2,...,s$$, where $$carry_{out}_{ij}$$ is value of $$carry_{out}$$ in $$j^{th}$$ chunk of instruction(left input, right input and output) in line $$i$$. $$carry_{out}_{ij}$$ only for lines with instruction $$sum$$ can be nonzero. 
