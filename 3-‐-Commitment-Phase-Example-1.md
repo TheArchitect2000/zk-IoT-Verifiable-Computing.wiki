@@ -1,4 +1,4 @@
-Com($$\mathbb{F_7}$$,program): This function outputs $$(Com_0,Com_1)$$ that is calculated in the following steps:
+Com($$\mathbb{F_7}$$, $$pk$$, program): This function outputs $$(Com_0,Com_1)$$ that is calculated in the following steps:
 
 Assume the following example:
 
