@@ -1,4 +1,4 @@
-Verify($$\mathbb{F_p}$$, $$Com=(Com_0,Com_1)=(9,9)$$, $$\pi$$): This function outputs $$1$$ if
+Verify($$\mathbb{F_p}$$, $$vk$$, $$Com=(Com_0,Com_1)=(9,9)$$, $$\pi$$): This function outputs $$1$$ if
 1. $$e(Com_0-[\pi_3]_1,[1]_1)== e(\pi_4,[x-g^3]_1)$$, 
 
 
