@@ -51,10 +51,11 @@ $$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)+poly
 
 The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{5c+7})$$ where
 
-$$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}+Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}+...+Com_{poly_{borrow_{out}^{(c)}}^{prover}}^{kzg},\hspace{2mm}\pi_2=v,\hspace{2mm}\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}},\hspace{2mm}\pi_4=Com_{q_0}^{kzg},\hspace{2mm}\pi_5=id_{instruction_r},$$
+$$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}+Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}+...+Com_{poly_{borrow_{out}^{(c)}}^{prover}}^{kzg},\hspace{2mm}\pi_2=v,\hspace{2mm}\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$
 
-$$\pi_6=Com_{q_1}^{kzg},\hspace{2mm}\pi_7=v_{R_{l_{r1}}},...,\hspace{2mm}\pi_{c+6}=v_{R_{l_{rc}}},\hspace{2mm}\pi_{c+7}=v_{R_{r_{r1}}},...,\hspace{2mm}\pi_{2c+6}=v_{R_{r_{rc}}},\hspace{2mm}\pi_{2c+7}=v_{R_{o_{r1}}},...,\hspace{2mm}\pi_{3c+6}=v_{R_{o_{rc}}},$$ if $$\pi_5=id_{sum}$$, then $$\pi_{3c+7}=carry_{in_{r1}}$$,..., $$\pi_{4c+6}=carry_{in_{rc}}$$, $$\pi_{4c+7}=carry_{out_{r1}}$$,..., $$\pi_{5c+6}=carry_{out_{rc}}$$ and if $$\pi_5=id_{sub}$$, then  $$\pi_{3c+7}=borrow_{in_{r1}}$$,..., $$\pi_{4c+6}=borrow_{in_{rc}}$$, $$\pi_{4c+7}=borrow_{out_{r1}}$$,..., $$\pi_{5c+6}=borrow_{out_{rc}}$$
-$$\hspace{2mm}\pi_{5c+7}=Com_{q_2}^{kzg}$$ 
+$$\pi_4=Com_{q_0}^{kzg},\hspace{2mm}\pi_5=id_{instruction_r},\hspace{2mm}\pi_6=Com_{q_1}^{kzg},\hspace{2mm}\pi_7=v_{R_{l_{r1}}},...,\hspace{2mm}\pi_{c+6}=v_{R_{l_{rc}}},\hspace{2mm}\pi_{c+7}=v_{R_{r_{r1}}},...,\hspace{2mm}\pi_{2c+6}=v_{R_{r_{rc}}},\hspace{2mm}\pi_{2c+7}=v_{R_{o_{r1}}},...,\hspace{2mm}\pi_{3c+6}=v_{R_{o_{rc}}},$$
+
+if $$\pi_5=id_{sum}$$, then $$\pi_{3c+7}=carry_{in_{r1}},...,\pi_{4c+6}=carry_{in_{rc}},\pi_{4c+7}=carry_{out_{r1}},..., \pi_{5c+6}=carry_{out_{rc}}$$ and if $$\pi_5=id_{sub}$$, then  $$\pi_{3c+7}=borrow_{in_{r1}},..., \pi_{4c+6}=borrow_{in_{rc}}, \pi_{4c+7}=borrow_{out_{r1}},..., \pi_{5c+6}=borrow_{out_{rc}}$$. Also, $$\pi_{5c+7}=Com_{q_2}^{kzg}$$ 
 
 
  
