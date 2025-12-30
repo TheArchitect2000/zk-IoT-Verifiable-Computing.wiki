@@ -1,1 +1,1 @@
-a
+Arun, Arasu, Srinath Setty, and Justin Thaler. "Jolt: Snarks for virtual machines via lookups." Annual International Conference on the Theory and Applications of Cryptographic Techniques. Cham: Springer Nature Switzerland, 2024.‏
