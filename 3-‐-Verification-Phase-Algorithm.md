@@ -10,7 +10,7 @@ and if $$\pi_5\in\{4,5\}$$, then $$e(\pi_1-[\pi_7+...$$ $$+\pi_{5c+6}]_1$$ $$,[1
 
 
 
-4. $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$ and $$v_{R_{o_{rj}}}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}}+v_{R_{r_{rj}}}$$ of sub-lookup table $$T_{id_{instruction_r}j}$$ for $$j=1,2,..,c$$, if $$id_{instruction}\in\{1,2,3\}$$. If $$\pi_5 \in\{4,5\}$$, then $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$, $$v_{R_{o_{rj}}}$$, $$carry_{in_{rj}}$$, $$carry_{out_{rj}}$$, $$borrow_{in_{rj}}$$, $$borrow_{out_{rj}}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}+1}+2v_{R_{r_{rj}}}+k$$ of sub-lookup table $$T_{id_{instruction_r}j}$$ for $$j=1,2,..,c$$, where $$k$$ is $$carry_{in_{rj}}$$, if $$\pi_5=4$$ and is $$borrow_{in_{rj}}$$ if $$\pi_5=5$$.
+4. $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$ and $$v_{R_{o_{rj}}}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}}+v_{R_{r_{rj}}}$$ of sub-lookup table $$T_{id_{instruction_r}j}$$ for $$j=1,2,..,c$$, if $$\pi_5=id_{instruction}\in\{1,2,3\}$$. If $$\pi_5=4$$, then $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$, $$v_{R_{o_{rj}}}$$, $$carry_{in_{rj}}$$, $$carry_{out_{rj}}$$ and if $$\pi_5=5$$, then $$v_{R_{l_{rj}}}$$, $$v_{R_{r_{rj}}}$$, $$v_{R_{o_{rj}}}$$, $$borrow_{in_{rj}}$$, $$borrow_{out_{rj}}$$ are in row $$id_j=v_{R_{l_{rj}}}\times 2^{\frac{w}{c}+1}+2v_{R_{r_{rj}}}+k$$ of sub-lookup table $$T_{\pi_5j}$$ for $$j=1,2,..,c$$, where $$k$$ is $$carry_{in_{rj}}$$, if $$\pi_5=4$$ and is $$borrow_{in_{rj}}$$ if $$\pi_5=5$$.
 
 5. $$poly_{carry_{out}^{(j)}}^{prover}(g^r)==poly_{carry_{in}^{(j)}}^{prover}(g^{r+1})$$, $$j=1,2,..,c$$.
 
