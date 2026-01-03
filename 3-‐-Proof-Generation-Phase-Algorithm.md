@@ -27,7 +27,7 @@ The polynomial $$poly_{borrow_{out}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is con
 
 1-3- The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}+Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}+...+Com_{poly_{borrow_{out}^{(c)}}^{prover}}^{kzg}$$ to the Verifier.
 
-1-4- The Prover calculates $$Q_{carry}^{(j)}(x)=poly_{carry_{out}^{(j)}}^{prover}(x)-poly_{carry_{in}^{(j)}}^{prover}(gx)$$ and sends $$\pi_{}  =Com_{Q_{carry}^{(j)}^{prover}}^{kzg}$$
+1-4- The Prover calculates $$Q_{carry}^{(j)}(x)=poly_{carry_{out}^{(j)}}^{prover}(x)-poly_{carry_{in}^{(j)}}^{prover}(gx)$$ and sends $$\pi_{*}  =Com_{Q_{carry^{(j)}}^{prover}}^{kzg}$$
    
 2- The Verifier selects a random number $$r \in \{1,2,...,s \} $$ and sends it to the Prover.
 
