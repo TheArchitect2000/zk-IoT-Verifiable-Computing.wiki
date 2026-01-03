@@ -36,7 +36,7 @@ $$e(\pi_{17},[x-g^3]_1)=e(8,pk(1)-10pk(0))=e(8,8)=e(14\times 3,14\times 3)=14\ti
 4. Since, $$\pi_5=5$$, for $$j=1$$, $$v_{R_{l_{31}}}=\pi_7=2$$, $$v_{R_{r_{31}}}=\pi_9=0$$, $$v_{R_{o_{31}}}=\pi_{11}=2$$, $$borrow_{in_{31}}=\pi_{13}=0$$,  are in row $$id_1=v_{R_{l_{31}}}\times 2^3+2v_{R_{r_{31}}}+borrow_{in_{31}}=2\times 2^3+0+0=16$$ of sub-lookup table $$T_{\pi_51}=T_{51}$$. Also, for $$j=2$$, $$v_{R_{l_{32}}}=\pi_8=0$$, $$v_{R_{r_{32}}}=\pi_{10}=2$$, $$v_{R_{o_{32}}}=\pi_{12}=2$$, $$borrow_{in_{32}}=\pi_{14}=0$$,  are in row $$id_2=v_{R_{l_{32}}}\times 2^3+2v_{R_{r_{32}}}+borrow_{in_{32}}=0\times 2^3+4+0=4$$ of sub-lookup table $$T_{\pi_52}=T_{52}$$
 
 
-5. If $$\pi_5=4$$, then $$poly_{carry_{out}^{(j)}}^{prover}(g^r)==poly_{carry_{in}^{(j)}}^{prover}(g^{r+1})$$, $$j=1,2,..,c$$. If $$\pi_5=5$$, then $$poly_{borrow_{out}^{(j)}}^{prover}(g^r)==poly_{borrow_{in}^{(j)}}^{prover}(g^{r+1})$$, $$j=1,2,..,c$$.
+5. Since, $$\pi_5=5$$, then $$poly_{borrow_{out}^{(j)}}^{prover}(g^3)==poly_{borrow_{in}^{(j)}}^{prover}(g^{4})$$, $$j=1,2$$.
 
 
 6. $$\pi_2==\sum_{j=1}^{2} 2^{2(j-1)} \pi_{10+j}\hspace{2mm} mod\hspace{2mm}c$$, where $$\pi_2=v=2$$ and $$\sum_{j=1}^{2} 2^{2(j-1)} \pi_{10+j}=\pi_{11}+4\pi_{12}=2+8=10\equiv 2(mod\hspace{2mm}4)$$
