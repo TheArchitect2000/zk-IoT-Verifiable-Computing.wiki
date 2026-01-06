@@ -47,11 +47,20 @@ The polynomial $$poly_{borrow_{out}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is con
 
 $$\pi_{5c+7}=Com_{q_2}^{kzg}$$ where
 
-$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}})}{x-g^r}$$,
-$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)+poly_{carry_{in}^{(1)}}^{prover}(x)+...+poly_{borrow_{out}^{(c)}}^{prover}(x)$$
+if $$\pi_5=4$$
+$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}}+ carry_{in_{r1}}+...+ carry_{out_{rc}})}{x-g^r}$$, 
+$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)+poly_{carry_{in}^{(1)}}^{prover}(x)+...+poly_{carry_{out}^{(c)}}^{prover}(x)$$
 
+if $$\pi_5=5$$
+$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}}+ borrow_{in_{r1}}+...+ borrow_{out_{rc}})}{x-g^r}$$, 
+$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)+poly_{borrow_{in}^{(1)}}^{prover}(x)+...+poly_{borrow_{out}^{(c)}}^{prover}(x)$$
 
-The output of this phase is $$\pi=(\pi_{*}^{(1)},..., \pi_{*}^{(c)}, \pi_1,\pi_2,...,\pi_{5c+7})$$ if $$id_{instruction_r}\in \{4,5\}$$ and the output is  $$\pi=(\pi_1,\pi_2,...,\pi_{3c+7})$$ if $$id_{instruction_r}\in\{1,2,3\}$$ where
+and if $$\pi_5\in \{1,2,3\}$$, then $$\pi_{3c+7}=Com_{q_2}^{kzg}$$ where
+
+$$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}})}{x-g^r}$$, 
+$$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)$$
+
+The output of this phase is $$\pi=(\pi^{(1)},..., \pi^{(c)}, \pi_1,\pi_2,...,\pi_{5c+7})$$ if $$id_{instruction_r}\in \{4,5\}$$ and the output is  $$\pi=(\pi_1,\pi_2,...,\pi_{3c+7})$$ if $$id_{instruction_r}\in\{1,2,3\}$$ where
 
 $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}+Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}+...+Com_{poly_{borrow_{out}^{(c)}}^{prover}}^{kzg},\hspace{2mm}\pi_2=v,\hspace{2mm}\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$
 
