@@ -27,7 +27,7 @@ The polynomial $$poly_{borrow_{out}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is con
 
 1-3- The Prover sends $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}+Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}+...+Com_{poly_{borrow_{out}^{(c)}}^{prover}}^{kzg}$$ to the Verifier.
 
-1-4- The Prover calculates $$Q_{carry}^{(j)}(x)=poly_{carry_{out}^{(j)}}^{prover}(x)-poly_{carry_{in}^{(j)}}^{prover}(gx)$$ and sends $$\pi_{*}  =Com_{Q_{carry^{(j)}}^{prover}}^{kzg}$$
+1-4- If $$id_{instruction_r}=4$$, for each $$j=1,2,..,c$$, the Prover calculates $$Q_{carry}^{(j)}(x)=poly_{carry_{out}^{(j)}}^{prover}(x)-poly_{carry_{in}^{(j)}}^{prover}(gx)$$ and sends $$\pi_{*}^{(j)}  =Com_{Q_{carry^{(j)}}^{prover}}^{kzg}$$ and if $$id_{instruction_r}=5$$, for each $$j=1,2,..,c$$, the Prover calculates $$Q_{borrow}^{(j)}(x)=poly_{borrow_{out}^{(j)}}^{prover}(x)-poly_{borrow_{in}^{(j)}}^{prover}(gx)$$ and sends $$\pi_{*}^{(j)}  =Com_{Q_{borrow^{(j)}}^{prover}}^{kzg}$$
    
 2- The Verifier selects a random number $$r \in \{1,2,...,s \} $$ and sends it to the Prover.
 
@@ -51,7 +51,7 @@ $$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}})}{x-g^r}$$,
 $$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)+poly_{carry_{in}^{(1)}}^{prover}(x)+...+poly_{borrow_{out}^{(c)}}^{prover}(x)$$
 
 
-The output of this phase is $$\pi=(\pi_1,\pi_2,...,\pi_{5c+7})$$ where
+The output of this phase is $$\pi=(\pi_{*}^{(1)},..., \pi_{*}^{(c)}, \pi_1,\pi_2,...,\pi_{5c+7})$$ if $$id_{instruction_r}\in \{4,5\}$$ and the output is  $$\pi=(\pi_1,\pi_2,...,\pi_{3c+7})$$ if $$id_{instruction_r}\in\{1,2,3\}$$ where
 
 $$\pi_1=Com_{poly_{v_{R_l^{(1)}}}^{prover}}^{kzg}+....+Com_{poly_{v_{R_o^{(c)}}}^{prover}}^{kzg}+Com_{poly_{carry_{in}^{(1)}}^{prover}}^{kzg}+...+Com_{poly_{borrow_{out}^{(c)}}^{prover}}^{kzg},\hspace{2mm}\pi_2=v,\hspace{2mm}\pi_3=num_{R_{l_r}}+num_{R_{r_r}}+num_{R_{o_r}}$$
 
@@ -59,7 +59,9 @@ $$\pi_4=Com_{q_0}^{kzg},\hspace{2mm}\pi_5=id_{instruction_r},\hspace{2mm}\pi_6=C
 
 $$\pi_{2c+7}=v_{R_{o_{r1}}},...,\hspace{2mm}\pi_{3c+6}=v_{R_{o_{rc}}},$$
 
-if $$\pi_5=id_{sum}$$, then $$\pi_{3c+7}=carry_{in_{r1}},...,\pi_{4c+6}=carry_{in_{rc}},\pi_{4c+7}=carry_{out_{r1}},..., \pi_{5c+6}=carry_{out_{rc}}$$ and if $$\pi_5=id_{sub}$$, then  $$\pi_{3c+7}=borrow_{in_{r1}},..., \pi_{4c+6}=borrow_{in_{rc}}, \pi_{4c+7}=borrow_{out_{r1}},..., \pi_{5c+6}=borrow_{out_{rc}}$$. Also, $$\pi_{5c+7}=Com_{q_2}^{kzg}$$ 
+if $$\pi_5=id_{instruction_r}=4$$, then $$\pi_{3c+7}=carry_{in_{r1}},...,\pi_{4c+6}=carry_{in_{rc}},\pi_{4c+7}=carry_{out_{r1}},..., \pi_{5c+6}=carry_{out_{rc}}$$ and if $$\pi_5=id_{instruction_r}=5$$, then  $$\pi_{3c+7}=borrow_{in_{r1}},..., \pi_{4c+6}=borrow_{in_{rc}}, \pi_{4c+7}=borrow_{out_{r1}},..., \pi_{5c+6}=borrow_{out_{rc}}$$. 
+
+Also, if $$\pi_5=id_{instruction_r}\in \{1,2,3\}$$, then $$\pi_{3c+7}=Com_{q_2}^{kzg}$$ and if $$\pi_5=id_{instruction_r}\in \{4,5\}$$, then $$\pi_{5c+7}=Com_{q_2}^{kzg}$$  
 
 
  
