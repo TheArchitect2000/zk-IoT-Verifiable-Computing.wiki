@@ -29,7 +29,7 @@ The polynomial $$poly_{borrow_{out}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is con
    
 2- The Verifier selects a random number $$r \in \{1,2,...,s \} $$ and sends it to the Prover.
 
-3- If $$id_{instruction_r}=4$$, for each $$j=1,2,..,c$$, the Prover calculates $$Q_{carry}^{(j)}(x)=poly_{carry_{out}^{(j)}}^{prover}(x)-poly_{carry_{in}^{(j)}}^{prover}(gx)$$ and sends $$\pi_*^{(j)}=Com_{Q_{carry^{(j)}}^{prover}}^{kzg}$$ and if $$id_{instruction_r}=5$$, for each $$j=1,2,..,c$$, the Prover calculates $$Q_{borrow}^{(j)}(x)=poly_{borrow_{out}^{(j)}}^{prover}(x)-poly_{borrow_{in}^{(j)}}^{prover}(gx)$$ and sends $$\pi_{*}^{(j)}  =Com_{Q_{borrow^{(j)}}^{prover}}^{kzg}$$
+3- If $$id_{instruction_r}=4$$, for each $$j=1,2,..,c$$, the Prover calculates $$Q_{carry}^{(j)}(x)=poly_{carry_{out}^{(j)}}^{prover}(x)-poly_{carry_{in}^{(j)}}^{prover}(gx)$$ and sends $$\pi^{(j)}=Com_{Q_{carry^{(j)}}^{prover}}^{kzg}$$ and if $$id_{instruction_r}=5$$, for each $$j=1,2,..,c$$, the Prover calculates $$Q_{borrow}^{(j)}(x)=poly_{borrow_{out}^{(j)}}^{prover}(x)-poly_{borrow_{in}^{(j)}}^{prover}(gx)$$ and sends $$\pi^{(j)}  =Com_{Q_{borrow^{(j)}}^{prover}}^{kzg}$$
 
 4- The Prover sends value $$\pi_2=v$$, where $$v$$ is value of output register in line $$r$$.
 
