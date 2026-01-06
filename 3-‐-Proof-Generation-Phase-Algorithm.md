@@ -48,10 +48,12 @@ The polynomial $$poly_{borrow_{out}^{(j)}}^{prover}(x)$$, $$j=1,2,..,c$$  is con
 $$\pi_{5c+7}=Com_{q_2}^{kzg}$$ where
 
 if $$\pi_5=4$$
+
 $$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}}+ carry_{in_{r1}}+...+ carry_{out_{rc}})}{x-g^r}$$, 
 $$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)+poly_{carry_{in}^{(1)}}^{prover}(x)+...+poly_{carry_{out}^{(c)}}^{prover}(x)$$
 
 if $$\pi_5=5$$
+
 $$q_2(x)=\frac{p_2(x)-(v_{R_{l_{r1}}}+...+v_{R_{o_{rc}}}+ borrow_{in_{r1}}+...+ borrow_{out_{rc}})}{x-g^r}$$, 
 $$p_2(x)= poly_{v_{R_{l_1}}}^{prover}(x)+...+poly_{v_{R_{o_c}}}^{prover}(x)+poly_{borrow_{in}^{(1)}}^{prover}(x)+...+poly_{borrow_{out}^{(c)}}^{prover}(x)$$
 
