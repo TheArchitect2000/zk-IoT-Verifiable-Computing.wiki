@@ -70,7 +70,7 @@ $$\pi_{2c+7}=v_{R_{o_{r1}}},...,\hspace{2mm}\pi_{3c+6}=v_{R_{o_{rc}}},$$
 
 if $$\pi_5=id_{instruction_r}=4$$, then $$\pi_{3c+7}=carry_{in_{r1}},...,\pi_{4c+6}=carry_{in_{rc}},\pi_{4c+7}=carry_{out_{r1}},..., \pi_{5c+6}=carry_{out_{rc}}$$ and if $$\pi_5=id_{instruction_r}=5$$, then  $$\pi_{3c+7}=borrow_{in_{r1}},..., \pi_{4c+6}=borrow_{in_{rc}}, \pi_{4c+7}=borrow_{out_{r1}},..., \pi_{5c+6}=borrow_{out_{rc}}$$. 
 
-Also, if $$\pi_5=id_{instruction_r}\in \{1,2,3\}$$, then $$\pi_{3c+7}=Com_{q_2}^{kzg}$$ and if $$\pi_5=id_{instruction_r}\in \{4,5\}$$, then $$\pi_{5c+7}=Com_{q_2}^{kzg}$$  
+Also, if $$\pi_5=id_{instruction_r}\in \{1,2,3\}$$, then $$\pi_{3c+7}=Com_{q_2}^{kzg}$$ and if $$\pi_5=id_{instruction_r}\in \{4,5\}$$, then $$\pi_{5c+7}=Com_{q_2}^{kzg}$$, where $$q_2(x)$$ is defined in step 6.  
 
 
  
