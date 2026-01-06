@@ -1,4 +1,4 @@
-Proof($$\mathbb{F_p}$$, $$pk$$, program, $$X$$), where $$X$$ is initial values of registers. This function outputs $$\pi=(\pi_1,\pi_2,...,\pi_{5c+7})$$ that is calculated in following stages: 
+Proof($$\mathbb{F_p}$$, $$pk$$, program, $$X$$), where $$X$$ is initial values of registers. This function outputs vector $$\pi$$ that is calculated in following stages: 
 
 1- The Prover executes program and commits to execution as following:
 
